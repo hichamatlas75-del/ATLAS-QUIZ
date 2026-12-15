@@ -368,6 +368,11 @@ function bootstrap() {
   router.navigate(safeStart, {}, false);
 
   preloadQuestionCounts(i18n.getLang());
+  questionEngine.syncRemotePacks().then((res) => {
+    if (res?.totalAdded > 0) {
+      preloadQuestionCounts(i18n.getLang());
+    }
+  });
   registerServiceWorker();
   hideSplash();
 }

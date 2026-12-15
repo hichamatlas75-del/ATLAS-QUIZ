@@ -4,7 +4,7 @@
  * Never blocks when offline; cleans old caches automatically on update.
  */
 
-const CACHE_VERSION = 'atlas-quiz-v1.0.0';
+const CACHE_VERSION = 'atlas-quiz-v1.1.0';
 const APP_SHELL_ASSETS = [
   './',
   './index.html',
@@ -133,6 +133,22 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => caches.match('./index.html'))
+    );
+    return;
+  }
+
+  // Dynamic weekly question packs: network-first with offline cache fallback
+  if (url.pathname.includes('/data/questions/packs/')) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_VERSION).then((c) => c.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
     );
     return;
   }

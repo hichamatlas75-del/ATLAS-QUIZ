@@ -243,3 +243,58 @@ test('Lifelines, Shop, Progression levels & Session Save/Restore', async () => {
   assert.equal(computePlayerLevel(300).level, 2);
   assert.equal(computePlayerLevel(10500).level, 8);
 });
+
+test('Dynamic Question Packs: syncRemotePacks merges & deduplicates, validateGeneratedPack enforces parity', async () => {
+  const { validateGeneratedPack } = await import('../scripts/generate-weekly-pack.mjs');
+
+  const samplePack = {
+    fr: [{
+      id: 'PK20261215_01', category: 'morocco', subcategory: 'regions', difficulty: 'easy',
+      question: 'Quelle ville marocaine est surnommée la perle bleue ?',
+      options: ['Chefchaouen', 'Oujda', 'Safi', 'Kénitra'], correctAnswer: 0,
+      hint: 'Située dans les montagnes du Rif.', explanation: 'Chefchaouen est célèbre pour ses ruelles peintes en bleu.',
+      source: 'ONMT', language: 'fr', countryTag: 'MA'
+    }],
+    en: [{
+      id: 'PK20261215_01', category: 'morocco', subcategory: 'regions', difficulty: 'easy',
+      question: 'Which Moroccan city is nicknamed the Blue Pearl?',
+      options: ['Chefchaouen', 'Oujda', 'Safi', 'Kenitra'], correctAnswer: 0,
+      hint: 'Located in the Rif Mountains.', explanation: 'Chefchaouen is famous for its blue-washed streets.',
+      source: 'ONMT', language: 'en', countryTag: 'MA'
+    }],
+    ar: [{
+      id: 'PK20261215_01', category: 'morocco', subcategory: 'regions', difficulty: 'easy',
+      question: 'ما هي المدينة المغربية الملقبة بالجوهرة الزرقاء؟',
+      options: ['شفشاون', 'وجدة', 'آسفي', 'القنيطرة'], correctAnswer: 0,
+      hint: 'تقع في جبال الريف.', explanation: 'تشتهر شفشاون بأزقتها المطلية باللون الأزرق.',
+      source: 'ONMT', language: 'ar', countryTag: 'MA'
+    }]
+  };
+
+  const { accepted, rejected } = validateGeneratedPack(samplePack, {
+    existingIds: new Set(),
+    existingStems: { fr: new Set(), en: new Set(), ar: new Set() }
+  });
+  assert.equal(accepted.fr.length, 1);
+  assert.equal(rejected.length, 0);
+
+  const mockFetcher = async (url) => {
+    if (url.endsWith('manifest.json')) {
+      return { version: 1, packs: [{ id: 'pack-test-1', file: 'pack-test-1.json' }] };
+    }
+    if (url.endsWith('pack-test-1.json')) return samplePack;
+    throw new Error('404');
+  };
+
+  const syncRes = await questionEngine.syncRemotePacks(mockFetcher);
+  assert.equal(syncRes.ok, true);
+  assert.equal(syncRes.totalAdded, 3);
+
+  const moroccoFr = await questionEngine.loadCategory('fr', 'morocco');
+  assert.equal(moroccoFr.length, 101);
+  assert.ok(moroccoFr.some((q) => q.id === 'PK20261215_01'));
+
+  // Re-syncing the same pack must add 0 duplicates
+  const syncAgain = await questionEngine.syncRemotePacks(mockFetcher);
+  assert.equal(syncAgain.totalAdded, 0);
+});

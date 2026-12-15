@@ -142,6 +142,55 @@ class QuestionEngine {
   }
 
   /**
+   * Synchronizes new question packs published by the scheduled GitHub Action
+   * (`./data/questions/packs/manifest.json`). Safe & non-blocking when offline.
+   */
+  async syncRemotePacks(customPackFetcher = null) {
+    const SYNCED_PACKS_KEY = 'synced_question_packs';
+    const syncedIds = new Set(loadItem(SYNCED_PACKS_KEY, []));
+    const manifestUrl = `${this.baseUrl}/packs/manifest.json`;
+
+    const fetchJson = async (url) => {
+      if (typeof customPackFetcher === 'function') {
+        return customPackFetcher(url);
+      }
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    };
+
+    try {
+      const manifest = await fetchJson(manifestUrl);
+      const packs = Array.isArray(manifest?.packs) ? manifest.packs : [];
+      let totalAdded = 0;
+
+      for (const entry of packs) {
+        if (!entry?.id || !entry?.file || syncedIds.has(entry.id)) continue;
+        try {
+          const packData = await fetchJson(`${this.baseUrl}/packs/${entry.file}`);
+          if (!packData || typeof packData !== 'object') continue;
+          for (const lang of SUPPORTED_LANGUAGES) {
+            if (Array.isArray(packData[lang]) && packData[lang].length > 0) {
+              totalAdded += this.registerCustomQuestions(lang, packData[lang]);
+            }
+          }
+          syncedIds.add(entry.id);
+        } catch (packErr) {
+          logAppError(`QuestionEngine.syncRemotePacks(${entry.id})`, packErr);
+        }
+      }
+
+      if (syncedIds.size > 0) {
+        saveItem(SYNCED_PACKS_KEY, Array.from(syncedIds));
+      }
+      return { ok: true, totalAdded, syncedCount: syncedIds.size };
+    } catch (_) {
+      // Offline or manifest unavailable: silently keep embedded + already cached packs
+      return { ok: false, totalAdded: 0, syncedCount: syncedIds.size };
+    }
+  }
+
+  /**
    * Builds a deterministic 10-question Daily Challenge for a given YYYY-MM-DD local date.
    * Progressive difficulty: 4 easy -> 4 medium -> 2 hard across diverse categories.
    */
