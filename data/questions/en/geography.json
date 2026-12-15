@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "GEO001",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country does this red flag with a green five-pointed star belong to?",
+    "options": [
+      "Morocco",
+      "Tunisia",
+      "Algeria",
+      "Turkey"
+    ],
+    "correctAnswer": 0,
+    "hint": "This Maghreb nation lies in the northwestern corner of Africa.",
+    "explanation": "Morocco's flag features a green pentagram (Seal of Solomon) centered on a red field, officially adopted in 1915.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "MA",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GEO002",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country is represented by this vertical blue, white, and red tricolor flag?",
+    "options": [
+      "Netherlands",
+      "France",
+      "Belgium",
+      "Italy"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its capital city is crossed by the Seine River.",
+    "explanation": "France's tricolor combines the blue and red of Paris with white, and was officially adopted in 1794.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "FR",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO003",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country has this white flag with a red circle in the center?",
+    "options": [
+      "South Korea",
+      "Bangladesh",
+      "Japan",
+      "China"
+    ],
+    "correctAnswer": 2,
+    "hint": "This East Asian island nation is nicknamed the 'Land of the Rising Sun'.",
+    "explanation": "Japan's flag, known as Nisshōki or Hinomaru, symbolizes the rising sun with a crimson disc on a white background.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "JP",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO004",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which South American country does this green, yellow, and blue flag belong to?",
+    "options": [
+      "Argentina",
+      "Colombia",
+      "Peru",
+      "Brazil"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is the largest Portuguese-speaking country in the world.",
+    "explanation": "Brazil's flag features a yellow diamond on a green field enclosing a starry blue globe with the motto 'Ordem e Progresso'.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "BR",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO005",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country is represented by this flag with red and white stripes and a starry blue canton?",
+    "options": [
+      "United States",
+      "United Kingdom",
+      "Australia",
+      "Canada"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its 50 stars stand for each of its federated states.",
+    "explanation": "The United States flag features 13 stripes for the original colonies and 50 stars representing the 50 states.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "US",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO006",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country has this flag commonly known as the 'Union Jack'?",
+    "options": [
+      "Ireland",
+      "United Kingdom",
+      "New Zealand",
+      "Norway"
+    ],
+    "correctAnswer": 1,
+    "hint": "It combines the crosses of Saint George, Saint Andrew, and Saint Patrick.",
+    "explanation": "The Union Jack is the national flag of the United Kingdom of Great Britain and Northern Ireland.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "GB",
+    "countryTag": "GB"
+  },
+  {
+    "id": "GEO007",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which European country does this vertical green, white, and red flag belong to?",
+    "options": [
+      "Ireland",
+      "Mexico",
+      "Italy",
+      "Portugal"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its capital is home to the Colosseum.",
+    "explanation": "Italy's flag (il Tricolore) consists of three equal vertical stripes of green, white, and red.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "IT",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO008",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country is represented by this horizontal black, red, and gold tricolor flag?",
+    "options": [
+      "Belgium",
+      "Austria",
+      "Spain",
+      "Germany"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is the most populous member state of the European Union.",
+    "explanation": "Germany's flag consists of three equal horizontal bands of black, red, and gold.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "DE",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GEO009",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country displays a red maple leaf at the center of its flag?",
+    "options": [
+      "Canada",
+      "Switzerland",
+      "Peru",
+      "Austria"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the second-largest country in the world by land area.",
+    "explanation": "Adopted in 1965, Canada's flag features two red vertical bands flanking a white square with an 11-pointed red maple leaf.",
+    "source": "Government of Canada",
+    "language": "en",
+    "flagCode": "CA",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO010",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Which country does this red, white, and black flag featuring the Eagle of Saladin belong to?",
+    "options": [
+      "Jordan",
+      "Egypt",
+      "Algeria",
+      "Saudi Arabia"
+    ],
+    "correctAnswer": 1,
+    "hint": "The Nile River flows northward through this country to the Mediterranean.",
+    "explanation": "Egypt's flag has three horizontal bands—red, white, and black—with the golden Eagle of Saladin centered on the white stripe.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "EG",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO011",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of France?",
+    "options": [
+      "Lyon",
+      "Marseille",
+      "Paris",
+      "Bordeaux"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is nicknamed the 'City of Light'.",
+    "explanation": "Paris is the capital and most populous city of France, located along the Seine River.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO012",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Japan?",
+    "options": [
+      "Kyoto",
+      "Osaka",
+      "Hiroshima",
+      "Tokyo"
+    ],
+    "correctAnswer": 3,
+    "hint": "Formerly called Edo, it lies on the island of Honshu.",
+    "explanation": "Tokyo became Japan's imperial capital in 1868, replacing the historic capital of Kyoto.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO013",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Egypt?",
+    "options": [
+      "Cairo",
+      "Alexandria",
+      "Luxor",
+      "Aswan"
+    ],
+    "correctAnswer": 0,
+    "hint": "It lies right next to the Great Pyramids of Giza.",
+    "explanation": "Cairo is the capital of Egypt and one of the largest metropolitan areas in Africa and the Arab world.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO014",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Brazil?",
+    "options": [
+      "Rio de Janeiro",
+      "Brasília",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correctAnswer": 1,
+    "hint": "This planned modernist city was inaugurated in 1960.",
+    "explanation": "Brasília became Brazil's federal capital in 1960, succeeding Rio de Janeiro, and is a UNESCO World Heritage site.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO015",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Spain?",
+    "options": [
+      "Barcelona",
+      "Seville",
+      "Madrid",
+      "Valencia"
+    ],
+    "correctAnswer": 2,
+    "hint": "It sits in the center of the Iberian Peninsula and houses the Prado Museum.",
+    "explanation": "Madrid has been Spain's capital since the 16th century and is the nation's largest city.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GEO016",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Italy?",
+    "options": [
+      "Milan",
+      "Venice",
+      "Naples",
+      "Rome"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is famously known as the 'Eternal City'.",
+    "explanation": "Rome has been the capital of unified Italy since 1871 and surrounds the independent state of Vatican City.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO017",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of Germany?",
+    "options": [
+      "Berlin",
+      "Munich",
+      "Frankfurt",
+      "Hamburg"
+    ],
+    "correctAnswer": 0,
+    "hint": "The Brandenburg Gate is one of its most iconic landmarks.",
+    "explanation": "Berlin is Germany's capital and largest city, having been restored as the unified capital in 1990.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GEO018",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "What is the capital of the United Kingdom?",
+    "options": [
+      "Manchester",
+      "London",
+      "Edinburgh",
+      "Liverpool"
+    ],
+    "correctAnswer": 1,
+    "hint": "It sits on the River Thames and is home to Big Ben.",
+    "explanation": "London is the capital of the United Kingdom and England, stretching along the River Thames.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "GEO019",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Which is the largest continent in the world by land area?",
+    "options": [
+      "Africa",
+      "North America",
+      "Asia",
+      "Europe"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is home to China, India, and most of Russia.",
+    "explanation": "Asia covers roughly 44.5 million km², accounting for about 30% of Earth's total land area.",
+    "source": "National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "GEO020",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Which continent has no permanent civilian population and is dedicated to scientific research?",
+    "options": [
+      "Oceania",
+      "Europe",
+      "South America",
+      "Antarctica"
+    ],
+    "correctAnswer": 3,
+    "hint": "It surrounds the South Pole.",
+    "explanation": "Governed by the 1959 Antarctic Treaty, Antarctica is reserved for peaceful scientific research and has only rotating station staff.",
+    "source": "Antarctic Treaty Secretariat",
+    "language": "en"
+  },
+  {
+    "id": "GEO021",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "On which continent are Morocco, Kenya, and South Africa located?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "South America"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the world's second-largest continent by both area and population.",
+    "explanation": "Africa comprises 54 UN-recognized sovereign countries stretching from the Mediterranean Sea to Cape Agulhas.",
+    "source": "United Nations",
+    "language": "en"
+  },
+  {
+    "id": "GEO022",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Which is the smallest continent in the world by land area?",
+    "options": [
+      "Europe",
+      "Oceania",
+      "Antarctica",
+      "South America"
+    ],
+    "correctAnswer": 1,
+    "hint": "Australia makes up the vast majority of its landmass.",
+    "explanation": "Oceania (with Australia as its main landmass) covers roughly 8.5 million km², making it the smallest continent.",
+    "source": "National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "GEO023",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "On which continent does the Andes mountain range run?",
+    "options": [
+      "Asia",
+      "Africa",
+      "South America",
+      "Europe"
+    ],
+    "correctAnswer": 2,
+    "hint": "It runs along the Pacific coast from Venezuela down to Chile and Argentina.",
+    "explanation": "The Andes is the world's longest continental mountain range, stretching roughly 7,000 km along South America.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO024",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which is the largest and deepest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswer": 3,
+    "hint": "It separates Asia and Oceania from the Americas.",
+    "explanation": "The Pacific Ocean covers about 165 million km²—nearly one-third of Earth's surface—and contains the Mariana Trench.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO025",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which ocean borders Morocco's west coast and separates Europe and Africa from the Americas?",
+    "options": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Southern Ocean"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name comes from the Titan Atlas of Greek mythology.",
+    "explanation": "The Atlantic Ocean is Earth's second-largest ocean, stretching between the Americas to the west and Europe and Africa to the east.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO026",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which ocean is bordered by East Africa, India, and Australia?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after the populous country lying directly to its north.",
+    "explanation": "The Indian Ocean is the third-largest ocean on Earth, covering roughly 20% of the water on the planet's surface.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO027",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which is the smallest and shallowest of the world's five oceans?",
+    "options": [
+      "Indian Ocean",
+      "Southern Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctAnswer": 2,
+    "hint": "It surrounds the North Pole.",
+    "explanation": "The Arctic Ocean covers about 14 million km² around the North Pole and is largely covered by sea ice.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO028",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Which is the largest country in the world by total area?",
+    "options": [
+      "Canada",
+      "China",
+      "United States",
+      "Russia"
+    ],
+    "correctAnswer": 3,
+    "hint": "It spans eleven time zones across Eastern Europe and Northern Asia.",
+    "explanation": "Russia covers over 17 million km², making it by far the largest country on Earth.",
+    "source": "CIA World Factbook",
+    "language": "en"
+  },
+  {
+    "id": "GEO029",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Which country is currently the most populous in the world according to the United Nations?",
+    "options": [
+      "India",
+      "China",
+      "Indonesia",
+      "United States"
+    ],
+    "correctAnswer": 0,
+    "hint": "This South Asian nation surpassed China in 2023.",
+    "explanation": "With over 1.4 billion people, India surpassed China in 2023 to become the world's most populous nation.",
+    "source": "United Nations DESA",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GEO030",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "In which country is the Great Wall located?",
+    "options": [
+      "Japan",
+      "China",
+      "Mongolia",
+      "South Korea"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its capital is Beijing.",
+    "explanation": "The Great Wall of China is a series of fortifications built across northern China over centuries to defend imperial borders.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO031",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Which Mediterranean country is famous for its boot-shaped peninsula?",
+    "options": [
+      "Greece",
+      "Spain",
+      "Italy",
+      "Portugal"
+    ],
+    "correctAnswer": 2,
+    "hint": "The island of Sicily sits right off its southern tip.",
+    "explanation": "The Italian Peninsula extends into the Mediterranean Sea in a distinctive boot shape.",
+    "source": "National Geographic",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO032",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Which is the longest river in Africa?",
+    "options": [
+      "Congo",
+      "Niger",
+      "Zambezi",
+      "Nile"
+    ],
+    "correctAnswer": 3,
+    "hint": "It empties into the Mediterranean Sea through a wide delta in Egypt.",
+    "explanation": "Stretching about 6,650 km, the Nile flows through eleven African countries before reaching the Mediterranean Sea.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO033",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Which river flows through the city of Paris?",
+    "options": [
+      "Seine",
+      "Loire",
+      "Rhône",
+      "Garonne"
+    ],
+    "correctAnswer": 0,
+    "hint": "It empties into the English Channel at Le Havre.",
+    "explanation": "The Seine flows through the heart of Paris past landmarks like Notre-Dame and the Eiffel Tower before reaching the English Channel.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO034",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Which South American river has the largest water discharge in the world?",
+    "options": [
+      "Paraná",
+      "Amazon",
+      "Orinoco",
+      "São Francisco"
+    ],
+    "correctAnswer": 1,
+    "hint": "It shares its name with Earth's largest tropical rainforest.",
+    "explanation": "The Amazon accounts for roughly one-fifth of all river freshwater flowing into the world's oceans.",
+    "source": "National Geographic",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO035",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "easy",
+    "question": "What is Earth's highest mountain above sea level?",
+    "options": [
+      "K2",
+      "Mount Kilimanjaro",
+      "Mount Everest",
+      "Mont Blanc"
+    ],
+    "correctAnswer": 2,
+    "hint": "It rises to 8,848.86 meters in the Himalayas.",
+    "explanation": "Located on the border between Nepal and China (Tibet), Mount Everest is the highest peak above sea level.",
+    "source": "National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "GEO036",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "easy",
+    "question": "Which mountain range forms a natural border between France and Spain?",
+    "options": [
+      "The Alps",
+      "The Carpathians",
+      "The Apennines",
+      "The Pyrenees"
+    ],
+    "correctAnswer": 3,
+    "hint": "The principality of Andorra lies nestled within this range.",
+    "explanation": "The Pyrenees stretch roughly 430 km from the Bay of Biscay to the Mediterranean Sea, separating France and Spain.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GEO037",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "easy",
+    "question": "Which is the largest hot desert in the world?",
+    "options": [
+      "Sahara",
+      "Gobi Desert",
+      "Kalahari Desert",
+      "Atacama Desert"
+    ],
+    "correctAnswer": 0,
+    "hint": "It stretches across North Africa from the Atlantic Ocean to the Red Sea.",
+    "explanation": "Covering about 9.2 million km², the Sahara is the largest hot desert on Earth.",
+    "source": "National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "GEO038",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "easy",
+    "question": "Which vast semi-arid desert spans Botswana, Namibia, and South Africa?",
+    "options": [
+      "Mojave Desert",
+      "Kalahari Desert",
+      "Karakum Desert",
+      "Sonoran Desert"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is located in Southern Africa.",
+    "explanation": "The Kalahari Desert covers around 900,000 km² across Southern Africa, primarily in Botswana.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO039",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "easy",
+    "question": "In which U.S. city does the Statue of Liberty stand?",
+    "options": [
+      "Washington, D.C.",
+      "Chicago",
+      "New York City",
+      "Boston"
+    ],
+    "correctAnswer": 2,
+    "hint": "This metropolis is nicknamed 'The Big Apple'.",
+    "explanation": "Gifted by France in 1886, the Statue of Liberty stands on Liberty Island in New York Harbor.",
+    "source": "National Park Service",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO040",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "easy",
+    "question": "Which major Turkish metropolis straddles both Europe and Asia?",
+    "options": [
+      "Ankara",
+      "Izmir",
+      "Antalya",
+      "Istanbul"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is divided by the Bosphorus Strait.",
+    "explanation": "Formerly Byzantium and Constantinople, Istanbul is Turkey's largest city and bridges Europe and Asia across the Bosphorus.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO041",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which country has this red flag featuring a bold white cross in the center?",
+    "options": [
+      "Switzerland",
+      "Denmark",
+      "Austria",
+      "Sweden"
+    ],
+    "correctAnswer": 0,
+    "hint": "Along with Vatican City, it is one of only two square national flags in the world.",
+    "explanation": "Switzerland's flag displays a centered white cross on a red field and inspired the emblem of the International Red Cross.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "CH",
+    "countryTag": "CH"
+  },
+  {
+    "id": "GEO042",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which East Asian country is represented by this white flag with a red-and-blue circle surrounded by four trigrams?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "Thailand",
+      "Vietnam"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its flag is called the Taegeukgi and its capital is Seoul.",
+    "explanation": "South Korea's flag (Taegeukgi) depicts the red-and-blue Taegeuk symbol of balance framed by four black trigrams.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "KR",
+    "countryTag": "KR"
+  },
+  {
+    "id": "GEO043",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which African country does this six-color flag with a horizontal Y-shape belong to?",
+    "options": [
+      "Kenya",
+      "Nigeria",
+      "South Africa",
+      "Ghana"
+    ],
+    "correctAnswer": 2,
+    "hint": "Adopted in 1994, it symbolizes national unity after apartheid.",
+    "explanation": "South Africa's flag combines six colors with a green Y-shape symbolizing the convergence of diverse communities.",
+    "source": "South African Government",
+    "language": "en",
+    "flagCode": "ZA",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO044",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which country is represented by this green, white, and red flag featuring an eagle holding a snake?",
+    "options": [
+      "Italy",
+      "Colombia",
+      "Peru",
+      "Mexico"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its central emblem recalls the Aztec legend of the founding of Tenochtitlan.",
+    "explanation": "Mexico's flag features a golden eagle perched on a prickly pear cactus devouring a serpent, rooted in Aztec heritage.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "MX",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GEO045",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which country does this red flag with a white crescent and five-pointed star belong to?",
+    "options": [
+      "Turkey",
+      "Tunisia",
+      "Pakistan",
+      "Algeria"
+    ],
+    "correctAnswer": 0,
+    "hint": "Unlike Tunisia's flag, its crescent and star are placed directly on the red field without a white circle.",
+    "explanation": "Turkey's flag (Ay Yıldız) features a white crescent and star directly on a crimson background.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "TR",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO046",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which Mediterranean country has this flag with nine blue-and-white stripes and a white cross?",
+    "options": [
+      "Finland",
+      "Greece",
+      "Uruguay",
+      "Argentina"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its nine stripes correspond to the nine syllables of its independence motto.",
+    "explanation": "Greece's flag features nine alternating blue and white stripes symbolizing the Aegean Sea, with a white cross in the upper hoist.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "GR",
+    "countryTag": "GR"
+  },
+  {
+    "id": "GEO047",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which Scandinavian country is represented by this blue flag with a yellow Nordic cross?",
+    "options": [
+      "Norway",
+      "Finland",
+      "Sweden",
+      "Denmark"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its capital city is Stockholm.",
+    "explanation": "Sweden's flag features a golden-yellow Nordic cross on a blue field, derived from the country's royal coat of arms.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "SE",
+    "countryTag": "SE"
+  },
+  {
+    "id": "GEO048",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which South American country does this light-blue and white flag with the 'Sun of May' belong to?",
+    "options": [
+      "Uruguay",
+      "Chile",
+      "Colombia",
+      "Argentina"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its capital is Buenos Aires.",
+    "explanation": "Argentina's flag has three horizontal bands—light blue, white, light blue—centered with the golden Sun of May.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "AR",
+    "countryTag": "AR"
+  },
+  {
+    "id": "GEO049",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which country is represented by this saffron, white, and green flag centered with the Ashoka Chakra wheel?",
+    "options": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Indonesia"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its navy-blue wheel has 24 spokes.",
+    "explanation": "India's flag (Tiranga) features horizontal bands of saffron, white, and green with the 24-spoke Ashoka Chakra in the center.",
+    "source": "Government of India",
+    "language": "en",
+    "flagCode": "IN",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GEO050",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Which country has this blue flag featuring the Union Jack, a large seven-pointed star, and the Southern Cross?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "United Kingdom",
+      "Canada"
+    ],
+    "correctAnswer": 1,
+    "hint": "Unlike New Zealand's flag, its stars are all white and include the Commonwealth Star.",
+    "explanation": "Australia's flag displays the Union Jack, the seven-pointed Commonwealth Star, and the white stars of the Southern Cross.",
+    "source": "Australian Government",
+    "language": "en",
+    "flagCode": "AU",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO051",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correctAnswer": 2,
+    "hint": "It was purpose-built in the 20th century as a compromise between Sydney and Melbourne.",
+    "explanation": "Selected in 1908 to settle the rivalry between Sydney and Melbourne, Canberra is Australia's planned federal capital.",
+    "source": "Australian Government",
+    "language": "en",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO052",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Montreal",
+      "Vancouver",
+      "Ottawa"
+    ],
+    "correctAnswer": 3,
+    "hint": "It sits in Ontario across the river from Quebec.",
+    "explanation": "Chosen by Queen Victoria in 1857, Ottawa is Canada's federal capital and seat of Parliament.",
+    "source": "Government of Canada",
+    "language": "en",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO053",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Turkey?",
+    "options": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Bursa"
+    ],
+    "correctAnswer": 0,
+    "hint": "It replaced Istanbul as capital when the Turkish Republic was established in 1923.",
+    "explanation": "Located in central Anatolia, Ankara became Turkey's capital on October 13, 1923.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO054",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Kenya?",
+    "options": [
+      "Mombasa",
+      "Nairobi",
+      "Kampala",
+      "Dodoma"
+    ],
+    "correctAnswer": 1,
+    "hint": "This East African metropolis has a wildlife national park right next to its skyline.",
+    "explanation": "Nairobi is the capital of Kenya and hosts the headquarters of the United Nations Environment Programme (UNEP).",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "KE"
+  },
+  {
+    "id": "GEO055",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Peru?",
+    "options": [
+      "Cusco",
+      "Quito",
+      "Lima",
+      "La Paz"
+    ],
+    "correctAnswer": 2,
+    "hint": "Founded in 1535 on the Pacific coast, it served as the capital of the Viceroyalty of Peru.",
+    "explanation": "Lima is Peru's capital and largest city, and its historic center is a UNESCO World Heritage site.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "PE"
+  },
+  {
+    "id": "GEO056",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "What is the capital of Thailand?",
+    "options": [
+      "Chiang Mai",
+      "Phuket",
+      "Hanoi",
+      "Bangkok"
+    ],
+    "correctAnswer": 3,
+    "hint": "Known locally as Krung Thep, it lies along the Chao Phraya River.",
+    "explanation": "Bangkok has served as Thailand's capital since 1782 and is a major economic and cultural hub of Southeast Asia.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "TH"
+  },
+  {
+    "id": "GEO057",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Which European river flows through or borders ten countries, including Austria, Hungary, and Romania?",
+    "options": [
+      "Danube",
+      "Rhine",
+      "Elbe",
+      "Vistula"
+    ],
+    "correctAnswer": 0,
+    "hint": "It flows through four national capitals: Vienna, Bratislava, Budapest, and Belgrade.",
+    "explanation": "Rising in Germany and emptying into the Black Sea, the Danube flows through or borders 10 countries—more than any other river.",
+    "source": "ICPDR",
+    "language": "en",
+    "countryTag": "AT"
+  },
+  {
+    "id": "GEO058",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "On which African river are the famous Victoria Falls located?",
+    "options": [
+      "Congo",
+      "Zambezi",
+      "Limpopo",
+      "Niger"
+    ],
+    "correctAnswer": 1,
+    "hint": "The waterfall sits on the border between Zambia and Zimbabwe.",
+    "explanation": "Victoria Falls (locally Mosi-oa-Tunya, 'The Smoke That Thunders') is formed by the Zambezi River between Zambia and Zimbabwe.",
+    "source": "UNESCO",
+    "language": "en"
+  },
+  {
+    "id": "GEO059",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Which major Southeast Asian river empties into the South China Sea through a vast delta in southern Vietnam?",
+    "options": [
+      "Ganges",
+      "Indus",
+      "Mekong",
+      "Yellow River"
+    ],
+    "correctAnswer": 2,
+    "hint": "It flows through China, Laos, Cambodia, and Vietnam, among other countries.",
+    "explanation": "Stretching about 4,350 km, the Mekong sustains tens of millions of people across mainland Southeast Asia.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO060",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Which two rivers frame the historic region of Mesopotamia?",
+    "options": [
+      "Nile and Jordan",
+      "Ganges and Brahmaputra",
+      "Amu Darya and Syr Darya",
+      "Tigris and Euphrates"
+    ],
+    "correctAnswer": 3,
+    "hint": "The Greek name Mesopotamia literally means 'between rivers'.",
+    "explanation": "Rising in eastern Turkey, the Tigris and Euphrates flow through Iraq and meet to form the Shatt al-Arab.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO061",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "What is the highest mountain on the African continent?",
+    "options": [
+      "Mount Kilimanjaro",
+      "Mount Kenya",
+      "Jebel Toubkal",
+      "Mount Stanley"
+    ],
+    "correctAnswer": 0,
+    "hint": "This snow-capped dormant volcano stands in northeastern Tanzania.",
+    "explanation": "Rising to 5,895 meters in Tanzania, Mount Kilimanjaro is Africa's highest peak and the world's tallest free-standing mountain.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "TZ"
+  },
+  {
+    "id": "GEO062",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "What is the highest mountain in the Americas, located in the Argentine Andes?",
+    "options": [
+      "Chimborazo",
+      "Aconcagua",
+      "Huascarán",
+      "Cotopaxi"
+    ],
+    "correctAnswer": 1,
+    "hint": "It rises to 6,961 meters near the Chilean border.",
+    "explanation": "Located in Argentina's Mendoza Province, Aconcagua is the highest peak in both the Western and Southern Hemispheres.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "AR"
+  },
+  {
+    "id": "GEO063",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "What is the highest mountain in the Alps?",
+    "options": [
+      "Matterhorn",
+      "Jungfrau",
+      "Mont Blanc",
+      "Monte Rosa"
+    ],
+    "correctAnswer": 2,
+    "hint": "It rises to around 4,806 meters along the French-Italian border.",
+    "explanation": "Mont Blanc is the highest peak in the Alps and Western Europe, straddling France and Italy.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO064",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "Which 3,776-meter conical volcano is the highest mountain in Japan?",
+    "options": [
+      "Mount Aso",
+      "Mount Kita",
+      "Mount Ontake",
+      "Mount Fuji"
+    ],
+    "correctAnswer": 3,
+    "hint": "It was famously depicted in Hokusai's woodblock prints.",
+    "explanation": "Mount Fuji is an iconic stratovolcano southwest of Tokyo and a UNESCO World Heritage cultural site.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO065",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Which desert in northern Chile is considered the driest non-polar desert on Earth?",
+    "options": [
+      "Atacama Desert",
+      "Patagonian Desert",
+      "Sechura Desert",
+      "Sonoran Desert"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its ultra-dry, clear skies host some of the world's largest astronomical observatories.",
+    "explanation": "Framed by the cold Humboldt Current and the Andes rain shadow, parts of the Atacama receive almost no measurable rainfall.",
+    "source": "National Geographic",
+    "language": "en",
+    "countryTag": "CL"
+  },
+  {
+    "id": "GEO066",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Which vast cold desert spans northern China and southern Mongolia?",
+    "options": [
+      "Thar Desert",
+      "Gobi Desert",
+      "Dasht-e Kavir",
+      "Negev Desert"
+    ],
+    "correctAnswer": 1,
+    "hint": "Important branches of the ancient Silk Road passed along its edges.",
+    "explanation": "Covering about 1.3 million km², the Gobi is a rain-shadow desert known for extreme temperature swings and freezing winters.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO067",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Which vast sand desert, whose name translates as 'The Empty Quarter', covers the southern Arabian Peninsula?",
+    "options": [
+      "An-Nafud",
+      "Syrian Desert",
+      "Rub' al Khali",
+      "Sinai Desert"
+    ],
+    "correctAnswer": 2,
+    "hint": "It lies mainly in Saudi Arabia, extending into Oman, Yemen, and the UAE.",
+    "explanation": "The Rub' al Khali is the largest continuous sand desert (erg) in the world, covering roughly 650,000 km².",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "SA"
+  },
+  {
+    "id": "GEO068",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Between which two countries does the world's longest international land border run?",
+    "options": [
+      "Russia and Kazakhstan",
+      "Argentina and Chile",
+      "China and Mongolia",
+      "Canada and the United States"
+    ],
+    "correctAnswer": 3,
+    "hint": "Including the Alaska boundary, it stretches roughly 8,891 kilometers.",
+    "explanation": "The Canada–United States border spans about 8,891 km, making it the longest international land border on Earth.",
+    "source": "International Boundary Commission",
+    "language": "en",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO069",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Which roughly 14-kilometer-wide strait separates Morocco from Spain?",
+    "options": [
+      "Strait of Gibraltar",
+      "Strait of Messina",
+      "Strait of Hormuz",
+      "Bosphorus Strait"
+    ],
+    "correctAnswer": 0,
+    "hint": "It connects the Mediterranean Sea to the Atlantic Ocean.",
+    "explanation": "The Strait of Gibraltar separates Africa and Europe and takes its name from Jabal Tariq ('Mountain of Tariq').",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GEO070",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Which is the only country with which Portugal shares a land border?",
+    "options": [
+      "France",
+      "Spain",
+      "Morocco",
+      "Andorra"
+    ],
+    "correctAnswer": 1,
+    "hint": "Together, these two countries occupy almost the entire Iberian Peninsula.",
+    "explanation": "Bounded by the Atlantic Ocean to the west and south, Portugal shares its only land border (about 1,214 km) with Spain.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "GEO071",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "In which city of the United Arab Emirates does the Burj Khalifa, the world's tallest building, stand?",
+    "options": [
+      "Abu Dhabi",
+      "Sharjah",
+      "Dubai",
+      "Doha"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is the most populous city in the UAE, famous for its palm-shaped artificial islands.",
+    "explanation": "Inaugurated in 2010 in Dubai, the Burj Khalifa stands 828 meters tall.",
+    "source": "CTBUH",
+    "language": "en",
+    "countryTag": "AE"
+  },
+  {
+    "id": "GEO072",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "Which Japanese city served as the country's imperial capital for over a thousand years before 1868?",
+    "options": [
+      "Osaka",
+      "Nagasaki",
+      "Sapporo",
+      "Kyoto"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is renowned for its traditional wooden houses, Buddhist temples, and Shinto shrines.",
+    "explanation": "Founded in 794 as Heian-kyō, Kyoto remained Japan's imperial capital until the court moved to Tokyo in 1868.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO073",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "In which Australian city is the iconic sail-roofed Opera House located?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Adelaide"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is Australia's most populous city, located in New South Wales.",
+    "explanation": "Designed by Danish architect Jørn Utzon and opened in 1973, the Sydney Opera House is a UNESCO World Heritage site.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO074",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "medium",
+    "question": "Which Southeast Asian nation is the world's largest archipelagic country, comprising over 17,000 islands?",
+    "options": [
+      "Philippines",
+      "Indonesia",
+      "Japan",
+      "Malaysia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its major islands include Java, Sumatra, Bali, and much of Borneo.",
+    "explanation": "Stretching between the Indian and Pacific Oceans across over 17,000 islands, Indonesia is the largest archipelagic state on Earth.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "ID"
+  },
+  {
+    "id": "GEO075",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "medium",
+    "question": "Which of these South American countries is completely landlocked?",
+    "options": [
+      "Uruguay",
+      "Ecuador",
+      "Paraguay",
+      "Colombia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Along with Bolivia, it is one of only two landlocked nations in South America.",
+    "explanation": "Paraguay and Bolivia are the only two South American countries without direct access to the ocean.",
+    "source": "CIA World Factbook",
+    "language": "en"
+  },
+  {
+    "id": "GEO076",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which Caribbean nation has this green, black, and gold flag—the only national flag in the world with no red, white, or blue?",
+    "options": [
+      "Cuba",
+      "Panama",
+      "Brazil",
+      "Jamaica"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its capital is Kingston and it is the birthplace of reggae music.",
+    "explanation": "Adopted in 1962, Jamaica's flag is the only current sovereign national flag that contains none of the colors red, white, or blue.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "JM",
+    "countryTag": "JM"
+  },
+  {
+    "id": "GEO077",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which Central American country does this quartered white, blue, and red flag with two stars belong to?",
+    "options": [
+      "Panama",
+      "Cuba",
+      "Chile",
+      "Uruguay"
+    ],
+    "correctAnswer": 0,
+    "hint": "A famous interoceanic canal cuts across its isthmus.",
+    "explanation": "Panama's flag consists of four quarters—white with a blue star, solid red, solid blue, and white with a red star.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "PA",
+    "countryTag": "PA"
+  },
+  {
+    "id": "GEO078",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which South American country has this flag with nine white-and-blue stripes and a golden sun in the canton?",
+    "options": [
+      "Argentina",
+      "Uruguay",
+      "Greece",
+      "Chile"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its capital is Montevideo, situated on the Río de la Plata.",
+    "explanation": "Uruguay's flag features nine alternating white and blue stripes for its original nine departments and the Sun of May in the canton.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "UY",
+    "countryTag": "UY"
+  },
+  {
+    "id": "GEO079",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which South Asian country does this dark green flag with a slightly off-center red disc belong to?",
+    "options": [
+      "Pakistan",
+      "Japan",
+      "Bangladesh",
+      "Indonesia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its capital is Dhaka, situated in the Ganges–Brahmaputra delta.",
+    "explanation": "Bangladesh's red disc is deliberately offset slightly toward the hoist so that it appears centered when flying in the wind.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "BD",
+    "countryTag": "BD"
+  },
+  {
+    "id": "GEO080",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which Gulf country has this maroon-and-white flag separated by a nine-point serrated edge?",
+    "options": [
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Jordan",
+      "Qatar"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its capital is Doha and it has the widest length-to-height aspect ratio of any national flag.",
+    "explanation": "Qatar's flag features a distinctive maroon field separated from a white hoist band by nine white triangles, with an 11:28 ratio.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "QA",
+    "countryTag": "QA"
+  },
+  {
+    "id": "GEO081",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which West African country flies this red, gold, and green flag with a black five-pointed star in the center?",
+    "options": [
+      "Ghana",
+      "Senegal",
+      "Cameroon",
+      "Mali"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its capital is Accra and it gained independence in 1957.",
+    "explanation": "Adopted in 1957, Ghana's flag introduced the black star of African freedom on horizontal Pan-African stripes.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "flagCode": "GH",
+    "countryTag": "GH"
+  },
+  {
+    "id": "GEO082",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which East African country is represented by this flag with a yellow-edged black diagonal band between green and blue triangles?",
+    "options": [
+      "Kenya",
+      "Tanzania",
+      "South Africa",
+      "Nigeria"
+    ],
+    "correctAnswer": 1,
+    "hint": "Formed in 1964 from the union of Tanganyika and Zanzibar, it is home to Mount Kilimanjaro.",
+    "explanation": "Tanzania's flag merges the green and black colors of Tanganyika with the blue of Zanzibar.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "TZ",
+    "countryTag": "TZ"
+  },
+  {
+    "id": "GEO083",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Which Southeast Asian country has this red flag centered with a large five-pointed yellow star?",
+    "options": [
+      "China",
+      "Thailand",
+      "Vietnam",
+      "Indonesia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its capital is Hanoi and its largest city is Ho Chi Minh City.",
+    "explanation": "Vietnam's flag displays a single large golden five-pointed star centered on a red background.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "flagCode": "VN",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO084",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "What is the capital of New Zealand, also the world's southernmost capital of a sovereign state?",
+    "options": [
+      "Auckland",
+      "Christchurch",
+      "Queenstown",
+      "Wellington"
+    ],
+    "correctAnswer": 3,
+    "hint": "It sits at the southern tip of the North Island along Cook Strait.",
+    "explanation": "Located at latitude 41°17' S, Wellington is the southernmost national capital in the world.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "NZ"
+  },
+  {
+    "id": "GEO085",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "What is the capital of Vietnam?",
+    "options": [
+      "Hanoi",
+      "Ho Chi Minh City",
+      "Huế",
+      "Da Nang"
+    ],
+    "correctAnswer": 0,
+    "hint": "It lies in northern Vietnam on the Red River Delta.",
+    "explanation": "Hanoi has served as the capital of unified Vietnam since 1976, while Ho Chi Minh City is its largest economic hub.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO086",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "What is the capital of Colombia, perched over 2,600 meters high in the Andes?",
+    "options": [
+      "Medellín",
+      "Bogotá",
+      "Cali",
+      "Cartagena"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is home to the renowned Gold Museum (Museo del Oro).",
+    "explanation": "Sitting on a high Andean plateau at 2,640 meters, Bogotá is one of the highest capital cities in the world.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "CO"
+  },
+  {
+    "id": "GEO087",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "Which city, purpose-built in the 1960s, is the capital of Pakistan?",
+    "options": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Peshawar"
+    ],
+    "correctAnswer": 2,
+    "hint": "It replaced Karachi as the country's federal capital.",
+    "explanation": "Built in the 1960s at the foot of the Margalla Hills, Islamabad officially became Pakistan's capital in 1967.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "PK"
+  },
+  {
+    "id": "GEO088",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "In which ocean is the Mariana Trench, containing Earth's deepest known point (Challenger Deep), located?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Southern Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswer": 3,
+    "hint": "It lies east of the Philippines near the island of Guam.",
+    "explanation": "Located in the western Pacific Ocean, the Mariana Trench reaches roughly 10,935 meters at Challenger Deep.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO089",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Which sea in the North Atlantic is the only sea on Earth with no land boundaries, defined solely by ocean currents?",
+    "options": [
+      "Sargasso Sea",
+      "Bering Sea",
+      "Tasman Sea",
+      "Andaman Sea"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is named after the floating brown seaweed mats found across its waters.",
+    "explanation": "The Sargasso Sea is bounded entirely by four ocean currents forming the North Atlantic Subtropical Gyre.",
+    "source": "NOAA",
+    "language": "en"
+  },
+  {
+    "id": "GEO090",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Which notoriously rough body of water separates South America's Cape Horn from the Antarctic Peninsula?",
+    "options": [
+      "Strait of Magellan",
+      "Drake Passage",
+      "Bass Strait",
+      "Bering Strait"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after a 16th-century English navigator.",
+    "explanation": "About 800 km wide, the Drake Passage connects the Atlantic and Pacific Oceans between Cape Horn and Antarctica.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO091",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Which sovereign kingdom in Southern Africa is completely surrounded by South Africa?",
+    "options": [
+      "Eswatini",
+      "Botswana",
+      "Lesotho",
+      "Malawi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Nicknamed the 'Kingdom in the Sky', its capital is Maseru.",
+    "explanation": "Along with San Marino and Vatican City, Lesotho is one of only three sovereign states completely enclaved within a single country.",
+    "source": "CIA World Factbook",
+    "language": "en",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO092",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Which artificial waterway opened in 1869 directly connects the Mediterranean Sea to the Red Sea?",
+    "options": [
+      "Panama Canal",
+      "Corinth Canal",
+      "Kiel Canal",
+      "Suez Canal"
+    ],
+    "correctAnswer": 3,
+    "hint": "It cuts through the isthmus between mainland Egypt and the Sinai Peninsula.",
+    "explanation": "Stretching 193 km through Egypt, the Suez Canal lets ships travel between Europe and Asia without rounding southern Africa.",
+    "source": "Suez Canal Authority",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO093",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Which roughly 85-kilometer-wide strait separates Russia (Asia) from Alaska (North America)?",
+    "options": [
+      "Bering Strait",
+      "Davis Strait",
+      "Strait of Malacca",
+      "Torres Strait"
+    ],
+    "correctAnswer": 0,
+    "hint": "The International Date Line passes right between the Diomede Islands in its center.",
+    "explanation": "The Bering Strait connects the Pacific and Arctic Oceans and separates eastern Siberia from Alaska.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO094",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Which is the longest river in Asia, flowing entirely within China to reach Shanghai?",
+    "options": [
+      "Yellow River",
+      "Yangtze",
+      "Mekong",
+      "Ob"
+    ],
+    "correctAnswer": 1,
+    "hint": "The massive Three Gorges Dam is built across it.",
+    "explanation": "At roughly 6,300 km, the Yangtze (Chang Jiang) is Asia's longest river and the third-longest in the world.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO095",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Which is the longest river in Europe, emptying into the Caspian Sea?",
+    "options": [
+      "Danube",
+      "Dnieper",
+      "Volga",
+      "Don"
+    ],
+    "correctAnswer": 2,
+    "hint": "It flows entirely through European Russia.",
+    "explanation": "Stretching 3,531 km through western Russia, the Volga is Europe's longest river and empties into the landlocked Caspian Sea.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO096",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Which major West African river curves northward toward the Sahel in Mali before emptying into the Gulf of Guinea in Nigeria?",
+    "options": [
+      "Senegal",
+      "Volta",
+      "Congo",
+      "Niger"
+    ],
+    "correctAnswer": 3,
+    "hint": "It flows past Bamako, Timbuktu, and Niamey.",
+    "explanation": "Stretching about 4,180 km, the Niger is West Africa's principal river, flowing through Guinea, Mali, Niger, Benin, and Nigeria.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "NG"
+  },
+  {
+    "id": "GEO097",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "hard",
+    "question": "What is the highest mountain peak in North America, located in Alaska?",
+    "options": [
+      "Denali",
+      "Mount Logan",
+      "Mount Rainier",
+      "Pico de Orizaba"
+    ],
+    "correctAnswer": 0,
+    "hint": "Rising to 6,190 meters, its name means 'The High One' in the Koyukon language.",
+    "explanation": "Located in the Alaska Range at 6,190 meters, Denali is North America's tallest mountain.",
+    "source": "U.S. Geological Survey",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO098",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "hard",
+    "question": "Which Russian mountain range traditionally marks the geographic boundary between Europe and Asia?",
+    "options": [
+      "Caucasus",
+      "Ural Mountains",
+      "Altai Mountains",
+      "Sayan Mountains"
+    ],
+    "correctAnswer": 1,
+    "hint": "It runs roughly 2,500 kilometers north to south from the Arctic coast to the Kazakh steppe.",
+    "explanation": "The Ural Mountains form the conventional physiographic boundary dividing Europe from Asia across Russia.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "GEO099",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "hard",
+    "question": "Which vast shifting-sand desert fills the Tarim Basin in northwestern China (Xinjiang)?",
+    "options": [
+      "Kyzylkum Desert",
+      "Dasht-e Lut",
+      "Taklamakan Desert",
+      "Thar Desert"
+    ],
+    "correctAnswer": 2,
+    "hint": "Silk Road caravans skirted its northern and southern oases rather than crossing its interior.",
+    "explanation": "Framed by the Tian Shan and Kunlun Mountains, the Taklamakan is one of the world's largest shifting-sand deserts.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO100",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "hard",
+    "question": "Which coastal desert in Southern Africa along the Atlantic Ocean is considered the world's oldest desert?",
+    "options": [
+      "Kalahari Desert",
+      "Karoo Desert",
+      "Danakil Desert",
+      "Namib Desert"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its towering red dunes at Sossusvlei lend their name to an African nation.",
+    "explanation": "Having endured arid conditions for at least 55 million years, the Namib Desert stretches along Namibia's Atlantic coast.",
+    "source": "UNESCO",
+    "language": "en"
+  }
+]

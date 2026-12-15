@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "NAT001",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Quel est l'animal terrestre le plus rapide du monde en vitesse de pointe ?",
+    "options": [
+      "Le cheval pur-sang",
+      "L'antilope springbok",
+      "Le guépard",
+      "Le lion"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ce félin tacheté vit principalement en Afrique.",
+    "explanation": "Le guépard (Acinonyx jubatus) peut atteindre une vitesse de pointe d'environ 100 à 110 km/h sur de courtes distances.",
+    "source": "National Geographic — Cheetah",
+    "language": "fr"
+  },
+  {
+    "id": "NAT002",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand animal vivant actuellement sur Terre ?",
+    "options": [
+      "La baleine bleue",
+      "Le requin-baleine",
+      "L'éléphant d'Afrique",
+      "Le calmar géant"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est un mammifère marin qui se nourrit surtout de krill.",
+    "explanation": "La baleine bleue (Balaenoptera musculus) peut mesurer jusqu'à 30 mètres de long et peser plus de 150 tonnes.",
+    "source": "WWF / NOAA Fisheries",
+    "language": "fr"
+  },
+  {
+    "id": "NAT003",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "À quelle classe de vertébrés appartiennent les dauphins ?",
+    "options": [
+      "Les poissons",
+      "Les amphibiens",
+      "Les reptiles",
+      "Les mammifères"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ils respirent de l'air avec des poumons et allaitent leurs petits.",
+    "explanation": "Les dauphins sont des mammifères marins (cétacés) : ils ont le sang chaud, respirent par un évent relié aux poumons et allaitent leurs jeunes.",
+    "source": "NOAA Fisheries — Dolphins",
+    "language": "fr"
+  },
+  {
+    "id": "NAT004",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Combien de pattes possède une araignée ?",
+    "options": [
+      "12",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est un arachnide, et non un insecte.",
+    "explanation": "Contrairement aux insectes qui ont 6 pattes, les araignées sont des arachnides dotés de 8 pattes locomotrices.",
+    "source": "Encyclopædia Britannica — Spider",
+    "language": "fr"
+  },
+  {
+    "id": "NAT005",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "De quelle plante le panda géant se nourrit-il presque exclusivement ?",
+    "options": [
+      "Le nénuphar",
+      "L'eucalyptus",
+      "Le bambou",
+      "L'acacia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il peut en consommer plus de 12 kg par jour.",
+    "explanation": "Bien que classé dans l'ordre des carnivores, le panda géant (Ailuropoda melanoleuca) tire environ 99 % de son alimentation du bambou.",
+    "source": "WWF — Giant Panda",
+    "language": "fr"
+  },
+  {
+    "id": "NAT006",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Quel est le seul groupe de mammifères capables de pratiquer un véritable vol battu soutenu ?",
+    "options": [
+      "Les phalangers volants",
+      "Les chauves-souris",
+      "Les écureuils volants",
+      "Les lémuriens volants"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elles appartiennent à l'ordre des chiroptères.",
+    "explanation": "Alors que certains mammifères planent, les chauves-souris sont les seuls mammifères capables de voler activement grâce à leurs ailes membraneuses.",
+    "source": "Smithsonian National Museum of Natural History",
+    "language": "fr"
+  },
+  {
+    "id": "NAT007",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Quelle partie d'une plante absorbe principalement l'eau et les sels minéraux du sol ?",
+    "options": [
+      "Les étamines",
+      "L'écorce",
+      "Les pétales",
+      "Les racines"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elles ancrent aussi la plante dans la terre.",
+    "explanation": "Les racines, grâce à leurs poils absorbants, puisent l'eau et les nutriments minéraux dans le sol et assurent la fixation de la plante.",
+    "source": "Encyclopædia Britannica — Root",
+    "language": "fr"
+  },
+  {
+    "id": "NAT008",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Quel gaz les plantes absorbent-elles principalement dans l'air pour réaliser la photosynthèse ?",
+    "options": [
+      "Le méthane (CH4)",
+      "L'azote (N2)",
+      "Le dioxyde de carbone (CO2)",
+      "L'hélium (He)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il entre dans les feuilles par de minuscules pores appelés stomates.",
+    "explanation": "Lors de la photosynthèse, les plantes absorbent le CO2 atmosphérique via leurs stomates et libèrent du dioxygène (O2).",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "fr"
+  },
+  {
+    "id": "NAT009",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on le transfert du pollen d'une fleur à une autre, souvent assuré par les abeilles ou le vent ?",
+    "options": [
+      "La décomposition",
+      "La pollinisation",
+      "La transpiration",
+      "La germination"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette étape est indispensable à la formation de nombreux fruits et graines.",
+    "explanation": "La pollinisation transporte le pollen des organes mâles (étamines) vers l'organe femelle (pistil), permettant la fécondation des plantes à fleurs.",
+    "source": "FAO — Pollinators",
+    "language": "fr"
+  },
+  {
+    "id": "NAT010",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Quelle famille de plantes est spécialement adaptée aux déserts grâce à ses tiges charnues qui stockent l'eau et à ses épines ?",
+    "options": [
+      "Les nénuphars",
+      "Les mousses",
+      "Les cactus",
+      "Les fougères"
+    ],
+    "correctAnswer": 2,
+    "hint": "On les trouve naturellement surtout sur le continent américain.",
+    "explanation": "Les cactus (Cactaceae) réduisent la perte d'eau grâce à des feuilles transformées en épines et emmagasinent l'eau dans leurs tiges succulentes.",
+    "source": "Encyclopædia Britannica — Cactus",
+    "language": "fr"
+  },
+  {
+    "id": "NAT011",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Comment qualifie-t-on un arbre qui perd la majorité de ses feuilles chaque automne ?",
+    "options": [
+      "Un conifère persistant",
+      "Une plante aquatique",
+      "Une plante carnivore",
+      "Un arbre à feuilles caduques"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le chêne et l'érable en sont des exemples courants.",
+    "explanation": "Les arbres caducs (ou décidus) perdent leurs feuilles à l'approche de l'hiver pour limiter la perte d'eau et résister au gel.",
+    "source": "Encyclopædia Britannica — Deciduous Forest",
+    "language": "fr"
+  },
+  {
+    "id": "NAT012",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand et le plus profond océan de la Terre ?",
+    "options": [
+      "L'océan Pacifique",
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Arctique"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il couvre près d'un tiers de la surface terrestre.",
+    "explanation": "L'océan Pacifique s'étend sur environ 165 millions de km² et abrite la fosse des Mariannes, le point le plus profond des océans.",
+    "source": "NOAA — Ocean Facts",
+    "language": "fr"
+  },
+  {
+    "id": "NAT013",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Environ quel pourcentage de la surface de la Terre est recouvert par les océans et les mers ?",
+    "options": [
+      "Environ 71 %",
+      "Environ 50 %",
+      "Environ 90 %",
+      "Environ 30 %"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est pourquoi on surnomme la Terre la « planète bleue ».",
+    "explanation": "Les océans et mers recouvrent environ 71 % de la surface du globe et contiennent près de 97 % de toute l'eau de la planète.",
+    "source": "USGS Water Science School",
+    "language": "fr"
+  },
+  {
+    "id": "NAT014",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel phénomène naturel provoque la montée et la descente régulières du niveau de la mer chaque jour ?",
+    "options": [
+      "Les tsunamis",
+      "Les moussons",
+      "Les marées",
+      "Les icebergs"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elles sont causées principalement par l'attraction gravitationnelle de la Lune et du Soleil.",
+    "explanation": "Les marées résultent des forces gravitationnelles exercées par la Lune et le Soleil sur les océans combinées à la rotation de la Terre.",
+    "source": "NOAA — Tides and Water Levels",
+    "language": "fr"
+  },
+  {
+    "id": "NAT015",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "De quels organismes vivants sont bâtis les récifs coralliens ?",
+    "options": [
+      "Des roches volcaniques refroidies",
+      "Des algues brunes géantes",
+      "Des polypes coralliens (animaux marins)",
+      "Des éponges d'eau douce"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ils sécrètent un squelette calcaire de carbonate de calcium.",
+    "explanation": "Les coraux bâtisseurs de récifs sont de petits animaux coloniaux appelés polypes qui sécrètent un squelette calcaire rigide.",
+    "source": "NOAA Coral Reef Conservation Program",
+    "language": "fr"
+  },
+  {
+    "id": "NAT016",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel océan sépare l'Afrique et l'Europe à l'est du continent américain à l'ouest ?",
+    "options": [
+      "L'océan Atlantique",
+      "L'océan Pacifique",
+      "L'océan Indien",
+      "L'océan Austral"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est le deuxième plus grand océan du monde.",
+    "explanation": "L'océan Atlantique s'étend entre les Amériques à l'ouest et l'Europe et l'Afrique à l'est, couvrant environ 20 % de la surface terrestre.",
+    "source": "National Geographic — Atlantic Ocean",
+    "language": "fr"
+  },
+  {
+    "id": "NAT017",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Quelle est la plus vaste forêt tropicale humide du monde ?",
+    "options": [
+      "La forêt amazonienne",
+      "La forêt du Congo",
+      "La forêt de Bornéo",
+      "La forêt boréale"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle s'étend principalement au Brésil et dans huit pays voisins d'Amérique du Sud.",
+    "explanation": "L'Amazonie couvre plus de 5,5 millions de km² en Amérique du Sud et abrite une part exceptionnelle de la biodiversité mondiale.",
+    "source": "WWF — Amazon",
+    "language": "fr"
+  },
+  {
+    "id": "NAT018",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand désert chaud du monde ?",
+    "options": [
+      "Le Kalahari",
+      "Le désert d'Atacama",
+      "Le Sahara",
+      "Le désert de Gobi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il traverse toute la partie nord du continent africain.",
+    "explanation": "Le Sahara s'étend sur environ 9 millions de km² en Afrique du Nord, ce qui en fait le plus grand désert chaud de la planète.",
+    "source": "Encyclopædia Britannica — Sahara",
+    "language": "fr"
+  },
+  {
+    "id": "NAT019",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Quel biome africain est caractérisé par de vastes prairies herbeuses parsemées d'acacias, abritant lions, girafes et zèbres ?",
+    "options": [
+      "La toundra",
+      "La taïga",
+      "La mangrove",
+      "La savane"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son climat alterne une saison sèche et une saison des pluies.",
+    "explanation": "La savane est un écosystème tropical de prairies parsemées d'arbres clairsemés, célèbre pour sa grande faune herbivore et carnivore.",
+    "source": "National Geographic — Savanna",
+    "language": "fr"
+  },
+  {
+    "id": "NAT020",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Dans une chaîne alimentaire, quel rôle jouent les plantes vertes ?",
+    "options": [
+      "Producteurs primaires",
+      "Prédateurs apicaux",
+      "Consommateurs tertiaires",
+      "Décomposeurs"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elles transforment l'énergie solaire en matière organique.",
+    "explanation": "Les plantes vertes sont des producteurs primaires autotrophes : elles fabriquent la matière organique qui alimente toute la chaîne alimentaire.",
+    "source": "Encyclopædia Britannica — Food Chain",
+    "language": "fr"
+  },
+  {
+    "id": "NAT021",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on le lieu où l'eau douce d'un fleuve rencontre l'eau salée de la mer ?",
+    "options": [
+      "Un glacier",
+      "Un estuaire",
+      "Une oasis",
+      "Un canyon"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ce milieu saumâtre est très riche en nutriments.",
+    "explanation": "Un estuaire est une zone de transition côtière où l'eau douce fluviale se mélange à l'eau de mer, créant un habitat très productif.",
+    "source": "NOAA — Estuaries",
+    "language": "fr"
+  },
+  {
+    "id": "NAT022",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Que signifie le geste de « recycler » des déchets comme le verre, le papier ou le métal ?",
+    "options": [
+      "Les transformer pour fabriquer de nouveaux produits",
+      "Les brûler en plein air",
+      "Les enfouir dans le sol",
+      "Les rejeter en mer"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il permet d'économiser des matières premières et de l'énergie.",
+    "explanation": "Le recyclage consiste à collecter, trier et traiter des matériaux usagés afin de les réintroduire dans un nouveau cycle de production.",
+    "source": "PNUE (UNEP)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT023",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Laquelle de ces sources d'énergie est renouvelable ?",
+    "options": [
+      "Le pétrole",
+      "Le charbon",
+      "Le gaz naturel",
+      "L'énergie solaire"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle provient du rayonnement inépuisable de notre étoile.",
+    "explanation": "L'énergie solaire se renouvelle naturellement en continu, contrairement aux combustibles fossiles (charbon, pétrole, gaz) dont les réserves sont limitées.",
+    "source": "Agence internationale de l'énergie (AIE)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT024",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on la destruction massive et durable des forêts par l'activité humaine ?",
+    "options": [
+      "La condensation",
+      "La déforestation",
+      "La pollinisation",
+      "La reforestation"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle menace les habitats naturels et augmente les émissions de CO2.",
+    "explanation": "La déforestation désigne le recul durable des surfaces forestières, souvent lié à l'agriculture extensive, à l'exploitation du bois ou à l'urbanisation.",
+    "source": "FAO — State of the World's Forests",
+    "language": "fr"
+  },
+  {
+    "id": "NAT025",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Quel matériau largement utilisé dans les emballages met plusieurs siècles à se dégrader dans les océans ?",
+    "options": [
+      "Les épluchures de fruits",
+      "Le papier non traité",
+      "Le coton naturel",
+      "Le plastique"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il se fragmente en microplastiques dangereux pour la faune marine.",
+    "explanation": "De nombreux plastiques conventionnels résistent à la biodégradation pendant des centaines d'années et polluent gravement les milieux marins.",
+    "source": "PNUE — Marine Litter",
+    "language": "fr"
+  },
+  {
+    "id": "NAT026",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Quel est le principal effet bénéfique de la plantation d'arbres pour le climat ?",
+    "options": [
+      "Ils absorbent du dioxyde de carbone (CO2) de l'atmosphère",
+      "Ils réchauffent les océans",
+      "Ils produisent du pétrole",
+      "Ils empêchent toute pluie"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le carbone est stocké dans leur bois et dans le sol.",
+    "explanation": "Par la photosynthèse, les arbres captent le CO2 atmosphérique et le stockent dans leur biomasse, agissant comme des puits de carbone.",
+    "source": "GIEC (IPCC)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT027",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Que désigne le terme « biodiversité » ?",
+    "options": [
+      "Uniquement le nombre de forêts tropicales",
+      "La quantité de minéraux dans le sol",
+      "La variété de toutes les formes de vie sur Terre",
+      "Le volume total des océans"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle inclut la diversité des espèces, des gènes et des écosystèmes.",
+    "explanation": "La biodiversité englobe la diversité génétique, la diversité des espèces (animales, végétales, microbiennes) et la diversité des écosystèmes.",
+    "source": "Convention sur la diversité biologique (ONU)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT028",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Quel groupe d'animaux représente le plus grand nombre d'espèces décrites sur Terre ?",
+    "options": [
+      "Les reptiles",
+      "Les oiseaux",
+      "Les insectes",
+      "Les mammifères"
+    ],
+    "correctAnswer": 2,
+    "hint": "On en connaît déjà plus d'un million d'espèces.",
+    "explanation": "Les insectes comptent plus d'un million d'espèces scientifiquement décrites, soit plus de la moitié de toutes les espèces animales connues.",
+    "source": "Smithsonian Institution",
+    "language": "fr"
+  },
+  {
+    "id": "NAT029",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Comment qualifie-t-on une espèce dont il ne reste plus aucun individu vivant sur Terre ?",
+    "options": [
+      "Une espèce domestique",
+      "Une espèce migratrice",
+      "Une espèce éteinte",
+      "Une espèce nocturne"
+    ],
+    "correctAnswer": 2,
+    "hint": "Le dodo de l'île Maurice en est un exemple célèbre.",
+    "explanation": "Une espèce est dite éteinte lorsqu'il n'existe plus aucun représentant vivant nulle part sur la planète.",
+    "source": "Liste rouge de l'UICN",
+    "language": "fr"
+  },
+  {
+    "id": "NAT030",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Sur quelle grande île africaine les lémuriens vivent-ils exclusivement à l'état sauvage ?",
+    "options": [
+      "Zanzibar",
+      "La Réunion",
+      "Le Cap-Vert",
+      "Madagascar"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle est située dans l'océan Indien, au large du Mozambique.",
+    "explanation": "Les lémuriens sont endémiques de Madagascar, où leur isolement insulaire sur des millions d'années a permis l'évolution de plus de 100 espèces.",
+    "source": "UICN / WWF",
+    "language": "fr"
+  },
+  {
+    "id": "NAT031",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Quel insecte joue un rôle essentiel dans la pollinisation de nombreuses cultures agricoles et produit du miel ?",
+    "options": [
+      "La termite",
+      "Le moustique",
+      "L'abeille domestique",
+      "La libellule"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle vit en colonie organisée autour d'une reine.",
+    "explanation": "Les abeilles pollinisent une large part des plantes à fleurs et des cultures fruitières et maraîchères tout en produisant du miel.",
+    "source": "FAO — Bees and Pollination",
+    "language": "fr"
+  },
+  {
+    "id": "NAT032",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Quelle est la principale différence entre la météo et le climat ?",
+    "options": [
+      "La météo décrit le temps à court terme, le climat décrit les moyennes sur plusieurs décennies",
+      "Le climat change chaque heure",
+      "Il n'y a aucune différence",
+      "La météo ne concerne que les océans"
+    ],
+    "correctAnswer": 0,
+    "hint": "On parle de climat sur une période typique d'au moins 30 ans.",
+    "explanation": "La météorologie étudie les conditions atmosphériques à court terme (jours/semaines), tandis que le climat correspond aux tendances moyennes sur 30 ans ou plus.",
+    "source": "Organisation météorologique mondiale (OMM)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT033",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Quelle est la principale cause astronomique de l'alternance des quatre saisons sur Terre ?",
+    "options": [
+      "L'inclinaison de l'axe de rotation de la Terre",
+      "Les courants marins",
+      "La distance variable de la Lune",
+      "Les éclipses solaires"
+    ],
+    "correctAnswer": 0,
+    "hint": "L'axe terrestre est incliné d'environ 23,5°.",
+    "explanation": "L'axe de rotation de la Terre étant incliné d'environ 23,5° par rapport au plan de son orbite, les deux hémisphères reçoivent une quantité variable d'ensoleillement au fil de l'année.",
+    "source": "NASA Space Place — Seasons",
+    "language": "fr"
+  },
+  {
+    "id": "NAT034",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Quel gaz à effet de serre est le principal responsable du réchauffement climatique anthropique actuel ?",
+    "options": [
+      "Le dioxygène (O2)",
+      "Le dioxyde de carbone (CO2)",
+      "Le néon (Ne)",
+      "L'argon (Ar)"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est massivement émis par la combustion du charbon, du pétrole et du gaz.",
+    "explanation": "Bien que d'autres gaz contribuent à l'effet de serre, les émissions humaines de CO2 issues des énergies fossiles constituent le premier moteur du réchauffement actuel.",
+    "source": "GIEC (IPCC AR6)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT035",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Comment s'appelle le phénomène de pluie intense et saisonnière qui caractérise l'Asie du Sud en été ?",
+    "options": [
+      "Le blizzard",
+      "La sécheresse",
+      "Le mistral",
+      "La mousson"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ce mot vient de l'arabe « mawsim » signifiant saison.",
+    "explanation": "La mousson d'été apporte des vents chauds et humides depuis l'océan Indien vers le sous-continent indien, générant d'abondantes précipitations.",
+    "source": "Organisation météorologique mondiale (OMM)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT036",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Quelle région du globe reçoit le plus d'énergie solaire moyenne au cours de l'année ?",
+    "options": [
+      "Le cercle polaire arctique",
+      "La zone équatoriale",
+      "Le pôle Sud",
+      "Le pôle Nord"
+    ],
+    "correctAnswer": 1,
+    "hint": "Les rayons du Soleil y arrivent presque à la verticale.",
+    "explanation": "Près de l'équateur, les rayons solaires frappent la surface terrestre sous un angle proche de 90°, concentrant davantage d'énergie par unité de surface.",
+    "source": "NOAA Climate.gov",
+    "language": "fr"
+  },
+  {
+    "id": "NAT037",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on la roche en fusion lorsqu'elle jaillit à la surface lors d'une éruption volcanique ?",
+    "options": [
+      "Le sable",
+      "Le calcaire",
+      "La lave",
+      "L'argile"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sous terre, on l'appelle le magma.",
+    "explanation": "On nomme magma la roche fondue en profondeur ; une fois expulsée à la surface terrestre par un volcan, elle prend le nom de lave.",
+    "source": "USGS Volcano Hazards Program",
+    "language": "fr"
+  },
+  {
+    "id": "NAT038",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on les restes ou empreintes d'organismes anciens conservés dans les roches sédimentaires ?",
+    "options": [
+      "Des fossiles",
+      "Des météorites",
+      "Des cristaux",
+      "Des stalactites"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ils permettent aux paléontologues de reconstituer l'histoire de la vie.",
+    "explanation": "Les fossiles sont des traces ou restes minéralisés d'animaux ou de plantes ayant vécu dans des époques géologiques passées.",
+    "source": "Natural History Museum, London",
+    "language": "fr"
+  },
+  {
+    "id": "NAT039",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "Quel processus naturel use et transporte progressivement les roches et les sols sous l'action de l'eau, du vent ou de la glace ?",
+    "options": [
+      "La fermentation",
+      "La fusion nucléaire",
+      "L'érosion",
+      "La photosynthèse"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a par exemple sculpté le Grand Canyon au fil de millions d'années.",
+    "explanation": "L'érosion désigne l'usure et le transport des roches et sédiments par des agents naturels tels que les rivières, le vent, les vagues et les glaciers.",
+    "source": "USGS — Erosion",
+    "language": "fr"
+  },
+  {
+    "id": "NAT040",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "Quelle chaîne de montagnes abrite le mont Everest, le plus haut sommet au-dessus du niveau de la mer ?",
+    "options": [
+      "Les montagnes Rocheuses",
+      "L'Himalaya",
+      "Les Alpes",
+      "Les Andes"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle s'étend en Asie, notamment entre le Népal, l'Inde et la Chine.",
+    "explanation": "L'Himalaya s'est formé par la collision des plaques indienne et eurasienne et culmine au mont Everest (8 848,86 m).",
+    "source": "National Geographic / USGS",
+    "language": "fr"
+  },
+  {
+    "id": "NAT041",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Combien de cœurs possède une pieuvre ?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "hint": "Deux irriguent les branchies et le troisième pompe le sang vers le reste du corps.",
+    "explanation": "La pieuvre possède trois cœurs : deux cœurs branchiaux qui envoient le sang vers les branchies et un cœur systémique pour le reste de l'organisme.",
+    "source": "Smithsonian Ocean",
+    "language": "fr"
+  },
+  {
+    "id": "NAT042",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Quel mammifère d'Australie, doté d'un bec semblable à celui d'un canard, pond des œufs au lieu de donner naissance à des petits vivants ?",
+    "options": [
+      "Le wombat",
+      "Le kangourou",
+      "L'ornithorynque",
+      "Le koala"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est un monotrème, comme l'échidné.",
+    "explanation": "L'ornithorynque (Ornithorhynchus anatinus) est l'un des très rares mammifères ovipares (monotrèmes), endémique de l'est de l'Australie.",
+    "source": "Australian Museum",
+    "language": "fr"
+  },
+  {
+    "id": "NAT043",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Quelle est la période de gestation la plus longue parmi tous les mammifères terrestres ?",
+    "options": [
+      "Celle du rhinocéros (16 mois)",
+      "Celle de la girafe (15 mois)",
+      "Celle de l'éléphant (environ 22 mois)",
+      "Celle du chameau (13 mois)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle dure près de deux ans.",
+    "explanation": "L'éléphant d'Afrique a la gestation la plus longue des mammifères terrestres, durant environ 22 mois (près de 660 jours).",
+    "source": "WWF / National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "NAT044",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Quel oiseau effectue la plus longue migration annuelle connue, voyageant de l'Arctique jusqu'à l'Antarctique ?",
+    "options": [
+      "La sterne arctique",
+      "L'oie cendrée",
+      "L'albatros hurleur",
+      "La cigogne blanche"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle voit ainsi deux étés chaque année et parcourt souvent plus de 70 000 km.",
+    "explanation": "La sterne arctique (Sterna paradisaea) migre chaque année entre ses zones de nidification arctiques et l'océan Austral, parcourant jusqu'à 70 000–90 000 km.",
+    "source": "BirdLife International / PNAS",
+    "language": "fr"
+  },
+  {
+    "id": "NAT045",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Quel sens particulier permet aux chauves-souris insectivores et aux dauphins de localiser leurs proies dans l'obscurité ou l'eau trouble ?",
+    "options": [
+      "La bioluminescence",
+      "La photosynthèse",
+      "L'électrolyse",
+      "L'écholocalisation"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ils émettent des sons aigus et analysent les échos renvoyés.",
+    "explanation": "L'écholocalisation (sonar biologique) consiste à émettre des clics ou ultrasons et à interpréter l'écho réfléchi par les obstacles et les proies.",
+    "source": "Encyclopædia Britannica — Echolocation",
+    "language": "fr"
+  },
+  {
+    "id": "NAT046",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Quel est le plus grand reptile vivant aujourd'hui sur Terre ?",
+    "options": [
+      "Le crocodile marin",
+      "La tortue luth",
+      "Le dragon de Komodo",
+      "L'anaconda vert"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il vit dans les estuaires et côtes d'Asie du Sud-Est et du nord de l'Australie.",
+    "explanation": "Le crocodile marin (Crocodylus porosus) est le plus grand reptile actuel : les grands mâles peuvent dépasser 6 mètres de long et 1 000 kg.",
+    "source": "National Geographic — Saltwater Crocodile",
+    "language": "fr"
+  },
+  {
+    "id": "NAT047",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Quelle espèce d'arbre de Californie détient le record des arbres les plus hauts du monde (plus de 115 mètres) ?",
+    "options": [
+      "Le baobab africain",
+      "Le chêne-liège",
+      "Le cèdre de l'Atlas",
+      "Le séquoia à feuilles d'if (Sequoia sempervirens)"
+    ],
+    "correctAnswer": 3,
+    "hint": "L'arbre le plus haut mesuré, nommé Hyperion, appartient à cette espèce.",
+    "explanation": "Le séquoia à feuilles d'if (coast redwood), présent sur la côte californienne, atteint plus de 115 m de haut (Hyperion mesure 115,92 m).",
+    "source": "National Park Service — Redwood",
+    "language": "fr"
+  },
+  {
+    "id": "NAT048",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Qu'appelle-t-on les « stomates » à la surface des feuilles des plantes ?",
+    "options": [
+      "Les cellules mortes de l'écorce",
+      "Les graines transportées par le vent",
+      "Les pigments jaunes d'automne",
+      "De minuscules pores régulant les échanges gazeux et la transpiration"
+    ],
+    "correctAnswer": 3,
+    "hint": "Chaque pore est encadré par deux cellules de garde.",
+    "explanation": "Les stomates sont des orifices microscopiques situés surtout sous les feuilles qui s'ouvrent et se ferment pour laisser entrer le CO2 et contrôler la perte d'eau.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "NAT049",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Quel arbre emblématique des zones semi-arides du sud-ouest du Maroc produit une huile réputée dans le monde entier ?",
+    "options": [
+      "L'hévéa",
+      "Le bouleau",
+      "Le teck",
+      "L'arganier"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom scientifique est Argania spinosa et sa réserve de biosphère est classée par l'UNESCO.",
+    "explanation": "L'arganier (Argania spinosa) est un arbre endémique du Maroc adapté à l'aridité ; ses amandons servent à produire l'huile d'argan.",
+    "source": "UNESCO — Réserve de biosphère de l'Arganeraie",
+    "language": "fr"
+  },
+  {
+    "id": "NAT050",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Pourquoi certaines plantes comme la dionée attrape-mouche capturent-elles des insectes ?",
+    "options": [
+      "Parce qu'elles ne font pas de photosynthèse",
+      "Pour compenser la pauvreté en azote et nutriments de leur sol",
+      "Pour fabriquer du pollen",
+      "Pour attirer les oiseaux prédateurs"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elles poussent généralement dans des tourbières acides et pauvres.",
+    "explanation": "Les plantes carnivores réalisent bien la photosynthèse, mais digèrent des insectes pour obtenir de l'azote et du phosphore rares dans leurs sols marécageux.",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "fr"
+  },
+  {
+    "id": "NAT051",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Quelle est la fosse océanique la plus profonde de la planète, atteignant près de 11 000 mètres sous le niveau de la mer ?",
+    "options": [
+      "La fosse des Tonga",
+      "La fosse de Porto Rico",
+      "La fosse des Mariannes",
+      "La fosse de Java"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle se situe dans l'ouest de l'océan Pacifique.",
+    "explanation": "La fosse des Mariannes, dans le Pacifique occidental, atteint environ 10 984 mètres de profondeur au point nommé Challenger Deep.",
+    "source": "NOAA Ocean Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "NAT052",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Quel courant océanique chaud traverse l'Atlantique Nord depuis le golfe du Mexique et adoucit le climat de l'Europe occidentale ?",
+    "options": [
+      "Le courant du Labrador",
+      "Le courant de Humboldt",
+      "Le courant du Benguela",
+      "Le Gulf Stream"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom signifie littéralement « courant du Golfe » en anglais.",
+    "explanation": "Le Gulf Stream transporte d'immenses volumes d'eau chaude vers le nord-est de l'Atlantique, contribuant au climat tempéré de l'Europe de l'Ouest.",
+    "source": "NOAA — Ocean Currents",
+    "language": "fr"
+  },
+  {
+    "id": "NAT053",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Quel est le plus grand système de récifs coralliens du monde, situé au large du nord-est de l'Australie ?",
+    "options": [
+      "Le récif d'Apo",
+      "L'atoll d'Aldabra",
+      "La barrière de corail du Belize",
+      "La Grande Barrière de corail"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il s'étend sur plus de 2 300 kilomètres et est visible depuis l'espace.",
+    "explanation": "Inscrite au patrimoine mondial de l'UNESCO, la Grande Barrière de corail s'étire sur plus de 2 300 km le long de la côte du Queensland.",
+    "source": "UNESCO World Heritage Centre",
+    "language": "fr"
+  },
+  {
+    "id": "NAT054",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Quels organismes microscopiques photosynthétiques des océans produisent une grande partie de l'oxygène atmosphérique terrestre ?",
+    "options": [
+      "Le phytoplancton",
+      "Les crabes",
+      "Les méduses",
+      "Les étoiles de mer"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ils constituent la base de la chaîne alimentaire marine.",
+    "explanation": "Le phytoplancton (microalgues et cyanobactéries marines) réalise la photosynthèse en surface et génère environ la moitié de la production mondiale d'oxygène.",
+    "source": "NOAA — How much oxygen comes from the ocean?",
+    "language": "fr"
+  },
+  {
+    "id": "NAT055",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Quel biome froid, situé dans les hautes latitudes près de l'Arctique, est dépourvu d'arbres et repose sur un sol gelé appelé pergélisol ?",
+    "options": [
+      "La garrigue",
+      "La toundra",
+      "La pampa",
+      "La taïga"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa végétation se compose surtout de mousses, de lichens et d'arbustes nains.",
+    "explanation": "La toundra arctique se caractérise par des températures très basses, une saison de croissance courte et la présence de pergélisol (permafrost).",
+    "source": "National Geographic — Tundra",
+    "language": "fr"
+  },
+  {
+    "id": "NAT056",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Quel écosystème côtier tropical, formé d'arbres aux racines échasses tolérant l'eau salée, protège efficacement les rivages contre l'érosion et les tempêtes ?",
+    "options": [
+      "La mangrove",
+      "La steppe",
+      "La lande",
+      "La prairie alpine"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ses arbres les plus typiques sont les palétuviers.",
+    "explanation": "Les mangroves poussent dans les zones intertidales tropicales, stabilisent les côtes grâce à leurs racines entrelacées et servent de nurserie aux poissons.",
+    "source": "UNESCO / UNEP — Mangroves",
+    "language": "fr"
+  },
+  {
+    "id": "NAT057",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on une association biologique durable et mutuellement bénéfique entre deux espèces différentes, comme le poisson-clown et l'anémone de mer ?",
+    "options": [
+      "La prédation",
+      "La compétition",
+      "Le mutualisme",
+      "Le parasitisme"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les deux partenaires en tirent un avantage.",
+    "explanation": "Le mutualisme est une forme de symbiose où les deux espèces bénéficient de leur interaction : l'anémone protège le poisson-clown qui la nettoie et la défend.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "NAT058",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Quel est le plus grand biome forestier terrestre de la planète, dominé par des conifères en Amérique du Nord et en Eurasie ?",
+    "options": [
+      "La forêt de nuages",
+      "La forêt boréale (taïga)",
+      "La forêt méditerranéenne",
+      "La savane arborée"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle couvre de vastes régions du Canada, de la Scandinavie et de la Russie.",
+    "explanation": "La taïga (forêt boréale) forme une immense ceinture de conifères (épicéas, pins, sapins) dans l'hémisphère Nord et stocke d'énormes quantités de carbone.",
+    "source": "FAO / National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "NAT059",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Quel traité international signé en 1987 a permis de réduire drastiquement les substances détruisant la couche d'ozone (comme les CFC) ?",
+    "options": [
+      "Le traité de Versailles",
+      "La convention de Genève",
+      "Le protocole de Cartagena",
+      "Le protocole de Montréal"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il porte le nom d'une grande ville canadienne.",
+    "explanation": "Le protocole de Montréal (1987) a organisé l'élimination progressive des chlorofluorocarbures (CFC) et est considéré comme l'accord environnemental le plus réussi.",
+    "source": "PNUE — Ozone Secretariat",
+    "language": "fr"
+  },
+  {
+    "id": "NAT060",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Quel phénomène écologique se produit lorsqu'un excès de nitrates et de phosphates provoque une prolifération d'algues qui appauvrit l'eau en oxygène ?",
+    "options": [
+      "La désertification",
+      "L'eutrophisation",
+      "La sublimation",
+      "La salinisation"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il crée parfois des « zones mortes » dans les lacs et mers côtières.",
+    "explanation": "L'eutrophisation résulte d'un apport excessif de nutriments (souvent d'engrais agricoles), entraînant des efflorescences algales et une chute de l'oxygène dissous.",
+    "source": "NOAA — Eutrophication",
+    "language": "fr"
+  },
+  {
+    "id": "NAT061",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on le processus par lequel l'absorption du CO2 atmosphérique par les océans fait baisser le pH de l'eau de mer ?",
+    "options": [
+      "La glaciation marine",
+      "La désalinisation",
+      "L'évapotranspiration",
+      "L'acidification des océans"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ce phénomène fragilise les coquilles et squelettes calcaires des coraux et mollusques.",
+    "explanation": "Environ un quart du CO2 émis par les activités humaines est absorbé par les océans, formant de l'acide carbonique qui abaisse le pH marin.",
+    "source": "NOAA Ocean Acidification Program",
+    "language": "fr"
+  },
+  {
+    "id": "NAT062",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Quelle convention internationale de 1971 vise spécifiquement la conservation et l'utilisation durable des zones humides ?",
+    "options": [
+      "La convention de Bâle",
+      "Le protocole de Kyoto",
+      "La convention de Ramsar",
+      "L'accord de Paris"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle porte le nom d'une ville iranienne au bord de la mer Caspienne.",
+    "explanation": "Signée à Ramsar (Iran) en 1971, la convention de Ramsar protège les zones humides d'importance internationale (marais, lagunes, estuaires).",
+    "source": "Secrétariat de la Convention de Ramsar",
+    "language": "fr"
+  },
+  {
+    "id": "NAT063",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "Que signifie le terme « espèce endémique » en écologie ?",
+    "options": [
+      "Une espèce qui n'existe naturellement que dans une région géographique précise",
+      "Une espèce vivant uniquement dans les profondeurs marines",
+      "Une espèce introduite par l'homme",
+      "Une espèce qui migre sur tous les continents"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le kiwi en Nouvelle-Zélande et l'arganier au Maroc en sont des exemples.",
+    "explanation": "Une espèce endémique est strictement propre à une aire géographique délimitée (île, montagne ou région) et ne se rencontre nulle part ailleurs à l'état naturel.",
+    "source": "UICN (IUCN)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT064",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "Quelle organisation internationale publie la « Liste rouge » de référence évaluant le risque d'extinction des espèces ?",
+    "options": [
+      "L'UICN (Union internationale pour la conservation de la nature)",
+      "L'OMS",
+      "L'UNESCO",
+      "L'OMC"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son siège se trouve à Gland, en Suisse.",
+    "explanation": "La Liste rouge de l'UICN classe les espèces selon leur état de conservation (Préoccupation mineure, Vulnérable, En danger, En danger critique, etc.).",
+    "source": "IUCN Red List of Threatened Species",
+    "language": "fr"
+  },
+  {
+    "id": "NAT065",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on une espèce introduite hors de son aire naturelle qui prolifère et nuit aux écosystèmes locaux ?",
+    "options": [
+      "Une espèce fossile",
+      "Une espèce exotique envahissante",
+      "Une espèce endémique",
+      "Une espèce clé de voûte"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle concurrence ou prédate les espèces indigènes.",
+    "explanation": "Les espèces exotiques envahissantes (EEE) sont l'une des principales causes de déclin de la biodiversité mondiale, notamment sur les îles.",
+    "source": "IPBES / UICN",
+    "language": "fr"
+  },
+  {
+    "id": "NAT066",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "Dans quel archipel de l'océan Pacifique Charles Darwin a-t-il observé les célèbres pinsons et tortues géantes qui ont nourri sa théorie de l'évolution ?",
+    "options": [
+      "Les îles Galápagos",
+      "Les îles Maldives",
+      "Les îles Canaries",
+      "Les îles Açores"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cet archipel volcanique appartient à l'Équateur.",
+    "explanation": "Les îles Galápagos abritent une faune unique au monde (iguanes marins, tortues géantes, pinsons de Darwin) et forment un parc national classé par l'UNESCO.",
+    "source": "UNESCO World Heritage Centre",
+    "language": "fr"
+  },
+  {
+    "id": "NAT067",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Quel phénomène climatique naturel correspond au réchauffement périodique des eaux de surface dans le centre et l'est du Pacifique tropical ?",
+    "options": [
+      "Le jet-stream polaire",
+      "Le foehn",
+      "El Niño",
+      "Le Gulf Stream"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom espagnol fait référence à « l'Enfant » car il culmine souvent autour de décembre.",
+    "explanation": "El Niño (phase chaude du cycle ENSO) modifie la circulation atmosphérique mondiale, provoquant sécheresses dans certaines régions et fortes pluies dans d'autres.",
+    "source": "NOAA / OMM",
+    "language": "fr"
+  },
+  {
+    "id": "NAT068",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Quel accord climatique mondial, adopté lors de la COP21 en 2015, vise à limiter le réchauffement bien en dessous de 2 °C (et si possible 1,5 °C) ?",
+    "options": [
+      "L'accord de Paris",
+      "Le protocole de Montréal",
+      "L'accord de Stockholm",
+      "La charte de Rio"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a été adopté par près de 200 parties en décembre 2015.",
+    "explanation": "L'accord de Paris (CCNUCC, 2015) engage les pays signataires à réduire leurs émissions de gaz à effet de serre pour contenir le réchauffement sous 2 °C par rapport à l'ère préindustrielle.",
+    "source": "UNFCCC — Paris Agreement",
+    "language": "fr"
+  },
+  {
+    "id": "NAT069",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Que mesure l'albédo d'une surface naturelle comme la neige fraîche ou un océan ?",
+    "options": [
+      "Le taux d'humidité du sol",
+      "La vitesse moyenne du vent",
+      "La fraction de lumière solaire réfléchie par cette surface",
+      "La profondeur de la couche de neige"
+    ],
+    "correctAnswer": 2,
+    "hint": "La neige fraîche a une valeur très élevée (proche de 0,8–0,9), tandis que l'océan sombre a une valeur faible.",
+    "explanation": "L'albédo (entre 0 et 1) quantifie le pouvoir réfléchissant d'une surface : la fonte des glaces réduit l'albédo terrestre et amplifie le réchauffement.",
+    "source": "NASA Earth Observatory — Albedo",
+    "language": "fr"
+  },
+  {
+    "id": "NAT070",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Quel type de climat, présent autour du bassin méditerranéen mais aussi en Californie ou au Cap, se caractérise par des étés chauds et secs et des hivers doux et humides ?",
+    "options": [
+      "Le climat équatorial",
+      "Le climat continental subarctique",
+      "Le climat polaire",
+      "Le climat méditerranéen"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il porte le nom de la mer située entre l'Europe et l'Afrique du Nord.",
+    "explanation": "Le climat méditerranéen (classification de Köppen Csa/Csb) combine une sécheresse estivale marquée avec des pluies concentrées en automne et en hiver.",
+    "source": "Classification climatique de Köppen",
+    "language": "fr"
+  },
+  {
+    "id": "NAT071",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Quel scientifique allemand a proposé en 1912 la théorie de la dérive des continents, ancêtre de la tectonique des plaques ?",
+    "options": [
+      "Charles Lyell",
+      "James Hutton",
+      "Alfred Wegener",
+      "Alexander von Humboldt"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a notamment remarqué l'emboîtement des côtes de l'Afrique et de l'Amérique du Sud.",
+    "explanation": "Alfred Wegener a avancé en 1912 l'hypothèse de la dérive des continents et du supercontinent Pangée, confirmée plus tard par la tectonique des plaques.",
+    "source": "USGS — This Dynamic Earth",
+    "language": "fr"
+  },
+  {
+    "id": "NAT072",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Comment s'appelait le supercontinent unique qui rassemblait presque toutes les terres émergées il y a environ 250 millions d'années ?",
+    "options": [
+      "La Pangée",
+      "La Baltica",
+      "La Sibérie",
+      "L'Atlantide"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son nom grec signifie « toute la Terre ».",
+    "explanation": "La Pangée (du grec « pan » et « gaia ») existait entre la fin du Paléozoïque et le début du Mésozoïque avant de se fragmenter en Laurasie et Gondwana.",
+    "source": "USGS — Plate Tectonics",
+    "language": "fr"
+  },
+  {
+    "id": "NAT073",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Quelle vaste ceinture entourant l'océan Pacifique concentre environ 75 % des volcans actifs et la majorité des grands séismes mondiaux ?",
+    "options": [
+      "La ceinture de feu du Pacifique",
+      "Le rift est-africain",
+      "Le bouclier canadien",
+      "La dorsale médio-atlantique"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle suit les zones de subduction du pourtour pacifique.",
+    "explanation": "Longue d'environ 40 000 km, la ceinture de feu du Pacifique correspond aux frontières de plaques tectoniques très actives autour de l'océan Pacifique.",
+    "source": "USGS / National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "NAT074",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Quelle roche métamorphique précieuse en architecture se forme par transformation du calcaire sous haute température et pression ?",
+    "options": [
+      "La pierre ponce",
+      "Le marbre",
+      "Le grès",
+      "L'obsidienne"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle a servi à bâtir le Taj Mahal et de nombreuses sculptures antiques.",
+    "explanation": "Le marbre est une roche métamorphique issue de la recristallisation de roches carbonatées (calcaire ou dolomie) sous l'effet de la chaleur et de la pression.",
+    "source": "Encyclopædia Britannica — Marble",
+    "language": "fr"
+  },
+  {
+    "id": "NAT075",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on le phénomène par lequel une plaque tectonique océanique plonge sous une autre plaque dans le manteau terrestre ?",
+    "options": [
+      "La sédimentation",
+      "La glaciation",
+      "La subduction",
+      "La fossilisation"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ce mécanisme est à l'origine des fosses océaniques profondes et de nombreux volcans.",
+    "explanation": "Lors de la subduction, la lithosphère océanique plus dense s'enfonce sous une plaque continentale ou océanique, générant fosses, séismes profonds et volcanisme.",
+    "source": "USGS — Plate Tectonics",
+    "language": "fr"
+  },
+  {
+    "id": "NAT076",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Quel minuscule invertébré microscopique, surnommé « ourson d'eau », est célèbre pour sa capacité à survivre au vide spatial et à des températures extrêmes grâce à la cryptobiose ?",
+    "options": [
+      "La paramécie",
+      "Le tardigrade",
+      "Le rotifère",
+      "L'amibe"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il possède huit pattes munies de petites griffes et mesure moins d'un millimètre.",
+    "explanation": "Les tardigrades entrent en anhydrobiose (état de cryptobiose) qui leur permet de résister à la dessiccation, aux radiations intenses et même au vide spatial.",
+    "source": "ESA / Smithsonian Magazine",
+    "language": "fr"
+  },
+  {
+    "id": "NAT077",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Quel poisson osseux préhistorique, que l'on croyait éteint depuis 66 millions d'années, a été redécouvert vivant au large de l'Afrique du Sud en 1938 ?",
+    "options": [
+      "La lamproie",
+      "L'esturgeon",
+      "Le dipneuste",
+      "Le cœlacanthe"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il possède des nageoires charnues lobées proches de celles des ancêtres des tétrapodes.",
+    "explanation": "La découverte d'un cœlacanthe (Latimeria chalumnae) en 1938 près de l'embouchure de la Chalumna a constitué l'un des plus célèbres cas de « taxon Lazare » en zoologie.",
+    "source": "Smithsonian Ocean / Natural History Museum",
+    "language": "fr"
+  },
+  {
+    "id": "NAT078",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Quel oiseau détient le record de vitesse absolu du règne animal lors de son piqué de chasse (plus de 300 km/h) ?",
+    "options": [
+      "Le colibri",
+      "Le faucon pèlerin",
+      "L'aigle royal",
+      "Le martinet noir"
+    ],
+    "correctAnswer": 1,
+    "hint": "En piqué vertical, il replie ses ailes pour devenir aérodynamique.",
+    "explanation": "Le faucon pèlerin (Falco peregrinus) dépasse les 320 km/h en piqué de chasse, ce qui en fait l'animal le plus rapide de la planète.",
+    "source": "National Geographic — Peregrine Falcon",
+    "language": "fr"
+  },
+  {
+    "id": "NAT079",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Quelle petite méduse méditerranéenne (Turritopsis dohrnii) est célèbre pour sa capacité à inverser son cycle de vie et redevenir un polype ?",
+    "options": [
+      "La méduse dite « immortelle »",
+      "La méduse-boîte d'Australie",
+      "La physalie (galère portugaise)",
+      "La méduse lune"
+    ],
+    "correctAnswer": 0,
+    "hint": "En cas de stress ou de blessure, ses cellules se transdifférencient.",
+    "explanation": "Turritopsis dohrnii peut revenir du stade méduse adulte au stade polype juvénile par transdifférenciation cellulaire, évitant ainsi la mort par vieillissement naturel.",
+    "source": "Natural History Museum, London",
+    "language": "fr"
+  },
+  {
+    "id": "NAT080",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "Quelle est la plus grande fleur individuelle du monde, parasite de lianes en Asie du Sud-Est et connue pour son odeur de chair en décomposition ?",
+    "options": [
+      "Le tournesol géant",
+      "Le lotus sacré",
+      "L'orchidée vanille",
+      "Rafflesia arnoldii"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle peut dépasser un mètre de diamètre et ne possède ni feuilles ni racines propres.",
+    "explanation": "Rafflesia arnoldii, originaire de Sumatra et Bornéo, produit une fleur unique atteignant environ 1 mètre de diamètre et jusqu'à 10 kg, pollinisée par les mouches.",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "fr"
+  },
+  {
+    "id": "NAT081",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on l'association symbiotique souterraine entre les racines de la majorité des plantes terrestres et des champignons du sol ?",
+    "options": [
+      "L'épiphytisme",
+      "La mycorhize",
+      "La rhizosphère saline",
+      "La vernalisation"
+    ],
+    "correctAnswer": 1,
+    "hint": "Les champignons apportent eau et phosphore en échange des sucres produits par la plante.",
+    "explanation": "Plus de 80 % des espèces végétales forment des mycorhizes : les filaments fongiques (hyphes) étendent considérablement la capacité d'absorption des racines.",
+    "source": "Royal Botanic Gardens, Kew / Nature",
+    "language": "fr"
+  },
+  {
+    "id": "NAT082",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "Quel tissu conducteur des plantes vasculaires transporte principalement l'eau et les sels minéraux des racines vers les feuilles ?",
+    "options": [
+      "Le suber",
+      "Le parenchyme",
+      "Le xylème",
+      "Le phloème"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est lui qui forme le bois des arbres.",
+    "explanation": "Le xylème assure le transport ascendant de la sève brute (eau et ions minéraux), tandis que le phloème distribue la sève élaborée riche en sucres.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "NAT083",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Quel processus biologique permet aux écosystèmes des sources hydrothermales abyssales de prospérer sans aucune lumière solaire ?",
+    "options": [
+      "La bioluminescence",
+      "La chimiosynthèse",
+      "L'osmose inverse",
+      "La photosynthèse infrarouge"
+    ],
+    "correctAnswer": 1,
+    "hint": "Des bactéries tirent leur énergie de l'oxydation de composés comme le sulfure d'hydrogène (H2S).",
+    "explanation": "Autour des fumeurs noirs des grands fonds, des bactéries chimiosynthétiques convertissent l'énergie chimique de H2S ou du méthane en matière organique, nourrissant vers géants et crabes.",
+    "source": "NOAA Ocean Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "NAT084",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on la grande circulation océanique profonde mondiale entraînée par les différences de température et de salinité de l'eau ?",
+    "options": [
+      "La houle cyclonique",
+      "La circulation thermohaline",
+      "L'effet Venturi marin",
+      "La dérive littorale"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom combine « thermo » (chaleur) et « haline » (sel).",
+    "explanation": "La circulation thermohaline, souvent imagée comme un « tapis roulant océanique », redistribue la chaleur et les nutriments entre tous les bassins océaniques.",
+    "source": "NOAA — Thermohaline Circulation",
+    "language": "fr"
+  },
+  {
+    "id": "NAT085",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Quelle mer de l'océan Atlantique Nord est la seule mer du monde dépourvue de côtes terrestres, délimitée uniquement par des courants marins ?",
+    "options": [
+      "La mer de Béring",
+      "La mer des Sargasses",
+      "La mer d'Andaman",
+      "La mer de Tasman"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle doit son nom aux algues flottantes brunes qui y abondent.",
+    "explanation": "La mer des Sargasses est bordée par quatre grands courants du gyre subtropical de l'Atlantique Nord (dont le Gulf Stream) et abrite d'immenses radeaux d'algues sargasses.",
+    "source": "NOAA — What is the Sargasso Sea?",
+    "language": "fr"
+  },
+  {
+    "id": "NAT086",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "En écologie, comment appelle-t-on une espèce dont le rôle est si déterminant que sa disparition bouleverse profondément tout son écosystème (comme la loutre de mer dans les forêts de kelp) ?",
+    "options": [
+      "Une espèce pionnière",
+      "Une espèce cosmopolite",
+      "Une espèce commensale",
+      "Une espèce clé de voûte"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le concept a été introduit par l'écologue Robert Paine en 1969.",
+    "explanation": "Une espèce clé de voûte exerce une influence disproportionnée sur la structure de sa communauté par rapport à sa biomasse : les loutres de mer contrôlent les oursins et préservent les forêts de kelp.",
+    "source": "Robert Paine (1969) / National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "NAT087",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "Quel terme désigne l'accumulation progressive d'un polluant persistant (comme le mercure) à des concentrations de plus en plus élevées à chaque niveau de la chaîne alimentaire ?",
+    "options": [
+      "La biominéralisation",
+      "La biodégradation",
+      "La bioamplification (ou biomagnification)",
+      "La bioluminescence"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est pourquoi les grands poissons prédateurs contiennent plus de mercure que le plancton.",
+    "explanation": "La bioamplification décrit l'augmentation de la concentration de substances toxiques persistantes (mercure, DDT, PCB) à mesure que l'on remonte les niveaux trophiques.",
+    "source": "USGS / UNEP",
+    "language": "fr"
+  },
+  {
+    "id": "NAT088",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on le processus écologique par lequel des organismes colonisent progressivement un terrain totalement nu, comme une coulée de lave refroidie ?",
+    "options": [
+      "La dérive génétique",
+      "La spéciation allopatrique",
+      "La dormance hivernale",
+      "La succession écologique primaire"
+    ],
+    "correctAnswer": 3,
+    "hint": "Les lichens et les mousses en sont généralement les espèces pionnières.",
+    "explanation": "La succession primaire débute sur un substrat minéral dépourvu de sol (lave, moraine glaciaire) où lichens et mousses amorcent la formation du sol.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "NAT089",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "Quel indicateur, popularisé par le Global Footprint Network, mesure la surface biologiquement productive nécessaire pour répondre aux besoins d'une population et absorber ses déchets ?",
+    "options": [
+      "L'indice UV",
+      "L'empreinte écologique",
+      "Le coefficient de Gini",
+      "L'indice de réfraction"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle s'exprime en hectares globaux (hag).",
+    "explanation": "L'empreinte écologique compare la demande humaine sur la nature à la biocapacité de la Terre à régénérer les ressources et absorber les émissions de carbone.",
+    "source": "Global Footprint Network / WWF",
+    "language": "fr"
+  },
+  {
+    "id": "NAT090",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "Dans le cadre de la lutte contre le changement climatique, quel terme désigne le stockage naturel du carbone par les écosystèmes marins côtiers (mangroves, herbiers marins, marais salés) ?",
+    "options": [
+      "Le carbone bleu",
+      "Le carbone fossile",
+      "Le carbone gris",
+      "Le carbone noir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa couleur évoque les océans et les milieux côtiers.",
+    "explanation": "Le carbone bleu correspond au CO2 capté et séquestré durablement dans les sols et sédiments des mangroves, herbiers marins et marais côtiers.",
+    "source": "UNESCO / UICN — Blue Carbon Initiative",
+    "language": "fr"
+  },
+  {
+    "id": "NAT091",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "Quelle technique biologique consiste à utiliser des micro-organismes ou des plantes pour dépolluer un sol ou une eau contaminée (par exemple par des hydrocarbures) ?",
+    "options": [
+      "La bioluminescence",
+      "La bioremédiation",
+      "La biométrie",
+      "La bioéthique"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le préfixe « bio » indique l'usage du vivant pour réparer (« remédier ») un milieu.",
+    "explanation": "La bioremédiation exploite la capacité de bactéries, champignons ou plantes (phytoremédiation) à dégrader ou immobiliser des polluants toxiques.",
+    "source": "US EPA — Bioremediation",
+    "language": "fr"
+  },
+  {
+    "id": "NAT092",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Selon la définition de Norman Myers et Conservation International, quels deux critères définissent un « point chaud de biodiversité » (biodiversity hotspot) ?",
+    "options": [
+      "L'absence totale de présence humaine",
+      "Un nombre élevé d'espèces végétales endémiques et une forte perte d'habitat naturel",
+      "Une altitude supérieure à 3 000 m et un climat polaire",
+      "Uniquement la présence de grands mammifères"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il faut au moins 1 500 plantes vasculaires endémiques et au moins 70 % de l'habitat originel perdu.",
+    "explanation": "Un point chaud de biodiversité doit contenir au moins 1 500 espèces endémiques de plantes vasculaires et avoir déjà perdu au moins 70 % de sa végétation primaire.",
+    "source": "Conservation International / Nature (2000)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT093",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Quelle convention internationale de 1973 réglemente strictement le commerce mondial des espèces sauvages de faune et de flore menacées d'extinction ?",
+    "options": [
+      "La convention de Varsovie",
+      "La CITES (Convention de Washington)",
+      "Le traité de l'Antarctique",
+      "Le protocole de Kyoto"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle classe les espèces protégées en trois annexes (I, II et III).",
+    "explanation": "La CITES (Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction) contrôle le commerce légal et combat le trafic d'espèces.",
+    "source": "Secrétariat de la CITES",
+    "language": "fr"
+  },
+  {
+    "id": "NAT094",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Quelle extinction massive, survenue il y a environ 252 millions d'années à la fin du Permien, a été la plus sévère de l'histoire de la Terre ?",
+    "options": [
+      "L'extinction Crétacé-Paléogène",
+      "L'extinction de l'Éocène",
+      "L'extinction du Pléistocène",
+      "L'extinction Permien-Trias"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle est surnommée « la Grande Mort » et a précédé l'essor des dinosaures.",
+    "explanation": "L'extinction Permien-Trias (il y a ~252 Ma) a éliminé plus de 80 % des espèces marines et une vaste majorité des vertébrés terrestres, liée notamment aux trapps de Sibérie.",
+    "source": "Natural History Museum / Smithsonian",
+    "language": "fr"
+  },
+  {
+    "id": "NAT095",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on les variations cycliques lentes de l'orbite et de l'axe terrestres (excentricité, obliquité, précession) qui rythment les grandes glaciations ?",
+    "options": [
+      "Les cycles de Wilson",
+      "Les cycles de Carnot",
+      "Les cycles de Krebs",
+      "Les cycles de Milankovitch"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ils portent le nom d'un géophysicien et astronome serbe du XXe siècle.",
+    "explanation": "Milutin Milankovitch a montré que les variations périodiques de l'excentricité, de l'obliquité et de la précession de la Terre modulent l'insolation et rythment les âges glaciaires.",
+    "source": "NASA Climate — Milankovitch Cycles",
+    "language": "fr"
+  },
+  {
+    "id": "NAT096",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "Quel gaz à effet de serre naturel ou anthropique, de formule CH4, a un potentiel de réchauffement global bien plus élevé que le CO2 sur 100 ans bien qu'il reste moins longtemps dans l'atmosphère ?",
+    "options": [
+      "Le méthane",
+      "Le dioxyde de soufre",
+      "L'hélium",
+      "Le monoxyde de carbone"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est émis notamment par les zones humides, l'élevage de ruminants et les fuites de gaz naturel.",
+    "explanation": "Le méthane (CH4) a une durée de vie atmosphérique d'environ 12 ans mais un pouvoir réchauffant environ 27 à 30 fois supérieur à celui du CO2 sur 100 ans.",
+    "source": "GIEC (IPCC AR6)",
+    "language": "fr"
+  },
+  {
+    "id": "NAT097",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "Dans quelles archives naturelles les climatologues mesurent-ils directement la composition de bulles d'air atmosphérique vieilles de jusqu'à 800 000 ans ?",
+    "options": [
+      "Les anneaux d'arbres tropicaux",
+      "Les carottes de glace polaires (Antarctique et Groenland)",
+      "Les dunes de sable du Sahara",
+      "Les gouttes de pluie actuelles"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le forage EPICA au Dôme C en Antarctique est une référence mondiale.",
+    "explanation": "Les carottes de glace extraites en Antarctique piègent de minuscules bulles d'air ancien, fournissant un enregistrement direct du CO2 et du méthane sur 800 000 ans.",
+    "source": "EPICA / NOAA Paleoclimatology",
+    "language": "fr"
+  },
+  {
+    "id": "NAT098",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "Quelle échelle moderne, introduite en 1979 par Thomas Hanks et Hiroo Kanamori, les sismologues utilisent-ils principalement pour mesurer la magnitude des très grands séismes ?",
+    "options": [
+      "L'échelle de magnitude de moment (Mw)",
+      "L'échelle de Beaufort",
+      "L'échelle de Fujita",
+      "L'échelle de Mohs"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a remplacé l'échelle de Richter locale pour les séismes majeurs.",
+    "explanation": "La magnitude de moment (Mw) mesure directement l'énergie totale libérée par la rupture de la faille sans saturer lors des très grands séismes.",
+    "source": "USGS Earthquake Hazards Program",
+    "language": "fr"
+  },
+  {
+    "id": "NAT099",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "Quel âge approximatif les géologues attribuent-ils à la Terre grâce à la datation radiométrique des météorites et des plus anciens zircons ?",
+    "options": [
+      "2,1 milliards d'années",
+      "4,54 milliards d'années",
+      "6,8 milliards d'années",
+      "13,8 milliards d'années"
+    ],
+    "correctAnswer": 1,
+    "hint": "13,8 milliards d'années correspond à l'âge de l'Univers, pas de la Terre.",
+    "explanation": "La datation radiométrique (notamment uranium-plomb) des météorites chondritiques et des roches terrestres anciennes situe l'âge de la Terre à 4,54 milliards d'années (± 1 %).",
+    "source": "USGS — Age of the Earth",
+    "language": "fr"
+  },
+  {
+    "id": "NAT100",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "Quel type d'onde sismique, le plus rapide lors d'un tremblement de terre, peut traverser à la fois les solides et les liquides (y compris le noyau externe terrestre) ?",
+    "options": [
+      "Les ondes de Rayleigh",
+      "Les ondes de Love",
+      "Les ondes P (ondes primaires de compression)",
+      "Les ondes S (ondes de cisaillement)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les ondes S, au contraire, ne se propagent pas dans les liquides.",
+    "explanation": "Les ondes P (longitudinales/de compression) arrivent en premier sur les sismographes et traversent solides et liquides ; l'arrêt des ondes S dans le noyau externe a prouvé que celui-ci est liquide.",
+    "source": "USGS — Seismic Waves",
+    "language": "fr"
+  }
+]

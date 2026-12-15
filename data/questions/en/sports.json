@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "SPO001",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "How many players from one team are on the pitch at kick-off in an official football (soccer) match?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "hint": "This number includes the goalkeeper.",
+    "explanation": "Under the IFAB Laws of the Game, each team starts with 11 players on the field, including one goalkeeper.",
+    "source": "IFAB — Laws of the Game",
+    "language": "en"
+  },
+  {
+    "id": "SPO002",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Which country won the 2022 FIFA World Cup held in Qatar?",
+    "options": [
+      "France",
+      "Argentina",
+      "Brazil",
+      "Croatia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Lionel Messi captained this national team.",
+    "explanation": "Argentina defeated France 4–2 on penalties after a 3–3 draw in the final at Lusail Stadium on 18 December 2022.",
+    "source": "FIFA — 2022 World Cup",
+    "language": "en",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO003",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "In 2022, which African nation became the first from the continent to reach the FIFA World Cup semifinals?",
+    "options": [
+      "Senegal",
+      "Cameroon",
+      "Morocco",
+      "Ghana"
+    ],
+    "correctAnswer": 2,
+    "hint": "The Atlas Lions knocked out Spain and then Portugal.",
+    "explanation": "At Qatar 2022, Morocco became the first African and Arab team to reach a FIFA World Cup semifinal.",
+    "source": "FIFA — 2022 World Cup",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO004",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "As of 2024, which country holds the record for the most FIFA Men's World Cup titles?",
+    "options": [
+      "Germany",
+      "Italy",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctAnswer": 3,
+    "hint": "This South American nation wears five stars on its jersey.",
+    "explanation": "As of 2024, Brazil leads all nations with five World Cup titles (1958, 1962, 1970, 1994, and 2002).",
+    "source": "FIFA — World Cup Archive",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO005",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "How many interlocking rings appear on the Olympic flag?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 0,
+    "hint": "They symbolize the union of the continents through sport.",
+    "explanation": "The Olympic flag features five interlocking rings (blue, yellow, black, green, and red), designed by Pierre de Coubertin in 1913.",
+    "source": "International Olympic Committee (IOC)",
+    "language": "en"
+  },
+  {
+    "id": "SPO006",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Which city hosted the 2024 Summer Olympic Games?",
+    "options": [
+      "Tokyo",
+      "Paris",
+      "London",
+      "Los Angeles"
+    ],
+    "correctAnswer": 1,
+    "hint": "The opening ceremony took place along the River Seine.",
+    "explanation": "Paris hosted the 2024 Summer Olympics from 26 July to 11 August, exactly 100 years after hosting the 1924 Games.",
+    "source": "IOC — Paris 2024",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO007",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "On which surface is the French Open (Roland-Garros) tennis tournament played?",
+    "options": [
+      "Grass",
+      "Hard court",
+      "Clay",
+      "Carpet"
+    ],
+    "correctAnswer": 2,
+    "hint": "This reddish-orange surface slows the bounce of the ball.",
+    "explanation": "Roland-Garros in Paris is the only Grand Slam tennis tournament played on clay courts.",
+    "source": "International Tennis Federation (ITF)",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO008",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "On which surface is the Wimbledon tennis championship played?",
+    "options": [
+      "Clay",
+      "Outdoor hard",
+      "Indoor hard",
+      "Grass"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is the oldest tennis tournament in the world, held in London.",
+    "explanation": "Founded in 1877 in London, Wimbledon is the only Grand Slam tournament played on grass courts.",
+    "source": "All England Lawn Tennis Club",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO009",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "How many players from one team are on the court at the same time in a basketball game?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "hint": "Traditional basketball positions are numbered from 1 to this figure.",
+    "explanation": "In both FIBA and NBA basketball, each team has 5 players on the court at the same time.",
+    "source": "FIBA — Official Basketball Rules",
+    "language": "en"
+  },
+  {
+    "id": "SPO010",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "Which North American professional league is the world's premier men's basketball competition?",
+    "options": [
+      "NHL",
+      "NBA",
+      "NFL",
+      "MLB"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its acronym stands for National Basketball Association.",
+    "explanation": "Founded in 1946, the NBA (National Basketball Association) comprises 30 teams across the United States and Canada.",
+    "source": "NBA — Official History",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO011",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "What is the official distance of a marathon?",
+    "options": [
+      "40.000 km",
+      "41.500 km",
+      "42.195 km",
+      "45.000 km"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is slightly longer than 42 kilometers.",
+    "explanation": "The official marathon distance was standardized at 42.195 km (26 miles 385 yards) in 1921, based on the 1908 London Olympics course.",
+    "source": "World Athletics",
+    "language": "en"
+  },
+  {
+    "id": "SPO012",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "easy",
+    "question": "Which Jamaican sprinter set the 100-meter world record of 9.58 seconds in Berlin in 2009, still standing as of 2024?",
+    "options": [
+      "Yohan Blake",
+      "Asafa Powell",
+      "Carl Lewis",
+      "Usain Bolt"
+    ],
+    "correctAnswer": 3,
+    "hint": "He is nicknamed 'Lightning Bolt'.",
+    "explanation": "Usain Bolt ran 100 meters in 9.58 seconds at the 2009 World Championships in Berlin on 16 August 2009, a mark still standing as of 2024.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "JM"
+  },
+  {
+    "id": "SPO013",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "What does the black-and-white checkered flag indicate in a Formula 1 race?",
+    "options": [
+      "The end of the race",
+      "Danger on the track",
+      "A standing start",
+      "A penalty for the leader"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is waved at the finish line as the winner crosses.",
+    "explanation": "In motorsport, the black-and-white checkered flag officially signals the end of a practice session, qualifying, or race.",
+    "source": "FIA — International Sporting Code",
+    "language": "en"
+  },
+  {
+    "id": "SPO014",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "Which country did judo originate in?",
+    "options": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Thailand"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was founded in 1882 by Jigoro Kano.",
+    "explanation": "Judo, meaning 'the gentle way', was created in Japan in 1882 by Jigoro Kano.",
+    "source": "International Judo Federation (IJF)",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO015",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "In boxing, what does the abbreviation 'KO' stand for?",
+    "options": [
+      "Keep Out",
+      "Kick Off",
+      "Knock-Out",
+      "King Over"
+    ],
+    "correctAnswer": 2,
+    "hint": "The referee ends the bout when a fighter cannot rise before the count of ten.",
+    "explanation": "KO stands for Knock-Out, occurring when a boxer is knocked down and cannot resume before the referee counts to ten.",
+    "source": "International Boxing Rules",
+    "language": "en"
+  },
+  {
+    "id": "SPO016",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "What is the regulation length of a professional football (soccer) match, excluding stoppage time and extra time?",
+    "options": [
+      "60 minutes",
+      "75 minutes",
+      "80 minutes",
+      "90 minutes"
+    ],
+    "correctAnswer": 3,
+    "hint": "A match consists of two equal halves of 45 minutes.",
+    "explanation": "A standard football match lasts 90 minutes, divided into two 45-minute halves with a 15-minute halftime interval.",
+    "source": "IFAB — Laws of the Game",
+    "language": "en"
+  },
+  {
+    "id": "SPO017",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "What does a red card shown by the referee in football (soccer) signify?",
+    "options": [
+      "Permanent ejection of the player for the rest of the match",
+      "A warning without leaving the pitch",
+      "A mandatory substitution",
+      "A 5-minute time-out"
+    ],
+    "correctAnswer": 0,
+    "hint": "The sanctioned player's team must continue with one fewer player.",
+    "explanation": "A red card sends the player off for the remainder of the match and the player cannot be replaced.",
+    "source": "IFAB — Law 12",
+    "language": "en"
+  },
+  {
+    "id": "SPO018",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "In which country did the ancient Olympic Games originate?",
+    "options": [
+      "Italy",
+      "Greece",
+      "Egypt",
+      "Turkey"
+    ],
+    "correctAnswer": 1,
+    "hint": "They were held at the sanctuary of Olympia.",
+    "explanation": "The ancient Olympic Games began in Greece at Olympia, with the first recorded edition dating to 776 BCE.",
+    "source": "IOC — Ancient History",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "SPO019",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Which Moroccan runner won both the 1500m and 5000m gold medals at the 2004 Athens Olympics?",
+    "options": [
+      "Saïd Aouita",
+      "Khalid Skah",
+      "Hicham El Guerrouj",
+      "Soufiane El Bakkali"
+    ],
+    "correctAnswer": 2,
+    "hint": "As of 2024, he still holds the 1500m world record.",
+    "explanation": "Hicham El Guerrouj achieved the historic 1500m and 5000m Olympic double in Athens 2004, the first since Paavo Nurmi in 1924.",
+    "source": "IOC — Athens 2004",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO020",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Who became the first Moroccan, Arab, and African woman to win an Olympic gold medal in 1984?",
+    "options": [
+      "Hasna Benhassi",
+      "Nezha Bidouane",
+      "Zahra Ouaziz",
+      "Nawal El Moutawakel"
+    ],
+    "correctAnswer": 3,
+    "hint": "She won the 400-meter hurdles in Los Angeles.",
+    "explanation": "Nawal El Moutawakel won gold in the 400m hurdles at the 1984 Los Angeles Olympics, making history for African and Arab women in sport.",
+    "source": "IOC — Los Angeles 1984",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO021",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "How many tournaments make up the annual tennis Grand Slam?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "hint": "Australian Open, French Open, Wimbledon, and US Open.",
+    "explanation": "The tennis Grand Slam consists of four major tournaments each year: the Australian Open, Roland-Garros, Wimbledon, and the US Open.",
+    "source": "ITF — Grand Slam",
+    "language": "en"
+  },
+  {
+    "id": "SPO022",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "How many points is a made free throw worth in basketball?",
+    "options": [
+      "2 points",
+      "1 point",
+      "3 points",
+      "4 points"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is an unopposed shot taken from the free-throw line after a foul.",
+    "explanation": "In basketball, a free throw is worth 1 point, a regular field goal is worth 2 points, and a shot from beyond the arc is worth 3 points.",
+    "source": "FIBA — Official Basketball Rules",
+    "language": "en"
+  },
+  {
+    "id": "SPO023",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Which color is historically associated with Scuderia Ferrari in Formula 1?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is famously known as 'Rosso Corsa'.",
+    "explanation": "Scuderia Ferrari traditionally races in red (Rosso Corsa), Italy's historic national racing color.",
+    "source": "FIA — Formula 1 History",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "SPO024",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Which annual individual award, created by France Football magazine in 1956, honors the world's best footballer?",
+    "options": [
+      "Golden Boot",
+      "Golden Glove",
+      "Kopa Trophy",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name literally means 'Golden Ball' in French.",
+    "explanation": "The Ballon d'Or has been awarded by France Football since 1956 to recognize the world's best football player.",
+    "source": "France Football — Ballon d'Or",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO025",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "easy",
+    "question": "As of 2024, which American swimmer holds the all-time record for the most Olympic medals (28 total, 23 gold)?",
+    "options": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Caeleb Dressel"
+    ],
+    "correctAnswer": 0,
+    "hint": "He famously won 8 gold medals at the 2008 Beijing Olympics.",
+    "explanation": "As of 2024, Michael Phelps is the most decorated Olympian of all time with 28 medals, including 23 golds.",
+    "source": "IOC — Michael Phelps Profile",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO026",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "What is it called when a single player scores three goals in one football (soccer) match?",
+    "options": [
+      "A brace",
+      "A hat-trick",
+      "A haul",
+      "A volley"
+    ],
+    "correctAnswer": 1,
+    "hint": "The term originally came from cricket.",
+    "explanation": "Scoring three goals in a single match is known as a hat-trick.",
+    "source": "FIFA — Official Glossary",
+    "language": "en"
+  },
+  {
+    "id": "SPO027",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "Which country did taekwondo originate in?",
+    "options": [
+      "Japan",
+      "China",
+      "Korea",
+      "Vietnam"
+    ],
+    "correctAnswer": 2,
+    "hint": "This martial art is famous for its high kicks.",
+    "explanation": "Taekwondo is a Korean martial art that became an official Olympic sport at the 2000 Sydney Games.",
+    "source": "World Taekwondo",
+    "language": "en",
+    "countryTag": "KR"
+  },
+  {
+    "id": "SPO028",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "In a 4 × 100 m track relay, what object must runners pass to their teammates?",
+    "options": [
+      "A flag",
+      "A discus",
+      "A ribbon",
+      "A baton"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is a hollow cylindrical tube about 30 cm long.",
+    "explanation": "Each runner must hand off a cylindrical baton inside the designated takeover zone; dropping or missing the zone can lead to disqualification.",
+    "source": "World Athletics — Relay Rules",
+    "language": "en"
+  },
+  {
+    "id": "SPO029",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "In tennis, what is a legal serve called when the opponent cannot even touch the ball?",
+    "options": [
+      "An ace",
+      "A let",
+      "A smash",
+      "A lob"
+    ],
+    "correctAnswer": 0,
+    "hint": "The word is also the name of a playing card.",
+    "explanation": "An ace is a legal serve that lands in the service box and goes untouched by the receiver's racket.",
+    "source": "ITF — Rules of Tennis",
+    "language": "en"
+  },
+  {
+    "id": "SPO030",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "How often are the Summer Olympic Games normally held?",
+    "options": [
+      "Every 2 years",
+      "Every 4 years",
+      "Every 5 years",
+      "Every 3 years"
+    ],
+    "correctAnswer": 1,
+    "hint": "This period is called an Olympiad.",
+    "explanation": "The Summer Olympics are held every four years, with rare historical exceptions such as World Wars and the 2020 postponement to 2021.",
+    "source": "IOC — Olympic Charter",
+    "language": "en"
+  },
+  {
+    "id": "SPO031",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "What is the official nickname of Morocco's men's national football team?",
+    "options": [
+      "The Fennec Foxes",
+      "The Eagles of Carthage",
+      "The Atlas Lions",
+      "The Pharaohs"
+    ],
+    "correctAnswer": 2,
+    "hint": "This big cat once roamed Morocco's great mountain range.",
+    "explanation": "Morocco's national football team is nicknamed the Atlas Lions, referencing the Barbary (Atlas) lion.",
+    "source": "FRMF / CAF",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO032",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "With which NBA franchise did Michael Jordan win all six of his championships in the 1990s?",
+    "options": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Miami Heat",
+      "Chicago Bulls"
+    ],
+    "correctAnswer": 3,
+    "hint": "The team's logo is a red bull.",
+    "explanation": "Michael Jordan led the Chicago Bulls to six NBA championships in 1991, 1992, 1993, 1996, 1997, and 1998.",
+    "source": "NBA — Official Archives",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO033",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Which famous French endurance car race lasts exactly 24 hours?",
+    "options": [
+      "24 Hours of Le Mans",
+      "Monaco Grand Prix",
+      "Monte Carlo Rally",
+      "Pau Grand Prix"
+    ],
+    "correctAnswer": 0,
+    "hint": "It has been held in the Sarthe region since 1923.",
+    "explanation": "First run in 1923, the 24 Hours of Le Mans is the world's oldest active endurance sports car race.",
+    "source": "Automobile Club de l'Ouest (ACO)",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO034",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Which international governing body oversees world football (soccer) and organizes the World Cup?",
+    "options": [
+      "UEFA",
+      "FIFA",
+      "IOC",
+      "CAF"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its headquarters are located in Zurich, Switzerland.",
+    "explanation": "FIFA (Fédération Internationale de Football Association), founded in Paris in 1904, governs world football and runs the World Cup.",
+    "source": "FIFA — About",
+    "language": "en"
+  },
+  {
+    "id": "SPO035",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Which track and field event involves clearing a horizontal bar using a long flexible pole?",
+    "options": [
+      "High jump",
+      "Triple jump",
+      "Pole vault",
+      "Javelin throw"
+    ],
+    "correctAnswer": 2,
+    "hint": "Armand Duplantis has dominated this event in the 2020s.",
+    "explanation": "In the pole vault, athletes use a flexible fiberglass or carbon-fiber pole to propel themselves over a high horizontal crossbar.",
+    "source": "World Athletics",
+    "language": "en"
+  },
+  {
+    "id": "SPO036",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "In Japanese martial arts such as judo and karate, which belt color traditionally signifies the dan (master) ranks?",
+    "options": [
+      "White",
+      "Green",
+      "Blue",
+      "Black"
+    ],
+    "correctAnswer": 3,
+    "hint": "Beginners start with a white belt.",
+    "explanation": "The black belt signifies achieving the 'dan' ranks in judo and karate, following progression through the colored 'kyu' ranks.",
+    "source": "IJF / WKF",
+    "language": "en"
+  },
+  {
+    "id": "SPO037",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "As of 2024, which Spanish club holds the record for the most UEFA Champions League titles with 15?",
+    "options": [
+      "Real Madrid",
+      "FC Barcelona",
+      "AC Milan",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 0,
+    "hint": "This club plays at the Santiago Bernabéu Stadium.",
+    "explanation": "By beating Borussia Dortmund in the 2024 final, Real Madrid extended its all-time record to 15 UEFA Champions League titles.",
+    "source": "UEFA — Champions League History",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO038",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Which Spanish player, nicknamed the 'King of Clay', won 14 men's singles titles at Roland-Garros?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "David Ferrer",
+      "Juan Carlos Ferrero"
+    ],
+    "correctAnswer": 1,
+    "hint": "He hails from Mallorca.",
+    "explanation": "Rafael Nadal won an unprecedented 14 men's singles titles at the French Open between 2005 and 2022.",
+    "source": "Roland-Garros / ATP",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO039",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Which Formula 1 Grand Prix is raced through the narrow streets of a Mediterranean principality?",
+    "options": [
+      "Italian Grand Prix (Monza)",
+      "British Grand Prix (Silverstone)",
+      "Monaco Grand Prix",
+      "Belgian Grand Prix (Spa)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cars race past the Monte Carlo Casino and Port Hercule.",
+    "explanation": "First held in 1929, the Monaco Grand Prix is famous for its tight street circuit, harbor section, and tunnel.",
+    "source": "FIA / Automobile Club de Monaco",
+    "language": "en",
+    "countryTag": "MC"
+  },
+  {
+    "id": "SPO040",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "In which country was the very first FIFA World Cup held in 1930?",
+    "options": [
+      "Brazil",
+      "Italy",
+      "France",
+      "Uruguay"
+    ],
+    "correctAnswer": 3,
+    "hint": "The host nation also won that inaugural tournament.",
+    "explanation": "Uruguay hosted and won the inaugural 1930 FIFA World Cup in Montevideo, defeating Argentina 4–2 in the final.",
+    "source": "FIFA — 1930 World Cup",
+    "language": "en"
+  },
+  {
+    "id": "SPO041",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "In which event did Moroccan runner Soufiane El Bakkali win back-to-back Olympic gold medals at Tokyo 2020 and Paris 2024?",
+    "options": [
+      "3000 meters steeplechase",
+      "1500 meters",
+      "5000 meters",
+      "10,000 meters"
+    ],
+    "correctAnswer": 0,
+    "hint": "This race features fixed barriers and a water jump.",
+    "explanation": "Soufiane El Bakkali won the men's 3000m steeplechase gold at both Tokyo 2020 (held in 2021) and Paris 2024.",
+    "source": "IOC — Paris 2024 / World Athletics",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO042",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Which player scored two headers in France's 3–0 victory over Brazil in the 1998 FIFA World Cup final?",
+    "options": [
+      "Thierry Henry",
+      "Zinedine Zidane",
+      "Emmanuel Petit",
+      "Youri Djorkaeff"
+    ],
+    "correctAnswer": 1,
+    "hint": "He wore number 10 and also scored in the 2006 final.",
+    "explanation": "Zinedine Zidane scored two headers in the first half at the Stade de France before Emmanuel Petit added a third goal.",
+    "source": "FIFA — 1998 World Cup",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO043",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "In which year did Morocco win its first Africa Cup of Nations (AFCON) title?",
+    "options": [
+      "1970",
+      "1986",
+      "1976",
+      "2004"
+    ],
+    "correctAnswer": 2,
+    "hint": "That edition was hosted in Ethiopia.",
+    "explanation": "Morocco won the 1976 Africa Cup of Nations in Ethiopia, topping the final four-team group stage.",
+    "source": "CAF — AFCON Archive",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO044",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "In February 2023, which player surpassed Kareem Abdul-Jabbar to become the NBA's all-time regular-season scoring leader?",
+    "options": [
+      "Kobe Bryant",
+      "Kevin Durant",
+      "Stephen Curry",
+      "LeBron James"
+    ],
+    "correctAnswer": 3,
+    "hint": "He broke the record wearing a Los Angeles Lakers jersey.",
+    "explanation": "On 7 February 2023, LeBron James passed Kareem Abdul-Jabbar's 38,387 points, later becoming the first NBA player to surpass 40,000 regular-season points in 2024.",
+    "source": "NBA — All-Time Records",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO045",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "As of 2024, which male tennis player holds the all-time record for the most Grand Slam men's singles titles with 24?",
+    "options": [
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Pete Sampras"
+    ],
+    "correctAnswer": 0,
+    "hint": "He is Serbian and also won Olympic singles gold in Paris 2024.",
+    "explanation": "As of 2024, Novak Djokovic leads men's singles with 24 Grand Slam titles, ahead of Rafael Nadal (22) and Roger Federer (20).",
+    "source": "ATP / ITF — Grand Slam Records",
+    "language": "en",
+    "countryTag": "RS"
+  },
+  {
+    "id": "SPO046",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "As of 2024, which two drivers share the record of seven Formula 1 World Drivers' Championships?",
+    "options": [
+      "Ayrton Senna and Alain Prost",
+      "Michael Schumacher and Lewis Hamilton",
+      "Sebastian Vettel and Max Verstappen",
+      "Niki Lauda and Juan Manuel Fangio"
+    ],
+    "correctAnswer": 1,
+    "hint": "One is German (Benetton/Ferrari) and the other is British (McLaren/Mercedes).",
+    "explanation": "As of 2024, Michael Schumacher (1994–2004) and Lewis Hamilton (2008–2020) are tied with seven Formula 1 world titles each.",
+    "source": "FIA — Formula 1 Champions",
+    "language": "en"
+  },
+  {
+    "id": "SPO047",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "In which year were the first modern Olympic Games held in Athens?",
+    "options": [
+      "1888",
+      "1892",
+      "1896",
+      "1900"
+    ],
+    "correctAnswer": 2,
+    "hint": "They were revived through the initiative of Baron Pierre de Coubertin.",
+    "explanation": "The first modern Olympic Games took place in Athens from 6 to 15 April 1896, featuring athletes from 14 nations.",
+    "source": "IOC — Athens 1896",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "SPO048",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "What was the nickname of the 1992 U.S. men's Olympic basketball team in Barcelona, the first to feature active NBA stars?",
+    "options": [
+      "The Redeem Team",
+      "The Golden Squad",
+      "The Slam Team",
+      "The Dream Team"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its roster included Michael Jordan, Magic Johnson, and Larry Bird.",
+    "explanation": "The 1992 'Dream Team' won gold in Barcelona, defeating opponents by an average margin of more than 43 points.",
+    "source": "USA Basketball / IOC",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO049",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "What was the birth name of legendary American boxer Muhammad Ali before he changed his name in 1964?",
+    "options": [
+      "Cassius Clay",
+      "Joe Frazier",
+      "George Foreman",
+      "Sonny Liston"
+    ],
+    "correctAnswer": 0,
+    "hint": "He won Olympic gold in Rome in 1960 under this name.",
+    "explanation": "Born Cassius Marcellus Clay Jr. in 1942 in Louisville, Kentucky, he adopted the name Muhammad Ali in 1964 after defeating Sonny Liston.",
+    "source": "International Boxing Hall of Fame",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO050",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "As of 2024, which German striker holds the record for the most goals scored in FIFA Men's World Cup finals (16 goals)?",
+    "options": [
+      "Gerd Müller",
+      "Miroslav Klose",
+      "Lothar Matthäus",
+      "Thomas Müller"
+    ],
+    "correctAnswer": 1,
+    "hint": "He surpassed Ronaldo's record during the 2014 World Cup in Brazil.",
+    "explanation": "Miroslav Klose scored 16 goals across four World Cups (2002, 2006, 2010, and 2014), one ahead of Brazil's Ronaldo.",
+    "source": "FIFA — World Cup Statistics",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO051",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "Which American player won 23 Grand Slam women's singles titles, the Open Era record as of 2024?",
+    "options": [
+      "Venus Williams",
+      "Chris Evert",
+      "Serena Williams",
+      "Billie Jean King"
+    ],
+    "correctAnswer": 2,
+    "hint": "She won her 23rd title at the 2017 Australian Open.",
+    "explanation": "Serena Williams captured 23 Grand Slam singles titles between 1999 and 2017, the most by any woman in the Open Era.",
+    "source": "WTA / ITF",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO052",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "In which year did Hicham El Guerrouj set the 1500m world record of 3:26.00 in Rome (still standing as of 2024)?",
+    "options": [
+      "1995",
+      "2000",
+      "2004",
+      "1998"
+    ],
+    "correctAnswer": 3,
+    "hint": "It happened two years before the Sydney Olympics.",
+    "explanation": "On 14 July 1998 at the Rome Golden Gala, Hicham El Guerrouj ran 3:26.00 in the 1500m, a world record still unbroken as of 2024.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO053",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "What is the oldest national football (soccer) competition in the world, founded in England in 1871?",
+    "options": [
+      "The FA Cup",
+      "Copa del Rey",
+      "Coupe de France",
+      "Coppa Italia"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its final is traditionally played at Wembley Stadium.",
+    "explanation": "First contested in 1871–72, the Football Association Challenge Cup (FA Cup) is the oldest football competition in the world.",
+    "source": "The Football Association (The FA)",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO054",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "In which French town were the very first Winter Olympic Games held in 1924?",
+    "options": [
+      "Grenoble",
+      "Chamonix",
+      "Albertville",
+      "Annecy"
+    ],
+    "correctAnswer": 1,
+    "hint": "This Alpine resort lies at the foot of Mont Blanc.",
+    "explanation": "Chamonix hosted the inaugural Winter Olympic Games in January–February 1924.",
+    "source": "IOC — Chamonix 1924",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO055",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Which legendary Brazilian three-time Formula 1 World Champion (1988, 1990, 1991) died at Imola in 1994?",
+    "options": [
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Ayrton Senna",
+      "Rubens Barrichello"
+    ],
+    "correctAnswer": 2,
+    "hint": "He famously wore a yellow helmet with green and blue stripes.",
+    "explanation": "Ayrton Senna won three F1 titles with McLaren before fatally crashing at the 1994 San Marino Grand Prix in Imola.",
+    "source": "FIA — Formula 1 History",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO056",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "As of 2024, which French heavyweight judoka holds the Olympic judo gold medal record (5 golds: 3 individual and 2 mixed team)?",
+    "options": [
+      "David Douillet",
+      "Lucie Décosse",
+      "Clarisse Agbegnenou",
+      "Teddy Riner"
+    ],
+    "correctAnswer": 3,
+    "hint": "He co-lit the Olympic cauldron at the Paris 2024 opening ceremony.",
+    "explanation": "With individual and mixed-team golds at Paris 2024, Teddy Riner reached 5 Olympic gold medals (and 7 Olympic medals overall).",
+    "source": "IOC / IJF — Paris 2024",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO057",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "How long is one quarter in an official NBA basketball game?",
+    "options": [
+      "12 minutes",
+      "10 minutes",
+      "15 minutes",
+      "8 minutes"
+    ],
+    "correctAnswer": 0,
+    "hint": "A full NBA game lasts 48 minutes, compared to 40 minutes under FIBA rules.",
+    "explanation": "NBA games consist of four 12-minute quarters (48 minutes total), whereas FIBA games use four 10-minute quarters (40 minutes).",
+    "source": "NBA — Official Rulebook",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO058",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "In which season did the English Premier League kick off its very first campaign under that name?",
+    "options": [
+      "1988–89",
+      "1992–93",
+      "1995–96",
+      "1990–91"
+    ],
+    "correctAnswer": 1,
+    "hint": "Manchester United won that inaugural title.",
+    "explanation": "Founded in 1992, the Premier League held its first season in 1992–93, with Manchester United lifting the trophy.",
+    "source": "Premier League — History",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO059",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "Which Swedish pole vaulter repeatedly broke the world record, reaching 6.26 m in August 2024?",
+    "options": [
+      "Renaud Lavillenie",
+      "Sergey Bubka",
+      "Armand Duplantis",
+      "Sam Kendricks"
+    ],
+    "correctAnswer": 2,
+    "hint": "He is widely known by his nickname 'Mondo'.",
+    "explanation": "Armand 'Mondo' Duplantis won Paris 2024 gold with 6.25 m and raised the world record to 6.26 m in Silesia on 25 August 2024.",
+    "source": "World Athletics — 2024 Records",
+    "language": "en",
+    "countryTag": "SE"
+  },
+  {
+    "id": "SPO060",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "As of 2024, which country holds the record for the most Africa Cup of Nations (AFCON) titles with seven?",
+    "options": [
+      "Cameroon",
+      "Ghana",
+      "Nigeria",
+      "Egypt"
+    ],
+    "correctAnswer": 3,
+    "hint": "The Pharaohs famously won three consecutive titles in 2006, 2008, and 2010.",
+    "explanation": "As of 2024, Egypt leads all African nations with 7 AFCON trophies (1957, 1959, 1986, 1998, 2006, 2008, and 2010).",
+    "source": "CAF — AFCON Records",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "SPO061",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "In tennis, what is the special scoring game used to decide a set when the score reaches 6–6?",
+    "options": [
+      "Tie-break",
+      "Break point",
+      "Advantage",
+      "Golden set"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is normally played to 7 points with a two-point margin.",
+    "explanation": "Introduced in the 1970s, a tie-break decides a set tied at 6–6, typically won by the first player to reach 7 points by a two-point margin.",
+    "source": "ITF — Rules of Tennis",
+    "language": "en"
+  },
+  {
+    "id": "SPO062",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "Which American track and field star won four gold medals (100m, 200m, long jump, and 4×100m relay) at the 1936 Berlin Olympics?",
+    "options": [
+      "Carl Lewis",
+      "Jesse Owens",
+      "Jim Thorpe",
+      "Bob Beamon"
+    ],
+    "correctAnswer": 1,
+    "hint": "His historic feat took place in Berlin in front of Adolf Hitler.",
+    "explanation": "Jesse Owens won four gold medals at the 1936 Berlin Olympics, creating one of the most iconic moments in Olympic history.",
+    "source": "IOC — Berlin 1936",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO063",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Which Dutch driver won four consecutive Formula 1 World Drivers' Championships from 2021 to 2024 with Red Bull Racing?",
+    "options": [
+      "Lando Norris",
+      "Charles Leclerc",
+      "Max Verstappen",
+      "Carlos Sainz"
+    ],
+    "correctAnswer": 2,
+    "hint": "He has raced with car number 1 since 2022.",
+    "explanation": "Max Verstappen captured four straight F1 World Drivers' Championships in 2021, 2022, 2023, and 2024 driving for Red Bull Racing.",
+    "source": "FIA — Formula 1 (2021–2024)",
+    "language": "en",
+    "countryTag": "NL"
+  },
+  {
+    "id": "SPO064",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "In boxing and MMA, what does the abbreviation 'TKO' stand for?",
+    "options": [
+      "Total Kick Out",
+      "Time Keep Over",
+      "Tactical Knock Over",
+      "Technical Knock-Out"
+    ],
+    "correctAnswer": 3,
+    "hint": "The referee or ringside doctor stops the bout to protect a fighter who cannot intelligently defend themselves.",
+    "explanation": "TKO stands for Technical Knock-Out, declared when the referee stops the fight because a fighter cannot safely continue.",
+    "source": "Unified Boxing & MMA Rules",
+    "language": "en"
+  },
+  {
+    "id": "SPO065",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Which national team won UEFA Euro 2024 held in Germany?",
+    "options": [
+      "Spain",
+      "England",
+      "France",
+      "Germany"
+    ],
+    "correctAnswer": 0,
+    "hint": "They defeated England 2–1 in the final in Berlin.",
+    "explanation": "Spain won UEFA Euro 2024 by defeating England 2–1 in Berlin, becoming the first nation with four European Championship titles.",
+    "source": "UEFA — Euro 2024",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO066",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "How many events make up the men's decathlon in track and field?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "hint": "The Greek prefix 'deca-' gives the answer directly.",
+    "explanation": "The decathlon comprises 10 events contested over two days (sprints, hurdles, middle distance, jumps, and throws), whereas the women's heptathlon has 7.",
+    "source": "World Athletics — Combined Events",
+    "language": "en"
+  },
+  {
+    "id": "SPO067",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Which NBA franchise won its 18th championship in June 2024, breaking its tie with the Los Angeles Lakers for the most titles?",
+    "options": [
+      "Chicago Bulls",
+      "Golden State Warriors",
+      "Boston Celtics",
+      "Miami Heat"
+    ],
+    "correctAnswer": 2,
+    "hint": "This team wears green and white and plays at TD Garden.",
+    "explanation": "By defeating the Dallas Mavericks 4–1 in the 2024 NBA Finals, the Boston Celtics captured their 18th title, surpassing the Lakers' 17.",
+    "source": "NBA — 2024 Finals",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO068",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "With 8 awards won as of 2024, which footballer holds the all-time record for the most Ballon d'Or trophies?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Johan Cruyff",
+      "Lionel Messi"
+    ],
+    "correctAnswer": 3,
+    "hint": "He received his eighth Ballon d'Or in October 2023.",
+    "explanation": "As of 2024, Lionel Messi holds the record with 8 Ballon d'Or awards (2009–2012, 2015, 2019, 2021, 2023), ahead of Cristiano Ronaldo (5).",
+    "source": "France Football — Ballon d'Or",
+    "language": "en",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO069",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "In which year were the Tokyo 2020 Olympic Games actually held due to the COVID-19 pandemic?",
+    "options": [
+      "2021",
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "correctAnswer": 0,
+    "hint": "They were postponed by one year while keeping the branding 'Tokyo 2020'.",
+    "explanation": "Originally scheduled for 2020, the Tokyo Olympics took place from 23 July to 8 August 2021—the first peacetime postponement in Olympic history.",
+    "source": "IOC — Tokyo 2020",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO070",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "In which Australian city is the Australian Open tennis tournament held every January?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its main stadium court is Rod Laver Arena.",
+    "explanation": "Since 1972, the Australian Open has been held annually in Melbourne, played on hard courts at Melbourne Park.",
+    "source": "Tennis Australia — Australian Open",
+    "language": "en",
+    "countryTag": "AU"
+  },
+  {
+    "id": "SPO071",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "In MotoGP, what is the maximum engine displacement in the premier class since 2012 (in effect as of 2024)?",
+    "options": [
+      "500 cc",
+      "800 cc",
+      "1,000 cc",
+      "1,250 cc"
+    ],
+    "correctAnswer": 2,
+    "hint": "This equals exactly one liter.",
+    "explanation": "Since 2012 and through 2024, MotoGP premier-class motorcycles have been limited to 1,000 cc four-stroke engines.",
+    "source": "FIM — MotoGP Technical Regulations",
+    "language": "en"
+  },
+  {
+    "id": "SPO072",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "What is Usain Bolt's men's 200-meter world record set in Berlin in 2009 (still standing as of 2024)?",
+    "options": [
+      "19.32 s",
+      "19.45 s",
+      "19.60 s",
+      "19.19 s"
+    ],
+    "correctAnswer": 3,
+    "hint": "He shaved 0.11 seconds off his previous 19.30 s mark.",
+    "explanation": "On 20 August 2009 in Berlin, Usain Bolt ran 200 meters in 19.19 seconds, a world record still standing as of 2024.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "JM"
+  },
+  {
+    "id": "SPO073",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "How many styles of wrestling are contested at the modern Olympic Games?",
+    "options": [
+      "2 (freestyle and Greco-Roman)",
+      "3 (freestyle, Greco-Roman, and sumo)",
+      "1 (freestyle only)",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "hint": "In one of them, holding the opponent below the waist is forbidden.",
+    "explanation": "Olympic wrestling features two disciplines: freestyle (men and women) and Greco-Roman (men, where holds below the waist are prohibited).",
+    "source": "United World Wrestling / IOC",
+    "language": "en"
+  },
+  {
+    "id": "SPO074",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Which Casablanca football club won its third CAF Champions League title in 2022 by defeating Al Ahly?",
+    "options": [
+      "Raja Club Athletic",
+      "Wydad Athletic Club",
+      "AS FAR",
+      "RS Berkane"
+    ],
+    "correctAnswer": 1,
+    "hint": "The club's traditional colors are red and white.",
+    "explanation": "Wydad Athletic Club (WAC) defeated Al Ahly 2–0 at Stade Mohammed V in May 2022 to claim its third CAF Champions League crown (after 1992 and 2017).",
+    "source": "CAF — 2022 Champions League",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO075",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Which Golden State Warriors point guard passed Ray Allen in December 2021 to become the NBA's all-time leader in three-pointers made?",
+    "options": [
+      "Klay Thompson",
+      "James Harden",
+      "Stephen Curry",
+      "Damian Lillard"
+    ],
+    "correctAnswer": 2,
+    "hint": "He revolutionized long-range shooting in the NBA.",
+    "explanation": "On 14 December 2021 at Madison Square Garden, Stephen Curry surpassed Ray Allen's regular-season record of 2,973 three-pointers.",
+    "source": "NBA — Official Records",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO076",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "In which year did Mike Powell set the men's long jump world record of 8.95 m in Tokyo, still unbroken as of 2024?",
+    "options": [
+      "1991",
+      "1988",
+      "1996",
+      "1984"
+    ],
+    "correctAnswer": 0,
+    "hint": "On that day he broke Bob Beamon's 23-year-old mark of 8.90 m.",
+    "explanation": "On 30 August 1991 at the Tokyo World Championships, Mike Powell jumped 8.95 m, surpassing Bob Beamon's 1968 record.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO077",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "Which French striker holds the record for the most goals scored in a single FIFA World Cup tournament (13 goals in 1958)?",
+    "options": [
+      "Raymond Kopa",
+      "Just Fontaine",
+      "Michel Platini",
+      "Kylian Mbappé"
+    ],
+    "correctAnswer": 1,
+    "hint": "Born in Marrakesh, he achieved this feat in Sweden in 1958.",
+    "explanation": "Marrakesh-born Just Fontaine scored 13 goals in just 6 matches at the 1958 World Cup in Sweden—a single-tournament record still standing as of 2024.",
+    "source": "FIFA — 1958 World Cup",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO078",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "Which German player is the only person in tennis history to achieve a calendar-year singles Golden Slam (all four majors plus Olympic gold in 1988)?",
+    "options": [
+      "Angelique Kerber",
+      "Martina Navratilova",
+      "Steffi Graf",
+      "Monica Seles"
+    ],
+    "correctAnswer": 2,
+    "hint": "She won her Olympic gold medal at the 1988 Seoul Games.",
+    "explanation": "In 1988, Steffi Graf won the Australian Open, Roland-Garros, Wimbledon, the US Open, and Olympic singles gold in Seoul.",
+    "source": "ITF — Tennis History",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO079",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Which Ethiopian runner won the 1960 Rome Olympic marathon running barefoot?",
+    "options": [
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Miruts Yifter",
+      "Abebe Bikila"
+    ],
+    "correctAnswer": 3,
+    "hint": "He won the Olympic marathon again in Tokyo in 1964, that time wearing shoes.",
+    "explanation": "Abebe Bikila became Sub-Saharan Africa's first Olympic gold medalist by winning the 1960 Rome marathon barefoot in world-best time.",
+    "source": "IOC — Rome 1960",
+    "language": "en",
+    "countryTag": "ET"
+  },
+  {
+    "id": "SPO080",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "At which British circuit was the very first Formula 1 World Championship race held on 13 May 1950?",
+    "options": [
+      "Silverstone",
+      "Brands Hatch",
+      "Donington Park",
+      "Brooklands"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was built on a former Royal Air Force airfield.",
+    "explanation": "Silverstone hosted the inaugural F1 World Championship race on 13 May 1950, won by Giuseppe Farina in an Alfa Romeo.",
+    "source": "FIA — 1950 Archives",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO081",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "Which American center holds the NBA single-game scoring record of 100 points, set on 2 March 1962?",
+    "options": [
+      "Bill Russell",
+      "Wilt Chamberlain",
+      "Kareem Abdul-Jabbar",
+      "Elgin Baylor"
+    ],
+    "correctAnswer": 1,
+    "hint": "He achieved this playing for the Philadelphia Warriors against the New York Knicks.",
+    "explanation": "On 2 March 1962 in Hershey, Pennsylvania, Wilt Chamberlain scored 100 points in the Philadelphia Warriors' 169–147 win over the Knicks.",
+    "source": "NBA — 1962 Archives",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO082",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "hard",
+    "question": "Which Moroccan runner became the first man in history to run 5,000 meters in under 13 minutes (12:58.39 in Rome, 1987)?",
+    "options": [
+      "Hicham El Guerrouj",
+      "Brahim Boutayeb",
+      "Saïd Aouita",
+      "Salah Hissou"
+    ],
+    "correctAnswer": 2,
+    "hint": "He had won Olympic 5,000m gold in Los Angeles in 1984.",
+    "explanation": "On 22 July 1987 in Rome, Saïd Aouita ran 12:58.39, becoming the first athlete ever to break the 13-minute barrier in the 5,000m.",
+    "source": "World Athletics — 5,000m History",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO083",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "In which Lisbon stadium did Celtic FC become the first British club to win the European Cup in 1967?",
+    "options": [
+      "Estádio da Luz",
+      "Estádio José Alvalade",
+      "Estádio do Restelo",
+      "Estádio Nacional (Jamor)"
+    ],
+    "correctAnswer": 3,
+    "hint": "The victorious Scottish team became known as the 'Lisbon Lions'.",
+    "explanation": "On 25 May 1967 at Lisbon's Estádio Nacional, Celtic beat Inter Milan 2–1 to become the first British winners of the European Cup.",
+    "source": "UEFA — 1967 Final",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "SPO084",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "hard",
+    "question": "In which year did 'The Rumble in the Jungle' heavyweight bout between Muhammad Ali and George Foreman take place in Kinshasa, Zaire?",
+    "options": [
+      "1974",
+      "1971",
+      "1975",
+      "1978"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ali famously used his 'rope-a-dope' strategy in this fight.",
+    "explanation": "On 30 October 1974 in Kinshasa, Muhammad Ali knocked out George Foreman in the 8th round to reclaim the world heavyweight championship.",
+    "source": "International Boxing Hall of Fame",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO085",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "How long did the longest match in professional tennis history, between John Isner and Nicolas Mahut at Wimbledon 2010, last?",
+    "options": [
+      "8 hours 42 minutes",
+      "11 hours 5 minutes",
+      "9 hours 55 minutes",
+      "13 hours 10 minutes"
+    ],
+    "correctAnswer": 1,
+    "hint": "It spanned three days and ended 70–68 in the fifth set.",
+    "explanation": "Played across three days in June 2010 at Wimbledon, John Isner defeated Nicolas Mahut 70–68 in the fifth set after 11 hours and 5 minutes.",
+    "source": "Wimbledon / ITF",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO086",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Which Romanian gymnast scored the first-ever perfect 10.0 in Olympic gymnastics history at the 1976 Montreal Games?",
+    "options": [
+      "Svetlana Khorkina",
+      "Simone Biles",
+      "Nadia Comăneci",
+      "Larisa Latynina"
+    ],
+    "correctAnswer": 2,
+    "hint": "She was only 14 years old, and the scoreboard famously displayed '1.00'.",
+    "explanation": "At age 14 at the 1976 Montreal Olympics, Nadia Comăneci earned the first perfect 10.0 on the uneven bars, followed by six more perfect scores.",
+    "source": "IOC — Montreal 1976",
+    "language": "en",
+    "countryTag": "RO"
+  },
+  {
+    "id": "SPO087",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "Which Cuban athlete set the men's high jump world record of 2.45 m in 1993, still standing as of 2024?",
+    "options": [
+      "Mutaz Essa Barshim",
+      "Ivan Ukhov",
+      "Patrik Sjöberg",
+      "Javier Sotomayor"
+    ],
+    "correctAnswer": 3,
+    "hint": "He cleared this height in Salamanca, Spain.",
+    "explanation": "On 27 July 1993 in Salamanca, Javier Sotomayor cleared 2.45 m, a men's high jump world record still standing as of 2024.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "CU"
+  },
+  {
+    "id": "SPO088",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "Which Argentine driver won five Formula 1 World Championships in the 1950s with four different teams?",
+    "options": [
+      "Juan Manuel Fangio",
+      "Alberto Ascari",
+      "Stirling Moss",
+      "Jack Brabham"
+    ],
+    "correctAnswer": 0,
+    "hint": "He won titles driving for Alfa Romeo, Maserati, Mercedes, and Ferrari.",
+    "explanation": "Juan Manuel Fangio won five F1 titles (1951, 1954–1957) with four marques, a record that stood for 46 years until Michael Schumacher in 2003.",
+    "source": "FIA — Hall of Fame",
+    "language": "en",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO089",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "In which year was Video Assistant Referee (VAR) technology used for the first time at the FIFA Men's World Cup?",
+    "options": [
+      "2014",
+      "2018",
+      "2022",
+      "2010"
+    ],
+    "correctAnswer": 1,
+    "hint": "That tournament was hosted by Russia.",
+    "explanation": "VAR (Video Assistant Referee) made its FIFA Men's World Cup debut at the 2018 tournament in Russia.",
+    "source": "FIFA — 2018 World Cup",
+    "language": "en"
+  },
+  {
+    "id": "SPO090",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "Who invented the game of basketball in December 1891 in Springfield, Massachusetts?",
+    "options": [
+      "Walter Camp",
+      "William G. Morgan",
+      "James Naismith",
+      "Abner Doubleday"
+    ],
+    "correctAnswer": 2,
+    "hint": "This Canadian physical education instructor used peach baskets as goals.",
+    "explanation": "Canadian-born James Naismith invented basketball in December 1891 at the Springfield YMCA as an indoor winter sport.",
+    "source": "Naismith Memorial Basketball Hall of Fame",
+    "language": "en",
+    "countryTag": "CA"
+  },
+  {
+    "id": "SPO091",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "hard",
+    "question": "Who became the first person to run a sub-four-minute mile (3:59.4) in Oxford on 6 May 1954?",
+    "options": [
+      "Sebastian Coe",
+      "Steve Ovett",
+      "John Landy",
+      "Roger Bannister"
+    ],
+    "correctAnswer": 3,
+    "hint": "He was a British medical student at the time.",
+    "explanation": "British runner Roger Bannister broke the four-minute mile barrier on 6 May 1954 at Iffley Road track in Oxford.",
+    "source": "World Athletics — History",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO092",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "hard",
+    "question": "In which year did judo make its debut as an official Olympic sport?",
+    "options": [
+      "1964 (Tokyo)",
+      "1972 (Munich)",
+      "1956 (Melbourne)",
+      "1984 (Los Angeles)"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was introduced at Games hosted in its country of origin.",
+    "explanation": "Judo debuted as a men's Olympic sport at the 1964 Tokyo Games; women's judo became an official medal event at Barcelona 1992.",
+    "source": "IOC / IJF",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO093",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "As of 2024, who is the only footballer in history to have won three FIFA World Cups as a player?",
+    "options": [
+      "Diego Maradona",
+      "Pelé",
+      "Cafu",
+      "Franz Beckenbauer"
+    ],
+    "correctAnswer": 1,
+    "hint": "He lifted the trophy with Brazil in 1958, 1962, and 1970.",
+    "explanation": "As of 2024, Pelé (Edson Arantes do Nascimento) remains the only player to win three FIFA World Cups (1958, 1962, and 1970).",
+    "source": "FIFA — Legends",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO094",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Which urban dance sport made its official Olympic debut at the Paris 2024 Games?",
+    "options": [
+      "Parkour",
+      "Capoeira",
+      "Breaking (breakdancing)",
+      "Freestyle hip-hop"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its competitors are known as B-Boys and B-Girls.",
+    "explanation": "Breaking made its official Olympic debut at Paris 2024, held at Place de la Concorde.",
+    "source": "IOC — Paris 2024",
+    "language": "en"
+  },
+  {
+    "id": "SPO095",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "Which Australian player is the last man (as of 2024) to complete a calendar-year singles Grand Slam, doing so in 1962 and 1969?",
+    "options": [
+      "Roy Emerson",
+      "Ken Rosewall",
+      "John Newcombe",
+      "Rod Laver"
+    ],
+    "correctAnswer": 3,
+    "hint": "The main stadium at the Australian Open is named after him.",
+    "explanation": "Rod Laver won all four majors in both 1962 and 1969, remaining the only man to achieve a calendar-year Grand Slam in the Open Era as of 2024.",
+    "source": "ITF / International Tennis Hall of Fame",
+    "language": "en",
+    "countryTag": "AU"
+  },
+  {
+    "id": "SPO096",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "As of 2024, which French driver holds the all-time World Rally Championship (WRC) record with 9 consecutive titles (2004–2012)?",
+    "options": [
+      "Sébastien Loeb",
+      "Sébastien Ogier",
+      "Juha Kankkunen",
+      "Tommi Mäkinen"
+    ],
+    "correctAnswer": 0,
+    "hint": "His longtime co-driver was Daniel Elena.",
+    "explanation": "Sébastien Loeb won nine straight WRC titles from 2004 to 2012 with Citroën, one ahead of Sébastien Ogier's eight titles as of 2024.",
+    "source": "FIA — WRC Records",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO097",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "Which British athlete set the men's triple jump world record of 18.29 m in 1995, still unbroken as of 2024?",
+    "options": [
+      "Christian Taylor",
+      "Jonathan Edwards",
+      "Pedro Pichardo",
+      "Teddy Tamgho"
+    ],
+    "correctAnswer": 1,
+    "hint": "He set the mark at the World Championships in Gothenburg.",
+    "explanation": "On 7 August 1995 in Gothenburg, Jonathan Edwards jumped 18.29 m, a world record still standing as of 2024.",
+    "source": "World Athletics — World Records",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO098",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "In which year did Morocco become the first African nation to advance past the group stage of a FIFA World Cup?",
+    "options": [
+      "1970",
+      "1978",
+      "1986",
+      "1994"
+    ],
+    "correctAnswer": 2,
+    "hint": "That tournament was held in Mexico, where Morocco topped a group with England, Poland, and Portugal.",
+    "explanation": "At the 1986 World Cup in Mexico, Morocco topped Group F (drawing with Poland and England and beating Portugal 3–1) to become the first African team in the knockout stage.",
+    "source": "FIFA — 1986 World Cup",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO099",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "How many NBA championships did Bill Russell win with the Boston Celtics between 1957 and 1969 (the all-time player record as of 2024)?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "hint": "He won more championship rings than he had fingers.",
+    "explanation": "Bill Russell captured 11 NBA championships in 13 seasons with the Boston Celtics, an individual record still unmatched as of 2024.",
+    "source": "NBA — Legends",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO100",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "What is the official Olympic motto following the IOC's July 2021 update?",
+    "options": [
+      "Faster, Higher, Stronger – Together",
+      "The important thing is not to win, but to take part",
+      "Unity, Strength, Courage",
+      "Further, Higher, Freer"
+    ],
+    "correctAnswer": 0,
+    "hint": "The word 'Together' (Communiter) was added to the historic 1894 motto.",
+    "explanation": "In July 2021, the IOC updated the historic motto 'Citius, Altius, Fortius' to 'Citius, Altius, Fortius – Communiter' (Faster, Higher, Stronger – Together).",
+    "source": "International Olympic Committee (IOC)",
+    "language": "en"
+  }
+]

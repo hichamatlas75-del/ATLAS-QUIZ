@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "MAR001",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "easy",
+    "question": "What is the capital city of the Kingdom of Morocco?",
+    "options": [
+      "Rabat",
+      "Casablanca",
+      "Marrakech",
+      "Fez"
+    ],
+    "correctAnswer": 0,
+    "hint": "It lies on the Atlantic coast at the mouth of the Bou Regreg River.",
+    "explanation": "Rabat has been Morocco's political and administrative capital since 1912, while Casablanca is its economic hub.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR002",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "easy",
+    "question": "Which two major bodies of water border Morocco?",
+    "options": [
+      "Red Sea and Indian Ocean",
+      "Atlantic Ocean and Mediterranean Sea",
+      "Black Sea and Atlantic Ocean",
+      "Mediterranean Sea and Red Sea"
+    ],
+    "correctAnswer": 1,
+    "hint": "They meet at the Strait of Gibraltar in northern Morocco.",
+    "explanation": "Morocco boasts roughly 3,500 km of coastline along the Mediterranean Sea to the north and the Atlantic Ocean to the west.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR003",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "easy",
+    "question": "Which Moroccan imperial city is famously nicknamed the 'Ochre City' or 'Red City'?",
+    "options": [
+      "Fez",
+      "Meknes",
+      "Marrakech",
+      "Rabat"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is renowned for Jemaa el-Fna square and its reddish-earth ramparts.",
+    "explanation": "Founded in the 11th century by the Almoravids, Marrakech owes its nickname to the ochre-red clay used in its walls and buildings.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR004",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "easy",
+    "question": "In which Moroccan city does the Hassan II Mosque, with its 210-meter minaret, stand?",
+    "options": [
+      "Rabat",
+      "Tangier",
+      "Agadir",
+      "Casablanca"
+    ],
+    "correctAnswer": 3,
+    "hint": "It rises partially over the Atlantic Ocean in Morocco's largest city.",
+    "explanation": "Completed in 1993 in Casablanca, the Hassan II Mosque features a 210-meter minaret and an oceanfront esplanade.",
+    "source": "Hassan II Mosque Foundation",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR005",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "easy",
+    "question": "Which traditional Moroccan steamed dish of semolina, vegetables, and meat is customarily served on Fridays?",
+    "options": [
+      "Couscous",
+      "Pastilla",
+      "Harira",
+      "Mechoui"
+    ],
+    "correctAnswer": 0,
+    "hint": "The knowledge and practices surrounding it were inscribed by UNESCO in 2020.",
+    "explanation": "Couscous is Morocco's signature communal dish, traditionally enjoyed with family on Fridays.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR006",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "easy",
+    "question": "Which conical-lidded earthenware pot also gives its name to one of Morocco's most famous slow-cooked dishes?",
+    "options": [
+      "Cauldron",
+      "Tagine",
+      "Couscoussier",
+      "Tangia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its cone-shaped lid traps steam and returns condensed moisture to the dish.",
+    "explanation": "A tagine is both the traditional clay cooking vessel with a conical lid and the slow-simmered savory stew prepared in it.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR007",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "easy",
+    "question": "Which hot beverage, poured from a height to create a light froth, symbolizes Moroccan hospitality?",
+    "options": [
+      "Turkish coffee",
+      "Verbena infusion",
+      "Mint green tea",
+      "Almond milk"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is brewed in a traditional teapot with green tea, sugar, and fresh green leaves.",
+    "explanation": "Moroccan mint tea (atay) is the quintessential emblem of hospitality, poured from high above small glasses to aerate the tea.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR008",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "easy",
+    "question": "What is the highest mountain peak in Morocco and all of North Africa?",
+    "options": [
+      "Jebel Tidighine",
+      "Jebel Ayachi",
+      "Jebel Saghro",
+      "Jebel Toubkal"
+    ],
+    "correctAnswer": 3,
+    "hint": "It rises to 4,167 meters in the High Atlas south of Marrakech.",
+    "explanation": "At 4,167 meters, Jebel Toubkal in the High Atlas is the highest peak in Morocco and the entire Atlas mountain system.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR009",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "Which northern Moroccan town in the Rif Mountains is world-famous for its blue-washed alleys?",
+    "options": [
+      "Chefchaouen",
+      "Tetouan",
+      "Al Hoceima",
+      "Larache"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is widely nicknamed the 'Blue Pearl'.",
+    "explanation": "Founded in 1471 in the Rif Mountains, Chefchaouen is renowned for the striking shades of blue covering its medina walls.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR010",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "easy",
+    "question": "What is the famous nickname of Morocco's national football team?",
+    "options": [
+      "The Fennec Foxes",
+      "The Atlas Lions",
+      "The Eagles of Carthage",
+      "The Pharaohs"
+    ],
+    "correctAnswer": 1,
+    "hint": "It honors the iconic big cat native to North Africa's mountain range.",
+    "explanation": "Morocco's national football team is known worldwide as the Atlas Lions, named after the Barbary (Atlas) lion.",
+    "source": "FIFA",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR011",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "easy",
+    "question": "What historic milestone did Morocco achieve at the 2022 FIFA World Cup in Qatar?",
+    "options": [
+      "Winning the final",
+      "Scoring the most goals in the tournament",
+      "Becoming the first African and Arab nation to reach the semifinals",
+      "Winning every match in extra time"
+    ],
+    "correctAnswer": 2,
+    "hint": "The Atlas Lions knocked out Spain and Portugal before facing France.",
+    "explanation": "At Qatar 2022, Morocco became the first African and Arab team ever to reach the FIFA World Cup semifinals, finishing fourth.",
+    "source": "FIFA",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR012",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "easy",
+    "question": "What is the official currency of Morocco?",
+    "options": [
+      "Moroccan dinar",
+      "Moroccan pound",
+      "Moroccan riyal",
+      "Moroccan dirham"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its international ISO currency code is MAD.",
+    "explanation": "The Moroccan dirham (MAD), subdivided into 100 santimat, is issued by Morocco's central bank, Bank Al-Maghrib.",
+    "source": "Bank Al-Maghrib",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR013",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Which lively Marrakech square, famed for storytellers, musicians, and food stalls, is a UNESCO Intangible Cultural Heritage site?",
+    "options": [
+      "Jemaa el-Fna",
+      "Mohammed V Square",
+      "El Hedim Square",
+      "Uta el-Hammam Square"
+    ],
+    "correctAnswer": 0,
+    "hint": "It lies steps away from the Koutoubia Mosque.",
+    "explanation": "The cultural space of Jemaa el-Fna square was recognized by UNESCO in 2001 as a Masterpiece of the Oral and Intangible Heritage of Humanity.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR014",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "easy",
+    "question": "Which iconic 12th-century Marrakech landmark features a 77-meter minaret towering over the medina?",
+    "options": [
+      "Hassan Tower",
+      "Koutoubia Mosque",
+      "Ben Youssef Madrasa",
+      "Bahia Palace"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name derives from the booksellers (kutubiyyin) who once traded around its base.",
+    "explanation": "Built under the Almohad dynasty in the 12th century, the Koutoubia Mosque's minaret inspired both Rabat's Hassan Tower and Seville's Giralda.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR015",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "easy",
+    "question": "Which four cities are Morocco's historic Imperial Cities?",
+    "options": [
+      "Casablanca, Tangier, Agadir, and Rabat",
+      "Fez, Oujda, Tetouan, and Marrakech",
+      "Fez, Marrakech, Meknes, and Rabat",
+      "Marrakech, Essaouira, Fez, and Tangier"
+    ],
+    "correctAnswer": 2,
+    "hint": "Each served as the capital of one or more major Moroccan dynasties.",
+    "explanation": "Fez, Marrakech, Meknes, and Rabat are Morocco's four Imperial Cities, having served as royal capitals across Moroccan history.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR016",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "Which southern Moroccan city is nicknamed the 'Hollywood of the Desert' for its famous film studios?",
+    "options": [
+      "Agadir",
+      "Errachidia",
+      "Taroudant",
+      "Ouarzazate"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is home to Atlas Studios and lies near the ksar of Aït Benhaddou.",
+    "explanation": "Ouarzazate has served as a premier international filming hub for decades, hosting major productions at its desert studios.",
+    "source": "Moroccan Cinematographic Center",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR017",
+    "category": "morocco",
+    "subcategory": "morocco_music",
+    "difficulty": "easy",
+    "question": "Which Atlantic coastal city hosts the renowned annual Gnaoua and World Music Festival?",
+    "options": [
+      "Essaouira",
+      "Agadir",
+      "Safi",
+      "El Jadida"
+    ],
+    "correctAnswer": 0,
+    "hint": "Historically known as Mogador, it is famed for its ocean ramparts and steady trade winds.",
+    "explanation": "Since 1998, Essaouira has hosted the Gnaoua World Music Festival, celebrating Gnaoua heritage inscribed by UNESCO in 2019.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR018",
+    "category": "morocco",
+    "subcategory": "amazigh_culture",
+    "difficulty": "easy",
+    "question": "What is the name of the geometric script used to write the Amazigh (Berber) language in Morocco?",
+    "options": [
+      "Kufic",
+      "Tifinagh",
+      "Phoenician",
+      "Naskh"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its letter 'yaz' (ⵣ) has become a widely recognized Amazigh cultural emblem.",
+    "explanation": "Neo-Tifinagh was officially adopted in Morocco by IRCAM in 2003 for teaching and official signage in Amazigh.",
+    "source": "IRCAM",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR019",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "easy",
+    "question": "Which prized oil, used in both Moroccan cuisine and cosmetics, comes from a tree endemic to southwestern Morocco?",
+    "options": [
+      "Sesame oil",
+      "Prickly pear oil",
+      "Argan oil",
+      "Sweet almond oil"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its UNESCO Biosphere Reserve lies in the Souss region around Agadir, Taroudant, and Essaouira.",
+    "explanation": "The argan tree (Argania spinosa) is endemic to Morocco, and traditional practices surrounding it are recognized by UNESCO.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR020",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "easy",
+    "question": "Which traditional Moroccan soup made with tomatoes, lentils, chickpeas, and fresh herbs is a staple for breaking the fast during Ramadan?",
+    "options": [
+      "Bissara",
+      "Chorba",
+      "Zaalouk",
+      "Harira"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is customarily served alongside dates and honey-coated chebakia pastries.",
+    "explanation": "Harira is Morocco's beloved Ramadan soup, rich in tomatoes, lentils, chickpeas, cilantro, parsley, and warm spices.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR021",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "Which northern Moroccan city, situated where the Atlantic meets the Mediterranean, is home to Cape Spartel?",
+    "options": [
+      "Tangier",
+      "Nador",
+      "Kenitra",
+      "Oujda"
+    ],
+    "correctAnswer": 0,
+    "hint": "Nicknamed the 'Bride of the North', it is also near the Caves of Hercules.",
+    "explanation": "Tangier commands a historic strategic location on the Strait of Gibraltar where the Atlantic and Mediterranean meet.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR022",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "Which major Atlantic resort city in the Souss region, rebuilt after the 1960 earthquake, is famed for its long sunny bay?",
+    "options": [
+      "Al Hoceima",
+      "Agadir",
+      "Saïdia",
+      "Mohammedia"
+    ],
+    "correctAnswer": 1,
+    "hint": "The historic hilltop kasbah of Agadir Oufella overlooks its harbor and beach.",
+    "explanation": "Agadir is Morocco's premier seaside resort in the Souss-Massa region, enjoying around 300 sunny days a year.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR023",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Which institution founded in Fez in 859 CE by Fatima al-Fihri is recognized by UNESCO as the world's oldest continually operating university?",
+    "options": [
+      "Ben Youssef University",
+      "Al Akhawayn University",
+      "University of al-Qarawiyyin",
+      "Mohammed V University"
+    ],
+    "correctAnswer": 2,
+    "hint": "It stands in the heart of Fez's medina and houses a historic library.",
+    "explanation": "Founded in 859 CE by Fatima al-Fihri, al-Qarawiyyin became one of the leading spiritual and educational centers of the historic Muslim world.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR024",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "easy",
+    "question": "Which iconic unfinished 12th-century minaret, standing 44 meters tall, is a signature landmark of Rabat?",
+    "options": [
+      "Koutoubia",
+      "Bab Mansour",
+      "Clock Tower",
+      "Hassan Tower"
+    ],
+    "correctAnswer": 3,
+    "hint": "It stands across the esplanade from the Mausoleum of Mohammed V.",
+    "explanation": "Commissioned by Almohad caliph Yaqub al-Mansur in the late 12th century, construction of the Hassan Tower halted after his death in 1199.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR025",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "easy",
+    "question": "What is the name of the traditional long, loose-fitting Moroccan robe with a pointed hood worn by both men and women?",
+    "options": [
+      "Djellaba",
+      "Burnous",
+      "Haik",
+      "Sarouel"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is tailored in warm wool for winter and lightweight cotton or silk for summer.",
+    "explanation": "The djellaba is a signature Moroccan garment distinguished by its full sleeves and pointed hood (qob).",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR026",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "easy",
+    "question": "Which traditional Moroccan equestrian performance, inscribed by UNESCO in 2021, features horsemen charging in unison before firing a synchronized volley?",
+    "options": [
+      "Ahwach",
+      "Tbourida (Fantasia)",
+      "Reggada",
+      "Dakka Marrakchia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Each riding troop is called a 'sorba' and led by a 'moqaddem'.",
+    "explanation": "Tbourida is a centuries-old Moroccan equestrian art showcasing horsemanship and synchronized gunpowder salutes during cultural festivals (moussems).",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR027",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "easy",
+    "question": "In which year did Morocco officially regain its independence from the French protectorate?",
+    "options": [
+      "1945",
+      "1952",
+      "1956",
+      "1962"
+    ],
+    "correctAnswer": 2,
+    "hint": "The Franco-Moroccan joint declaration was signed on March 2 of that year.",
+    "explanation": "Morocco regained independence in 1956—on March 2 from France and April 7 from Spain—under Sultan Mohammed V.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR028",
+    "category": "morocco",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which famous 14th-century Moroccan traveler born in Tangier journeyed over 117,000 kilometers across Africa, Asia, and Europe?",
+    "options": [
+      "Ibn Khaldun",
+      "Al-Idrisi",
+      "Leo Africanus",
+      "Ibn Battuta"
+    ],
+    "correctAnswer": 3,
+    "hint": "He dictated his nearly 30 years of travels in the celebrated book known as 'The Rihla'.",
+    "explanation": "Born in Tangier in 1304, Ibn Battuta covered roughly three times the distance of Marco Polo across the medieval world.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR029",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "easy",
+    "question": "Which royal dynasty has ruled Morocco since the 17th century?",
+    "options": [
+      "Alaouite dynasty",
+      "Marinid dynasty",
+      "Almohad dynasty",
+      "Saadian dynasty"
+    ],
+    "correctAnswer": 0,
+    "hint": "Originating in the Tafilalt oasis, it has ruled continuously since 1666.",
+    "explanation": "The Alaouite dynasty has governed Morocco since the mid-17th century, making it one of the world's longest-reigning dynasties.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR030",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "Which southern Moroccan city, set on a peninsula between the Atlantic Ocean and Saharan dunes, is world-renowned for kitesurfing?",
+    "options": [
+      "Tan-Tan",
+      "Dakhla",
+      "Tiznit",
+      "Guelmim"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its turquoise lagoon stretches nearly 40 kilometers right near the Tropic of Cancer.",
+    "explanation": "Dakhla, capital of the Dakhla-Oued Ed-Dahab region, is internationally celebrated for its vast windswept lagoon and water sports.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR031",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "easy",
+    "question": "Which legendary Moroccan runner still holds the men's 1,500-meter world record (3:26.00) set in 1998?",
+    "options": [
+      "Saïd Aouita",
+      "Soufiane El Bakkali",
+      "Hicham El Guerrouj",
+      "Khalid Skah"
+    ],
+    "correctAnswer": 2,
+    "hint": "Born in Berkane, he won double Olympic gold in Athens 2004 (1,500 m and 5,000 m).",
+    "explanation": "Hicham El Guerrouj set the 1,500 m world record in Rome in 1998 and became the first man since Paavo Nurmi to win both the 1,500 m and 5,000 m at the 2004 Olympics.",
+    "source": "World Athletics",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR032",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "easy",
+    "question": "Which famous sea of golden sand dunes near Merzouga in the Tafilalt region attracts travelers from around the world?",
+    "options": [
+      "Erg Chigaga",
+      "Kik Plateau",
+      "Ourika Valley",
+      "Erg Chebbi"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its towering dunes rise up to 150 meters in southeastern Morocco.",
+    "explanation": "Erg Chebbi near Merzouga is Morocco's most famous Saharan sand sea, alongside Erg Chigaga further west.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR033",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Which traditional Moroccan decorative art consists of hand-chiseled glazed terracotta tiles arranged in intricate geometric mosaics?",
+    "options": [
+      "Zellige",
+      "Tadelakt",
+      "Thuya marquetry",
+      "Gebs"
+    ],
+    "correctAnswer": 0,
+    "hint": "The imperial city of Fez is its historic artisanal capital.",
+    "explanation": "Zellige is a centuries-old Moroccan tilework craft in which master artisans (maâlems) cut and fit glazed clay pieces into geometric patterns.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR034",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "easy",
+    "question": "Which iconic Marrakech botanical garden, created by a French painter and later restored by Yves Saint Laurent and Pierre Bergé, is famed for its cobalt-blue villa?",
+    "options": [
+      "Menara Gardens",
+      "Jardin Majorelle",
+      "Agdal Gardens",
+      "Jnan Sbil Garden"
+    ],
+    "correctAnswer": 1,
+    "hint": "It also houses the Berber Museum inside the grounds.",
+    "explanation": "Created in 1924 by Jacques Majorelle and restored in 1980 by Yves Saint Laurent and Pierre Bergé, Jardin Majorelle is famous for its signature cobalt blue.",
+    "source": "Jardin Majorelle Foundation",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR035",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "easy",
+    "question": "Which festive Moroccan pie layers crisp pastry (warqa) with shredded meat, toasted almonds, cinnamon, and powdered sugar?",
+    "options": [
+      "Rfissa",
+      "Mrouzia",
+      "Pastilla",
+      "Seffa"
+    ],
+    "correctAnswer": 2,
+    "hint": "Rooted in Andalusian-Moroccan heritage, it masterfully balances sweet and savory flavors.",
+    "explanation": "Pastilla (bastilla) is a centerpiece of Moroccan festive cuisine, traditionally filled with spiced poultry or seafood and dusted with cinnamon and sugar.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR036",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "easy",
+    "question": "What is the capital and largest city of the Laâyoune-Sakia El Hamra region in southern Morocco?",
+    "options": [
+      "Guelmim",
+      "Smara",
+      "Boujdour",
+      "Laâyoune"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its Arabic name translates to 'the springs'.",
+    "explanation": "Laâyoune is the largest city in Morocco's southern provinces and the regional capital of Laâyoune-Sakia El Hamra.",
+    "source": "High Commission for Planning (Morocco)",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR037",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "easy",
+    "question": "Which major mountain system crosses Morocco from southwest to northeast?",
+    "options": [
+      "Atlas Mountains",
+      "Rif Mountains",
+      "Hoggar Mountains",
+      "Taurus Mountains"
+    ],
+    "correctAnswer": 0,
+    "hint": "Within Morocco, it is divided into the High, Middle, and Anti-Atlas ranges.",
+    "explanation": "The Atlas Mountains span Morocco in three main ranges—High Atlas, Middle Atlas, and Anti-Atlas—before continuing into Algeria and Tunisia.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR038",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "easy",
+    "question": "Which Moroccan imperial city is home to the historic Chouara Tannery, operating since the Middle Ages?",
+    "options": [
+      "Meknes",
+      "Fez",
+      "Marrakech",
+      "Rabat"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its medina, Fes el-Bali, is one of the world's largest car-free urban areas.",
+    "explanation": "Fez's Chouara Tannery is famous for its honeycomb of stone dye vats where leather has been processed traditionally for centuries.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR039",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "easy",
+    "question": "What is the name of a traditional Moroccan house built around an interior courtyard garden, often with a central fountain?",
+    "options": [
+      "Kasbah",
+      "Ksar",
+      "Riad",
+      "Fondouk"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its Arabic root literally means 'garden'.",
+    "explanation": "A riad is a traditional Moroccan courtyard home designed around an enclosed garden to provide shade, privacy, and tranquility.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR040",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "easy",
+    "question": "Which Moroccan track star won back-to-back Olympic gold medals in the 3,000-meter steeplechase at Tokyo 2020 and Paris 2024?",
+    "options": [
+      "Hicham El Guerrouj",
+      "Abdalaati Iguider",
+      "Brahim Boulami",
+      "Soufiane El Bakkali"
+    ],
+    "correctAnswer": 3,
+    "hint": "Born in Fez, he also claimed multiple World Championship titles in the event.",
+    "explanation": "Soufiane El Bakkali captured Olympic gold in the 3,000 m steeplechase at Tokyo (held in 2021) and defended his crown at Paris 2024.",
+    "source": "World Athletics / IOC",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR041",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "medium",
+    "question": "Which dynasty founded the city of Fez in the late 8th century (around 789 CE)?",
+    "options": [
+      "Idrisids",
+      "Almoravids",
+      "Almohads",
+      "Marinids"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was established by Idris I and expanded by his son Idris II.",
+    "explanation": "The Idrisid dynasty (788–974) is regarded as Morocco's first Islamic ruling dynasty and the founder of Fez.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR042",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "medium",
+    "question": "Which dynasty, led by Abu Bakr ibn Umar and Yusuf ibn Tashfin, founded Marrakech around 1070 CE?",
+    "options": [
+      "Idrisids",
+      "Almoravids",
+      "Saadians",
+      "Wattasids"
+    ],
+    "correctAnswer": 1,
+    "hint": "Emerging from the Sanhaja tribes of the Sahara, their empire reached deep into Al-Andalus.",
+    "explanation": "The Almoravids established Marrakech around 1070 as their imperial capital and unified Morocco with much of Islamic Spain.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR043",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "medium",
+    "question": "Under which Alaouite sultan did Meknes become Morocco's imperial capital in the 17th century?",
+    "options": [
+      "Moulay Rachid",
+      "Mohammed III",
+      "Moulay Ismail",
+      "Hassan I"
+    ],
+    "correctAnswer": 2,
+    "hint": "He commissioned the monumental Bab Mansour gate and the vast Heri es-Souani granaries.",
+    "explanation": "Sultan Moulay Ismail (r. 1672–1727) transformed Meknes into a fortified imperial capital ringed by roughly 40 km of walls.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR044",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "medium",
+    "question": "Which major Roman archaeological site in Morocco, a UNESCO World Heritage site, lies near Meknes and Moulay Idriss Zerhoun?",
+    "options": [
+      "Lixus",
+      "Chellah",
+      "Thamusida",
+      "Volubilis"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is famed for its well-preserved mosaics and the Triumphal Arch of Caracalla.",
+    "explanation": "Volubilis (Walili) was the administrative center of Roman Mauretania Tingitana and boasts extraordinary ancient mosaics.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR045",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Which UNESCO-listed earthen fortified village (ksar) near Ouarzazate served as a filming location for 'Gladiator' and 'Lawrence of Arabia'?",
+    "options": [
+      "Aït Benhaddou",
+      "Telouet",
+      "Tamnougalt",
+      "Skoura"
+    ],
+    "correctAnswer": 0,
+    "hint": "It rises along a hillside beside the Ounila River on the historic trans-Saharan caravan route.",
+    "explanation": "Ksar of Aït Benhaddou is a striking showcase of southern Moroccan earthen clay architecture, inscribed by UNESCO in 1987.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR046",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "medium",
+    "question": "In which year did Morocco become the very first country in the world to officially recognize the independence of the United States?",
+    "options": [
+      "1776",
+      "1777",
+      "1783",
+      "1789"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sultan Mohammed III opened Moroccan ports to U.S. ships in December of that year, preceding the 1786 Treaty of Peace and Friendship.",
+    "explanation": "In December 1777, Sultan Mohammed III recognized the fledgling United States, paving the way for the 1786 Moroccan–American Treaty of Friendship—the longest unbroken treaty in U.S. history.",
+    "source": "U.S. Department of State",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR047",
+    "category": "morocco",
+    "subcategory": "morocco_music",
+    "difficulty": "medium",
+    "question": "Which three-stringed bass lute covered in camel skin is the centerpiece instrument played by the maâlem in Gnaoua music?",
+    "options": [
+      "Oud",
+      "Ribab",
+      "Guembri",
+      "Qanun"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is traditionally accompanied by heavy iron castanets called 'qraqeb'.",
+    "explanation": "The guembri (or sintir) provides the deep, hypnotic bass groove at the heart of Moroccan Gnaoua music.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR048",
+    "category": "morocco",
+    "subcategory": "amazigh_culture",
+    "difficulty": "medium",
+    "question": "What is the name of the Amazigh New Year, celebrated each January and established as an official national holiday in Morocco in 2023?",
+    "options": [
+      "Ashura",
+      "Moussem",
+      "Imilchil",
+      "Yennayer"
+    ],
+    "correctAnswer": 3,
+    "hint": "It marks the start of the traditional Amazigh agrarian calendar in mid-January.",
+    "explanation": "Yennayer celebrates the Amazigh agrarian New Year and was declared an official paid national holiday in Morocco in 2023.",
+    "source": "IRCAM",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR049",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "medium",
+    "question": "How many administrative regions make up the Kingdom of Morocco since the 2015 regionalization reform?",
+    "options": [
+      "12 regions",
+      "16 regions",
+      "10 regions",
+      "14 regions"
+    ],
+    "correctAnswer": 0,
+    "hint": "They stretch from Tangier-Tetouan-Al Hoceima in the north to Dakhla-Oued Ed-Dahab in the south.",
+    "explanation": "Since the 2015 advanced regionalization reform, Morocco has been organized into 12 administrative regions (reduced from 16).",
+    "source": "Ministry of the Interior (Morocco)",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR050",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "medium",
+    "question": "What is the longest river (wadi) in Morocco, stretching approximately 1,100 kilometers?",
+    "options": [
+      "Sebou River",
+      "Draa River",
+      "Oum Er-Rbia River",
+      "Moulouya River"
+    ],
+    "correctAnswer": 1,
+    "hint": "It forms in the High Atlas near Ouarzazate and waters the lush palm oases of southern Morocco.",
+    "explanation": "At roughly 1,100 km, the Draa is Morocco's longest river, nourishing an iconic chain of date-palm oases before disappearing into the desert.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR051",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "medium",
+    "question": "Which signature Marrakech dish is slow-cooked in an earthenware urn buried in the hot embers of a public bathhouse furnace (fernatchi)?",
+    "options": [
+      "Rfissa",
+      "Seffa medfouna",
+      "Tangia",
+      "Mrouzia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Traditionally prepared by Marrakech craftsmen, it blends beef or lamb shank with preserved lemon, smen, saffron, and cumin.",
+    "explanation": "Tangia marrakchia is uniquely tied to Marrakech, slow-cooked for hours in a sealed clay urn inside the coals of a hammam's wood-fired oven.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR052",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "medium",
+    "question": "Which monumental gate in Meknes, completed in 1732 with marble columns and green zellige tilework, is considered one of the finest in North Africa?",
+    "options": [
+      "Bab Bou Jeloud",
+      "Bab Agnaou",
+      "Bab Oudaia",
+      "Bab Mansour"
+    ],
+    "correctAnswer": 3,
+    "hint": "It directly overlooks the expansive El Hedim Square.",
+    "explanation": "Begun under Moulay Ismail and completed in 1732, Bab Mansour el-Aleuj is the grandest historic gate of Meknes.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR053",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Which 16th-century fortified coastal city, originally built by the Portuguese as Mazagan, is a UNESCO World Heritage site?",
+    "options": [
+      "El Jadida",
+      "Essaouira",
+      "Asilah",
+      "Safi"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is famous for its atmospheric vaulted Portuguese Cistern.",
+    "explanation": "The Portuguese City of Mazagan (El Jadida) was inscribed by UNESCO in 2004 as an outstanding example of Renaissance military architecture.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR054",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "medium",
+    "question": "Which Moroccan athlete became the first African and Arab woman to win an Olympic gold medal at the 1984 Los Angeles Games?",
+    "options": [
+      "Nezha Bidouane",
+      "Nawal El Moutawakel",
+      "Hasna Benhassi",
+      "Zahra Ouaziz"
+    ],
+    "correctAnswer": 1,
+    "hint": "She won the inaugural women's 400-meter hurdles Olympic event.",
+    "explanation": "On August 8, 1984, Nawal El Moutawakel won gold in the 400 m hurdles, becoming a trailblazer for African and Arab women in sport.",
+    "source": "International Olympic Committee",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR055",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "medium",
+    "question": "Which spectacular 110-meter waterfalls in the Middle Atlas (Azilal Province) are among Morocco's most famous natural wonders?",
+    "options": [
+      "Akchour Waterfalls",
+      "Imouzzer Waterfalls",
+      "Ouzoud Falls",
+      "Setti Fatma Waterfalls"
+    ],
+    "correctAnswer": 2,
+    "hint": "Their name comes from the Amazigh word for 'olive', reflecting the surrounding olive groves.",
+    "explanation": "Ouzoud Falls plunge 110 meters over tiered red cliffs surrounded by olive trees and wild Barbary macaques.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR056",
+    "category": "morocco",
+    "subcategory": "morocco_music",
+    "difficulty": "medium",
+    "question": "Which classical Moroccan musical tradition, known as 'Al-Ala', traces its roots to the medieval courts of Córdoba, Seville, and Granada?",
+    "options": [
+      "Malhoun",
+      "Chaabi",
+      "Aita",
+      "Andalusian classical music"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its repertoire is structured into elaborate orchestral and vocal suites called 'nubas'.",
+    "explanation": "Moroccan Andalusian classical music (Al-Ala) preserves eleven historic nubas cultivated across cities like Fez, Tetouan, and Rabat.",
+    "source": "Ministry of Culture (Morocco)",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR057",
+    "category": "morocco",
+    "subcategory": "amazigh_culture",
+    "difficulty": "medium",
+    "question": "Which celebrated Amazigh collective dance of the Middle Atlas features men and women dancing shoulder-to-shoulder in lines or circles to frame drums (bendirs)?",
+    "options": [
+      "Ahidous",
+      "Guedra",
+      "Reggada",
+      "Dakka"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is especially prominent in the Middle Atlas around Khenifra and Ifrane.",
+    "explanation": "Ahidous blends synchronized movement, sung Amazigh poetry, and bendir rhythms during community celebrations.",
+    "source": "IRCAM",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR058",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "medium",
+    "question": "Which major peaceful demonstration on November 6, 1975 mobilized 350,000 Moroccan volunteers toward the southern provinces?",
+    "options": [
+      "Independence Manifesto",
+      "The Green March",
+      "Algeciras Conference",
+      "Anfa Conference"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was initiated by King Hassan II and is commemorated annually as a national holiday.",
+    "explanation": "The Green March (Al-Massira Al-Khadra) of November 6, 1975 saw 350,000 unarmed Moroccan civilians march southward in a landmark event of modern Moroccan history.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR059",
+    "category": "morocco",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which celebrated 12th-century geographer and cartographer born in Ceuta created the 'Tabula Rogeriana' for King Roger II of Sicily?",
+    "options": [
+      "Ibn Battuta",
+      "Ibn Rushd",
+      "Al-Idrisi",
+      "Ibn Zuhr"
+    ],
+    "correctAnswer": 2,
+    "hint": "His masterwork remained one of the most accurate world maps of the medieval era.",
+    "explanation": "Muhammad al-Idrisi (1100–1165) completed the Tabula Rogeriana in 1154, synthesizing Islamic and Mediterranean geographic knowledge.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR060",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "medium",
+    "question": "Which Middle Atlas town, known for its pitched roofs, cedar forests, and winter snow, is nicknamed the 'Little Switzerland of Morocco'?",
+    "options": [
+      "Azrou",
+      "Midelt",
+      "Khenifra",
+      "Ifrane"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is home to Al Akhawayn University and the carved stone Lion of Ifrane.",
+    "explanation": "At 1,650 meters elevation, Ifrane is renowned for its alpine climate, cedar parks, and European-style chalets.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR061",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "medium",
+    "question": "Which iconic Moroccan spice blend, whose name translates as 'head of the shop', can combine more than twenty different spices?",
+    "options": [
+      "Ras el hanout",
+      "Chermoula",
+      "Za'atar",
+      "Baharat"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is essential for festive dishes such as mrouzia and rfissa.",
+    "explanation": "Ras el hanout represents a spice merchant's finest blend, often uniting cinnamon, ginger, cardamom, turmeric, clove, nutmeg, and dried rosebuds.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR062",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "medium",
+    "question": "Which ornate traditional Moroccan ceremonial gown, embroidered with silk or gold thread and cinched with a belt (mdamma), is an icon of Moroccan heritage?",
+    "options": [
+      "Gandoura",
+      "Caftan",
+      "Haik",
+      "Melhfa"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its two-piece festive counterpart is called the 'takchita'.",
+    "explanation": "The Moroccan caftan is a centuries-old artisanal garment prized for its intricate embroidery (sfifa and aakad) and worn at weddings and celebrations.",
+    "source": "Ministry of Culture (Morocco)",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR063",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "medium",
+    "question": "Which High Atlas mountain pass, reaching 2,260 meters in elevation, connects Marrakech to Ouarzazate?",
+    "options": [
+      "Tizi n'Test",
+      "Col du Zad",
+      "Tizi n'Tichka",
+      "Bab Berred Pass"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is the highest major paved mountain pass in Morocco.",
+    "explanation": "At 2,260 meters, the scenic Tizi n'Tichka pass winds over the High Atlas linking Marrakech to Ouarzazate and the Sahara gateways.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR064",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "medium",
+    "question": "Which historic fortress overlooking the mouth of the Bou Regreg River in Rabat is renowned for its blue-and-white alleys and Andalusian Gardens?",
+    "options": [
+      "Taourirt Kasbah",
+      "Tangier Kasbah",
+      "Chefchaouen Kasbah",
+      "Kasbah of the Udayas"
+    ],
+    "correctAnswer": 3,
+    "hint": "It sits across the river from Salé and features the famous Café Maure.",
+    "explanation": "Originally fortified by the Almohads in the 12th century, the Kasbah of the Udayas is a centerpiece of Rabat's UNESCO World Heritage listing.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR065",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "medium",
+    "question": "Which Moroccan dynasty (13th–15th century) founded Fes el-Jdid and built architectural masterpieces like the Al-Attarine and Bou Inania madrasas?",
+    "options": [
+      "Marinids",
+      "Almoravids",
+      "Idrisids",
+      "Saadians"
+    ],
+    "correctAnswer": 0,
+    "hint": "Succeeding the Almohads, they brought carved stucco, cedarwood, and zellige craftsmanship to new heights.",
+    "explanation": "The Marinid dynasty (1244–1465) enriched Fez and other Moroccan cities with exquisite theological colleges (madrasas) and mosques.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR066",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Which northern Moroccan city, nicknamed the 'White Dove', has an Andalusian-influenced medina listed as a UNESCO World Heritage site?",
+    "options": [
+      "Larache",
+      "Tetouan",
+      "Ouezzane",
+      "Fnideq"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was rebuilt in the late 15th century by Andalusian refugees arriving from Granada.",
+    "explanation": "Inscribed by UNESCO in 1997, the Medina of Tetouan (Titawin) reflects centuries of intimate cultural exchange between Morocco and Andalusia.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR067",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "medium",
+    "question": "In which year did Morocco win its first Africa Cup of Nations (AFCON) football title?",
+    "options": [
+      "1970",
+      "1972",
+      "1976",
+      "1986"
+    ],
+    "correctAnswer": 2,
+    "hint": "The tournament took place in Ethiopia with captain Ahmed Faras leading the team.",
+    "explanation": "Morocco lifted the 1976 Africa Cup of Nations trophy in Ethiopia, finishing top of the final round-robin group.",
+    "source": "CAF",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR068",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "medium",
+    "question": "Which valley in southeastern Morocco around Kelaat M'Gouna is famous every spring for its Damask rose harvest and Rose Festival?",
+    "options": [
+      "Ourika Valley",
+      "Ziz Valley",
+      "Aït Bouguemez Valley",
+      "Dadès Valley (Valley of Roses)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its distilled rose water is renowned across Morocco and beyond.",
+    "explanation": "Centered on Kelaat M'Gouna along the M'Goun and Dadès rivers, the Valley of Roses hosts a vibrant Rose Festival every May.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR069",
+    "category": "morocco",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which Fez-born Moroccan writer became the first Maghrebi author to win France's prestigious Prix Goncourt in 1987 for 'The Sacred Night'?",
+    "options": [
+      "Tahar Ben Jelloun",
+      "Driss Chraïbi",
+      "Abdelkébir Khatibi",
+      "Mohamed Choukri"
+    ],
+    "correctAnswer": 0,
+    "hint": "He has also served as a member of the Académie Goncourt since 2008.",
+    "explanation": "Tahar Ben Jelloun won the 1987 Prix Goncourt for 'La Nuit sacrée' ('The Sacred Night'), bringing Moroccan literature global acclaim.",
+    "source": "Académie Goncourt",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR070",
+    "category": "morocco",
+    "subcategory": "morocco_music",
+    "difficulty": "medium",
+    "question": "Which legendary Casablanca band founded in the early 1970s revolutionized Moroccan acoustic music with hits like 'Essiniya'?",
+    "options": [
+      "Jil Jilala",
+      "Nass El Ghiwane",
+      "Lemchaheb",
+      "Oudaden"
+    ],
+    "correctAnswer": 1,
+    "hint": "Director Martin Scorsese famously dubbed them the 'Rolling Stones of Africa'.",
+    "explanation": "Formed in Casablanca's Hay Mohammadi in 1971, Nass El Ghiwane blended Malhoun poetry, Gnaoua rhythms, and social commentary.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR071",
+    "category": "morocco",
+    "subcategory": "amazigh_culture",
+    "difficulty": "medium",
+    "question": "What Amazigh term refers to the fortified communal granaries of the Anti-Atlas and High Atlas that served as ancestral village banks?",
+    "options": [
+      "Ksar",
+      "Kasbah",
+      "Agadir (Ighrem)",
+      "Madrasa"
+    ],
+    "correctAnswer": 2,
+    "hint": "The word also gives its name to a major Atlantic coastal city in southern Morocco.",
+    "explanation": "An agadir (or ighrem) is a fortified collective granary where villagers safely stored grain, almonds, argan oil, and family deeds.",
+    "source": "IRCAM",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR072",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "medium",
+    "question": "Which major port complex near Tangier on the Strait of Gibraltar has become the busiest container port in Africa and the Mediterranean?",
+    "options": [
+      "Port of Casablanca",
+      "Port of Jorf Lasfar",
+      "Nador West Med",
+      "Tanger Med"
+    ],
+    "correctAnswer": 3,
+    "hint": "It connects Morocco to more than 180 ports worldwide.",
+    "explanation": "Opened in 2007 and expanded with Tanger Med 2, the Tanger Med complex leads both Africa and the Mediterranean in container throughput.",
+    "source": "Tanger Med Port Authority",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR073",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "medium",
+    "question": "Which two Moroccan cities are linked by the dedicated high-speed track of 'Al Boraq', Africa's first high-speed rail line inaugurated in 2018?",
+    "options": [
+      "Tangier and Kenitra",
+      "Casablanca and Marrakech",
+      "Rabat and Fez",
+      "Agadir and Marrakech"
+    ],
+    "correctAnswer": 0,
+    "hint": "The service continues onward via Rabat to Casablanca, cutting the Tangier–Casablanca trip to just over two hours.",
+    "explanation": "Inaugurated in November 2018, Morocco's Al Boraq reaches 320 km/h on its dedicated Tangier–Kenitra high-speed line—Africa's first.",
+    "source": "ONCF",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR074",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "medium",
+    "question": "Which traditional Amazigh spread from the Souss region blends roasted almonds, culinary argan oil, and honey?",
+    "options": [
+      "Sellou",
+      "Amlou",
+      "Zammita",
+      "Chebakia"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is commonly served at breakfast with warm Moroccan bread and mint tea.",
+    "explanation": "Amlou is a rich, nutritious specialty of southwestern Morocco made by grinding toasted almonds with argan oil and local honey.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR075",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "medium",
+    "question": "In which imperial city does the iconic blue-tiled gate 'Bab Bou Jeloud' serve as the main western entrance to the medina?",
+    "options": [
+      "Meknes",
+      "Rabat",
+      "Fez",
+      "Marrakech"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its outer facade is tiled in the city's signature cobalt blue, while its inner side is tiled in green.",
+    "explanation": "Built in 1913, Bab Bou Jeloud is the famous monumental gateway leading into the historic medina of Fes el-Bali.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR076",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "hard",
+    "question": "What is the name of the decisive August 4, 1578 battle near Ksar el-Kebir in which the Saadian army defeated King Sebastian of Portugal?",
+    "options": [
+      "Battle of Sagrajas",
+      "Battle of Alarcos",
+      "Battle of Isly",
+      "Battle of the Three Kings (Wadi al-Makhazin)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Three royal figures perished on the battlefield, ushering in the golden age of Sultan Ahmad al-Mansur.",
+    "explanation": "The Battle of Wadi al-Makhazin (Battle of the Three Kings) secured Moroccan sovereignty and led directly to Portugal's 1580 succession crisis.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR077",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "hard",
+    "question": "Which Saadian sultan, nicknamed 'al-Dhahabi' (the Golden), built the lavish El Badi Palace in Marrakech in the late 16th century?",
+    "options": [
+      "Ahmad al-Mansur",
+      "Mohammed al-Shaykh",
+      "Abd al-Malik",
+      "Zidan al-Nasir"
+    ],
+    "correctAnswer": 0,
+    "hint": "His epithet reflects the wealth brought by trans-Saharan trade and the 1591 Timbuktu expedition.",
+    "explanation": "Ahmad al-Mansur (r. 1578–1603) commissioned El Badi Palace to celebrate the victory at Wadi al-Makhazin and maintained diplomatic ties with Queen Elizabeth I.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR078",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "hard",
+    "question": "Which historic walled necropolis in Rabat, built over the Roman ruins of Sala Colonia by the Marinids, is famous for its gardens and nesting storks?",
+    "options": [
+      "Saadian Tombs",
+      "Chellah",
+      "Marinid Tombs",
+      "Mausoleum of Moulay Ismail"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its monumental gateway leads to both ancient Roman remains and 14th-century Islamic ruins.",
+    "explanation": "Chellah combines the archaeological remains of Roman Sala Colonia with a 14th-century Marinid royal necropolis and minaret.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR079",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "hard",
+    "question": "In which year was Morocco's Manifesto of Independence signed, commemorated annually on January 11?",
+    "options": [
+      "1930",
+      "1937",
+      "1944",
+      "1953"
+    ],
+    "correctAnswer": 2,
+    "hint": "It was presented during World War II, one year after the 1943 Casablanca (Anfa) Conference.",
+    "explanation": "On January 11, 1944, Moroccan nationalists submitted the Manifesto of Independence demanding full sovereignty under Sultan Mohammed V.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR080",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "In which Moroccan region is Jebel Irhoud located, where archaeologists in 2017 dated the oldest known Homo sapiens fossils to roughly 300,000 years ago?",
+    "options": [
+      "Oriental",
+      "Fès-Meknès",
+      "Souss-Massa",
+      "Marrakech-Safi"
+    ],
+    "correctAnswer": 3,
+    "hint": "The archaeological site lies in Youssoufia Province between Marrakech and Safi.",
+    "explanation": "Published in Nature in 2017, the Jebel Irhoud fossils pushed back the earliest known age of Homo sapiens by roughly 100,000 years to ~300,000 years ago.",
+    "source": "Nature (2017)",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR081",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "hard",
+    "question": "Which 12th-century religious reformer from Tinmel in the High Atlas founded the Almohad movement?",
+    "options": [
+      "Ibn Tumart",
+      "Abd al-Mu'min",
+      "Yusuf ibn Tashfin",
+      "Abu Inan Faris"
+    ],
+    "correctAnswer": 0,
+    "hint": "His close disciple Abd al-Mu'min went on to become the first Almohad caliph.",
+    "explanation": "Ibn Tumart (c. 1080–1130) launched the Almohad movement from Tinmel, laying the foundations for one of North Africa's most powerful empires.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR082",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "hard",
+    "question": "Which massive solar power complex near Ouarzazate, inaugurated starting in 2016, is one of the world's largest concentrated solar power (CSP) plants?",
+    "options": [
+      "Noor Midelt",
+      "Noor Ouarzazate",
+      "Tarfaya Wind Farm",
+      "Noor Laâyoune"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its glowing 243-meter Noor III solar tower can be spotted from miles away.",
+    "explanation": "Developed by MASEN, the Noor Ouarzazate complex generates roughly 580 MW across four phases, anchoring Morocco's renewable energy strategy.",
+    "source": "MASEN",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR083",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "What is the name of Morocco's ancient underground gravity-fed irrigation tunnels that sustained the oases of Marrakech and Tafilalt for centuries?",
+    "options": [
+      "Norias",
+      "Seguias",
+      "Khettaras",
+      "Check dams"
+    ],
+    "correctAnswer": 2,
+    "hint": "Similar to Persian qanats, their vertical maintenance shafts form distinct lines across arid plains.",
+    "explanation": "Introduced in the 11th century under the Almoravids, khettaras channel groundwater gently downhill without pumping and with minimal evaporation.",
+    "source": "UNESCO / FAO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR084",
+    "category": "morocco",
+    "subcategory": "morocco_music",
+    "difficulty": "hard",
+    "question": "Which traditional Moroccan poetic and musical art, sung in refined vernacular Arabic and inscribed by UNESCO in 2023, flourished in Meknes, Fez, and Marrakech?",
+    "options": [
+      "Aita",
+      "Chaabi",
+      "Gharnati",
+      "Malhoun"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its long lyrical poems are known as 'qasidas', celebrating love, nature, and spirituality.",
+    "explanation": "Originating in the Tafilalt before blossoming in Morocco's historic cities, Malhoun was inscribed on UNESCO's Intangible Cultural Heritage list in December 2023.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR085",
+    "category": "morocco",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Which Renaissance diplomat and geographer raised in Fez (born al-Hasan al-Wazzan) authored the landmark 'Description of Africa'?",
+    "options": [
+      "Leo Africanus",
+      "Al-Idrisi",
+      "Ibn Jubayr",
+      "Al-Bakri"
+    ],
+    "correctAnswer": 0,
+    "hint": "Captured by corsairs in the Mediterranean, he was presented to Pope Leo X in Rome.",
+    "explanation": "Al-Hasan al-Wazzan, known in Europe as Leo Africanus, wrote 'Description of Africa' (published 1550), which served as Europe's premier reference on North Africa for centuries.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR086",
+    "category": "morocco",
+    "subcategory": "monuments",
+    "difficulty": "hard",
+    "question": "Which renowned Marrakech madrasa, rebuilt in 1564–1565 by Saadian sultan Abdallah al-Ghalib, was once the largest Islamic college in North Africa?",
+    "options": [
+      "Bou Inania Madrasa",
+      "Ben Youssef Madrasa",
+      "Al-Attarine Madrasa",
+      "Cherratine Madrasa"
+    ],
+    "correctAnswer": 1,
+    "hint": "It featured over 130 student dormitory cells around a grand marble-and-cedar courtyard.",
+    "explanation": "Capable of housing up to 900 students, Marrakech's Ben Youssef Madrasa is one of the finest masterpieces of Saadian architecture.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR087",
+    "category": "morocco",
+    "subcategory": "amazigh_culture",
+    "difficulty": "hard",
+    "question": "What are the three major regional varieties of the Amazigh language spoken in Morocco?",
+    "options": [
+      "Kabyle, Chaoui, and Mozabite",
+      "Tashelhit, Hassaniya, and Darija",
+      "Tarifit, Central Atlas Tamazight, and Tashelhit",
+      "Tuareg, Tarifit, and Hassaniya"
+    ],
+    "correctAnswer": 2,
+    "hint": "They correspond respectively to the Rif (north), the Middle/High Atlas (center), and the Souss/Anti-Atlas (south).",
+    "explanation": "An official language of Morocco since the 2011 Constitution, Moroccan Amazigh encompasses three major varieties: Tarifit, Central Atlas Tamazight, and Tashelhit.",
+    "source": "IRCAM",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR088",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "hard",
+    "question": "In which year did Morocco become the first African nation in history to advance past the group stage of the FIFA World Cup?",
+    "options": [
+      "1970",
+      "1978",
+      "1982",
+      "1986"
+    ],
+    "correctAnswer": 3,
+    "hint": "At this tournament in Mexico, Morocco topped a tough group featuring England, Poland, and Portugal.",
+    "explanation": "At Mexico 1986, Morocco defeated Portugal 3–1 and drew with England and Poland to become the first African team to reach the World Cup knockout rounds.",
+    "source": "FIFA",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR089",
+    "category": "morocco",
+    "subcategory": "traditions",
+    "difficulty": "hard",
+    "question": "Which traditional waterproof lime-plaster technique, burnished with river stones and black olive soap, originated in the Marrakech region?",
+    "options": [
+      "Tadelakt",
+      "Zellige",
+      "Zouak",
+      "Bejmat"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name derives from the Arabic root meaning 'to rub in', and it is widely used in hammams and riads.",
+    "explanation": "Tadelakt is a centuries-old Moroccan lime plaster polished with smooth stones and sealed with black soap to create a lustrous, water-resistant surface.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR090",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "hard",
+    "question": "Which Atlantic coastal city in the Marrakech-Safi region is renowned as Morocco's historic capital of pottery and ceramics?",
+    "options": [
+      "Essaouira",
+      "Safi",
+      "El Jadida",
+      "Taroudant"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its famous 'Potters' Hill' (Colline des Potiers) is home to dozens of traditional workshops and kilns.",
+    "explanation": "Safi is famed for its glazed polychrome ceramics, its historic Potters' Hill, and Morocco's National Museum of Ceramics.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR091",
+    "category": "morocco",
+    "subcategory": "morocco_history",
+    "difficulty": "hard",
+    "question": "Which major World War II Allied summit took place in Casablanca in January 1943 between Franklin D. Roosevelt and Winston Churchill?",
+    "options": [
+      "Tangier Conference",
+      "Rabat Conference",
+      "Casablanca (Anfa) Conference",
+      "Fez Conference"
+    ],
+    "correctAnswer": 2,
+    "hint": "It announced the policy of 'unconditional surrender' and featured a historic dinner with Sultan Mohammed V.",
+    "explanation": "Held at the Anfa Hotel in January 1943, the Casablanca Conference shaped Allied European strategy and saw Roosevelt express sympathy for Moroccan independence.",
+    "source": "U.S. Office of the Historian",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR092",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "hard",
+    "question": "Which national park south of Agadir serves as the world's primary wild sanctuary for the critically endangered northern bald ibis?",
+    "options": [
+      "Ifrane National Park",
+      "Talassemtane National Park",
+      "Toubkal National Park",
+      "Souss-Massa National Park"
+    ],
+    "correctAnswer": 3,
+    "hint": "It stretches along the Atlantic coast between the mouths of the Souss and Massa rivers.",
+    "explanation": "Established in 1991, Souss-Massa National Park protects the last major wild breeding colonies of the northern bald ibis on Earth.",
+    "source": "BirdLife International",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR093",
+    "category": "morocco",
+    "subcategory": "imperial_cities",
+    "difficulty": "hard",
+    "question": "Which 18th-century French architect was commissioned by Sultan Mohammed III to design the fortified grid plan of Essaouira (Mogador)?",
+    "options": [
+      "Théodore Cornut",
+      "Henri Prost",
+      "Michel Pinseau",
+      "Jean-Claude Forestier"
+    ],
+    "correctAnswer": 0,
+    "hint": "Trained in the military engineering tradition of Vauban, he designed its iconic seaside ramparts.",
+    "explanation": "In 1765, Sultan Mohammed III commissioned Théodore Cornut to lay out Essaouira as an international royal port combining European military engineering with Moroccan architecture.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR094",
+    "category": "morocco",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Which Moroccan pioneer, who earned her wings at age 16 in 1951, became the first female aircraft pilot in Morocco and the Arab world?",
+    "options": [
+      "Fatima Mernissi",
+      "Touria Chaoui",
+      "Malika El Fassi",
+      "Chaïbia Talal"
+    ],
+    "correctAnswer": 1,
+    "hint": "Born in Fez, she trained at the Tit Mellil aviation school near Casablanca.",
+    "explanation": "Touria Chaoui (1936–1956) obtained her pilot's license in 1951 at just 16 years old, becoming an enduring symbol of Moroccan women's courage.",
+    "source": "Archives du Maroc",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR095",
+    "category": "morocco",
+    "subcategory": "morocco_gastronomy",
+    "difficulty": "hard",
+    "question": "Which festive Moroccan dish of lamb slow-braised with honey, raisins, toasted almonds, and ras el hanout is traditionally prepared for Eid al-Adha?",
+    "options": [
+      "Rfissa",
+      "Tangia",
+      "Mrouzia",
+      "Maakouda"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is classically made with lamb neck or shank and prized for its rich sweet-and-savory glaze.",
+    "explanation": "Mrouzia is an ancient sweet-and-savory Moroccan celebratory dish traditionally cooked during Eid al-Adha.",
+    "source": "Moroccan National Tourist Office",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR096",
+    "category": "morocco",
+    "subcategory": "dynasties",
+    "difficulty": "hard",
+    "question": "Which Alaouite sultan (r. 1757–1790) founded Essaouira, recaptured Mazagan (El Jadida), and recognized the United States?",
+    "options": [
+      "Moulay Rachid",
+      "Moulay Ismail",
+      "Moulay Sulayman",
+      "Mohammed III (Sidi Mohammed ben Abdellah)"
+    ],
+    "correctAnswer": 3,
+    "hint": "His reign was defined by maritime diplomacy, international trade treaties, and port modernization.",
+    "explanation": "Sultan Mohammed III modernized Morocco's Atlantic trade, built Essaouira in 1765, and signed the landmark 1786 treaty with the United States.",
+    "source": "Encyclopædia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR097",
+    "category": "morocco",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "Which annual nomadic gathering in southern Morocco, uniting over thirty Saharan tribes with Hassaniya poetry and camel races, is listed by UNESCO?",
+    "options": [
+      "Moussem of Tan-Tan",
+      "Moussem of Moulay Abdellah",
+      "Imilchil Festival",
+      "Sefrou Cherry Festival"
+    ],
+    "correctAnswer": 0,
+    "hint": "It takes place near the Atlantic Saharan gateway town of Tan-Tan.",
+    "explanation": "Inscribed by UNESCO as Intangible Cultural Heritage, the Moussem of Tan-Tan preserves the oral traditions, crafts, and music of Saharan nomadic tribes.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR098",
+    "category": "morocco",
+    "subcategory": "morocco_sport",
+    "difficulty": "hard",
+    "question": "Alongside which two countries was Morocco selected by FIFA to co-host the 2030 FIFA World Cup?",
+    "options": [
+      "France and Spain",
+      "Spain and Portugal",
+      "Algeria and Tunisia",
+      "Portugal and Italy"
+    ],
+    "correctAnswer": 1,
+    "hint": "This joint bid bridges Africa and Europe across the Strait of Gibraltar.",
+    "explanation": "Confirmed by FIFA in December 2024, Morocco, Spain, and Portugal will co-host the 2030 World Cup, with three centenary opening matches in South America.",
+    "source": "FIFA",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR099",
+    "category": "morocco",
+    "subcategory": "regions",
+    "difficulty": "hard",
+    "question": "Which town in the Fès-Meknès region has hosted the UNESCO-listed Cherry Festival (Moussem Hab El Mlouk) since 1919?",
+    "options": [
+      "Ifrane",
+      "Taza",
+      "Sefrou",
+      "Moulay Yacoub"
+    ],
+    "correctAnswer": 2,
+    "hint": "It sits at the foot of the Middle Atlas roughly 30 kilometers southeast of Fez.",
+    "explanation": "Founded in 1919, Sefrou's Cherry Festival is Morocco's oldest cultural festival and was inscribed by UNESCO in 2012.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "MAR100",
+    "category": "morocco",
+    "subcategory": "morocco_geography",
+    "difficulty": "hard",
+    "question": "Which central-western Moroccan city, at the heart of the Ouled Abdoun basin, is nicknamed the 'world capital of phosphates'?",
+    "options": [
+      "Oujda",
+      "Taza",
+      "Errachidia",
+      "Khouribga"
+    ],
+    "correctAnswer": 3,
+    "hint": "Morocco holds roughly 70% of Earth's known reserves of this vital mineral, mined here since 1921.",
+    "explanation": "Located on Morocco's Phosphate Plateau in the Ouled Abdoun basin, Khouribga is the country's largest phosphate-mining center.",
+    "source": "U.S. Geological Survey (USGS)",
+    "language": "en",
+    "countryTag": "MA"
+  }
+]

@@ -1,0 +1,1881 @@
+[
+  {
+    "id": "GAS001",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which iconic Maghreb dish, inscribed on UNESCO's Intangible Cultural Heritage list in 2020, is made from steamed wheat semolina?",
+    "options": [
+      "Couscous",
+      "Pastilla",
+      "Harira",
+      "Tangia"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is traditionally served for Friday family gatherings.",
+    "explanation": "Couscous, made of hand-rolled durum wheat semolina steamed over a savory broth, was inscribed by UNESCO in December 2020.",
+    "source": "UNESCO — Intangible Heritage 2020",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS002",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "From which Italian city does Pizza Margherita originate?",
+    "options": [
+      "Rome",
+      "Naples",
+      "Milan",
+      "Venice"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was named after Queen Margherita of Savoy in 1889.",
+    "explanation": "Pizza Margherita originated in Naples, with tomato, mozzarella, and basil representing the red, white, and green of the Italian flag.",
+    "source": "UNESCO — Neapolitan Pizzaiuolo",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS003",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which essential ingredient defines traditional Japanese sushi?",
+    "options": [
+      "Raw fish only",
+      "Wheat noodles",
+      "Vinegared rice",
+      "Sweet soy sauce"
+    ],
+    "correctAnswer": 2,
+    "hint": "The word 'sushi' originally refers to this seasoned rice.",
+    "explanation": "Sushi is fundamentally defined by 'shari'—cooked rice seasoned with rice vinegar—paired with toppings such as seafood, vegetables, or egg.",
+    "source": "Japanese Culinary Academy",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS004",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which fruit is the primary ingredient in Mexican guacamole?",
+    "options": [
+      "Mango",
+      "Tomatillo",
+      "Papaya",
+      "Avocado"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its creamy green flesh is mashed with lime juice and cilantro.",
+    "explanation": "Guacamole derives its name from the Nahuatl 'āhuacamolli' (avocado sauce) and is made primarily from mashed ripe avocados.",
+    "source": "UNESCO — Traditional Mexican Cuisine",
+    "language": "en",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS005",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which Moroccan earthenware pot with a conical lid gives its name to the slow-cooked stew prepared inside it?",
+    "options": [
+      "Tagine",
+      "Couscoussier",
+      "Qadra",
+      "Kanoun"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its cone-shaped lid traps and returns condensed steam to the dish.",
+    "explanation": "A tagine is both the distinctive conical clay cooking vessel and the aromatic slow-simmered Moroccan stew cooked inside it.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS006",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Which spice, harvested from the stigmas of the Crocus sativus flower, is the world's most expensive spice by weight?",
+    "options": [
+      "Vanilla",
+      "Saffron",
+      "Cardamom",
+      "Turmeric"
+    ],
+    "correctAnswer": 1,
+    "hint": "In Morocco, the Taliouine region is renowned for producing it.",
+    "explanation": "Saffron consists of the hand-picked crimson stigmas of Crocus sativus; roughly 150,000 flowers are needed to yield one kilogram of dried saffron.",
+    "source": "FAO — Spice Crops",
+    "language": "en"
+  },
+  {
+    "id": "GAS007",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "From which region of Spain does traditional paella originate?",
+    "options": [
+      "Catalonia",
+      "Andalusia",
+      "Valencia",
+      "Galicia"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is cooked in a wide, shallow two-handled pan.",
+    "explanation": "Paella originated in the Valencia region around the Albufera lagoon, where rice has been cultivated since the Middle Ages.",
+    "source": "Spanish Culinary Heritage",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS008",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Which crescent-shaped French pastry is made from a laminated, yeast-leavened butter dough?",
+    "options": [
+      "Brioche",
+      "Éclair",
+      "Macaron",
+      "Croissant"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is a classic staple of a French breakfast.",
+    "explanation": "A croissant is made by folding butter into yeast dough repeatedly (lamination) to create light, flaky layers.",
+    "source": "Larousse Gastronomique",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS009",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which traditional Moroccan soup made with tomatoes, lentils, and chickpeas is a staple for breaking the fast during Ramadan?",
+    "options": [
+      "Harira",
+      "Bissara",
+      "Chorba frik",
+      "Lablabi"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is traditionally served alongside dates and chebakia.",
+    "explanation": "Harira is Morocco's signature soup, combining tomatoes, chickpeas, lentils, cilantro, celery, and fragrant spices, especially served at Iftar.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS010",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Which fresh Italian spun-curd cheese, traditionally made from water buffalo milk, is used in a Caprese salad?",
+    "options": [
+      "Parmesan",
+      "Mozzarella",
+      "Gorgonzola",
+      "Pecorino"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name comes from the Italian verb 'mozzare' (to cut off).",
+    "explanation": "Mozzarella (especially Mozzarella di Bufala) is a fresh pasta filata cheese paired with tomatoes and basil in Caprese salad.",
+    "source": "Italian DOP Consortium",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS011",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which legume is the base of hummus, the iconic Levantine dip?",
+    "options": [
+      "Red lentil",
+      "Fava bean",
+      "Chickpea",
+      "White bean"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is blended with tahini (sesame paste), lemon juice, and garlic.",
+    "explanation": "Hummus (literally 'chickpea' in Arabic) is made by blending cooked chickpeas with tahini, lemon juice, garlic, and olive oil.",
+    "source": "Levantine Culinary Tradition",
+    "language": "en",
+    "countryTag": "LB"
+  },
+  {
+    "id": "GAS012",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Which layered Italian dessert, whose name means 'pick me up', combines coffee-soaked ladyfingers, mascarpone, and cocoa?",
+    "options": [
+      "Panna cotta",
+      "Cannolo",
+      "Zabaglione",
+      "Tiramisu"
+    ],
+    "correctAnswer": 3,
+    "hint": "It originated in the Veneto region of northern Italy.",
+    "explanation": "Tiramisu ('tirami sù') layers espresso-soaked savoiardi biscuits with sweetened mascarpone cream and cocoa powder.",
+    "source": "Accademia Italiana della Cucina",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS013",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Which bright golden-yellow spice, ground from a rhizome in the ginger family, gives curry powder its signature color?",
+    "options": [
+      "Turmeric",
+      "Paprika",
+      "Cinnamon",
+      "Nutmeg"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its natural yellow pigment is called curcumin.",
+    "explanation": "Turmeric (Curcuma longa) is a dried, ground rootstock responsible for the vivid yellow color of curry blends.",
+    "source": "Encyclopedia of Spices",
+    "language": "en"
+  },
+  {
+    "id": "GAS014",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "In cooking, what does it mean to 'blanch' a vegetable?",
+    "options": [
+      "To coat it in heavy cream",
+      "To briefly immerse it in boiling water and then cool it rapidly",
+      "To char it over high heat without oil",
+      "To purée it until smooth"
+    ],
+    "correctAnswer": 1,
+    "hint": "This technique locks in the bright green color of beans or broccoli.",
+    "explanation": "Blanching briefly scalds food in boiling water followed by an ice-water bath to preserve color and crispness or loosen skins.",
+    "source": "Larousse Gastronomique",
+    "language": "en"
+  },
+  {
+    "id": "GAS015",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which hot Moroccan beverage, a symbol of hospitality, is brewed with green tea, fresh mint, and sugar?",
+    "options": [
+      "Spiced coffee",
+      "Arabic coffee",
+      "Moroccan mint tea (Atay)",
+      "Hibiscus tea"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is poured from a height to create a light foam on top.",
+    "explanation": "Moroccan mint tea ('atay') combines gunpowder green tea, fresh spearmint, and sugar, poured from high above the glass to aerate the tea.",
+    "source": "Moroccan Cultural Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS016",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which Vietnamese national dish is an aromatic rice-noodle soup served in a slow-simmered broth with fresh herbs?",
+    "options": [
+      "Ramen",
+      "Pad Thai",
+      "Bibimbap",
+      "Phở"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its short name is pronounced roughly like 'fuh'.",
+    "explanation": "Phở is Vietnam's signature noodle soup, combining rice noodles, beef or chicken, fresh herbs, and a broth spiced with star anise, cinnamon, and ginger.",
+    "source": "Vietnamese Culinary Heritage",
+    "language": "en",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GAS017",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "From which plant is chocolate made?",
+    "options": [
+      "Cacao tree",
+      "Coffee plant",
+      "Carob tree",
+      "Vanilla orchid"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its pods contain beans that are fermented and roasted.",
+    "explanation": "Chocolate is produced from the fermented, roasted beans of the cacao tree (Theobroma cacao), native to tropical Central and South America.",
+    "source": "International Cocoa Organization (ICCO)",
+    "language": "en"
+  },
+  {
+    "id": "GAS018",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "easy",
+    "question": "Which classic French dish from Burgundy is a beef stew braised in red wine with carrots, onions, and mushrooms?",
+    "options": [
+      "Blanquette de veau",
+      "Beef Bourguignon",
+      "Cassoulet",
+      "Bouillabaisse"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name directly references its home region.",
+    "explanation": "Beef Bourguignon (bœuf bourguignon) is a traditional Burgundian stew slow-cooked in red Burgundy wine with aromatics.",
+    "source": "Larousse Gastronomique",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS019",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "From which part of the tree is cinnamon harvested?",
+    "options": [
+      "Seeds",
+      "Roots",
+      "Inner bark",
+      "Leaves"
+    ],
+    "correctAnswer": 2,
+    "hint": "It curls into quill-like sticks as it dries.",
+    "explanation": "Cinnamon comes from the inner bark of trees in the genus Cinnamomum, which naturally curls into quills upon drying.",
+    "source": "FAO — Spice Botany",
+    "language": "en"
+  },
+  {
+    "id": "GAS020",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which traditional brined Greek cheese is a signature ingredient in Greek salad (horiatiki)?",
+    "options": [
+      "Halloumi",
+      "Ricotta",
+      "Kasseri",
+      "Feta"
+    ],
+    "correctAnswer": 3,
+    "hint": "It holds Protected Designation of Origin (PDO) status in Greece.",
+    "explanation": "Feta is a brined curd white cheese made in Greece from sheep's milk (with up to 30% goat's milk), central to horiatiki salad.",
+    "source": "European Commission — PDO Feta",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "GAS021",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "What is the square, flaky Moroccan pan-fried flatbread served for breakfast or afternoon tea?",
+    "options": [
+      "Msemen",
+      "Baghrir",
+      "Harcha",
+      "Sfenj"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its dough is folded into a square to create thin layers.",
+    "explanation": "Msemen is a square layered Moroccan flatbread made from flour, fine semolina, oil, and butter, often enjoyed with honey or butter.",
+    "source": "Traditional Moroccan Cuisine",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS022",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which Moroccan semolina pancake is nicknamed the 'thousand-hole pancake'?",
+    "options": [
+      "Msemen",
+      "Baghrir",
+      "Batbout",
+      "Meloui"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is cooked on one side only and absorbs melted butter and honey.",
+    "explanation": "Baghrir is a spongy Moroccan semolina pancake cooked on only one side, forming hundreds of tiny pores that soak up honey-butter syrup.",
+    "source": "Traditional Moroccan Cuisine",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS023",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which iconic Thai street-food dish features stir-fried rice noodles with tamarind, egg, bean sprouts, and crushed peanuts?",
+    "options": [
+      "Green curry",
+      "Tom yum",
+      "Pad Thai",
+      "Satay"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its name literally means 'Thai stir-fry'.",
+    "explanation": "Pad Thai is Thailand's world-famous stir-fried rice noodle dish, balancing sweet, sour, salty, and savory flavors.",
+    "source": "Thai Culinary Heritage",
+    "language": "en",
+    "countryTag": "TH"
+  },
+  {
+    "id": "GAS024",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Which layered phyllo pastry filled with pistachios or walnuts and sweetened with syrup or honey is iconic across Turkey and the Middle East?",
+    "options": [
+      "Turkish delight",
+      "Halva",
+      "Künefe",
+      "Baklava"
+    ],
+    "correctAnswer": 3,
+    "hint": "The Turkish city of Gaziantep is especially famous for its pistachio version.",
+    "explanation": "Baklava layers wafer-thin buttered phyllo dough with chopped nuts and sweet syrup or honey; Gaziantep baklava holds EU PGI status.",
+    "source": "European Commission — PGI Antep Baklavası",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GAS025",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Which living agent causes traditional bread dough to rise by producing carbon dioxide?",
+    "options": [
+      "Yeast (or sourdough starter)",
+      "Fine salt",
+      "Olive oil",
+      "Powdered sugar"
+    ],
+    "correctAnswer": 0,
+    "hint": "This microorganism ferments sugars present in the flour.",
+    "explanation": "Baker's yeast (Saccharomyces cerevisiae) or wild sourdough cultures ferment flour sugars, releasing carbon dioxide gas that leavens the dough.",
+    "source": "Baking Science Reference",
+    "language": "en"
+  },
+  {
+    "id": "GAS026",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "In Indian cuisine, which leavened flatbread is traditionally baked against the hot inner wall of a clay oven called a tandoor?",
+    "options": [
+      "Tortilla",
+      "Naan",
+      "Focaccia",
+      "Lavash"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is often served plain, buttered, or with garlic alongside curries.",
+    "explanation": "Naan is a soft leavened flatbread baked on the scorching clay walls of a tandoor oven, widely enjoyed across South and Central Asia.",
+    "source": "Indian Culinary Reference",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GAS027",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "Which cooking method cooks food without touching boiling water, relying solely on the rising heat of steam?",
+    "options": [
+      "Braising",
+      "Roasting",
+      "Steaming",
+      "Poaching"
+    ],
+    "correctAnswer": 2,
+    "hint": "Couscous semolina and many dim sum dumplings are cooked this way.",
+    "explanation": "Steaming cooks food gently above simmering water, preserving nutrients, color, and delicate texture without added fat.",
+    "source": "Larousse Gastronomique",
+    "language": "en"
+  },
+  {
+    "id": "GAS028",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "easy",
+    "question": "Which convivial Swiss dish consists of dipping cubes of bread into a communal pot of melted cheese and white wine?",
+    "options": [
+      "Raclette",
+      "Tartiflette",
+      "Aligot",
+      "Cheese fondue"
+    ],
+    "correctAnswer": 3,
+    "hint": "Gruyère and Vacherin Fribourgeois are used in the classic 'moitié-moitié' version.",
+    "explanation": "Swiss cheese fondue melts Alpine cheeses with white wine in a garlic-rubbed pot (caquelon), eaten by dipping bread on long forks.",
+    "source": "Culinary Heritage of Switzerland",
+    "language": "en",
+    "countryTag": "CH"
+  },
+  {
+    "id": "GAS029",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which traditional Korean dish of spicy fermented napa cabbage is recognized by UNESCO's Intangible Cultural Heritage?",
+    "options": [
+      "Kimchi",
+      "Miso",
+      "Natto",
+      "Sauerkraut"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is served as a side dish at nearly every Korean meal.",
+    "explanation": "Kimchi (along with kimjang, its communal preparation) is a cornerstone of Korean cuisine, prized for its tangy lacto-fermented flavor.",
+    "source": "UNESCO — Kimjang (2013)",
+    "language": "en",
+    "countryTag": "KR"
+  },
+  {
+    "id": "GAS030",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Which prized culinary oil, pressed from the kernels of a tree endemic to southwestern Morocco, is the key oil in amlou?",
+    "options": [
+      "Sesame oil",
+      "Argan oil",
+      "Prickly pear oil",
+      "Walnut oil"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is produced around Essaouira, Agadir, and Taroudant.",
+    "explanation": "Culinary argan oil, pressed from toasted kernels of Morocco's endemic Argania spinosa tree, has a nutty flavor and is blended with almonds and honey to make amlou.",
+    "source": "UNESCO — Argan Practices",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS031",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Which Moroccan spice blend has an Arabic name literally meaning 'head of the shop' (the best the spice merchant offers)?",
+    "options": [
+      "Garam masala",
+      "Za'atar",
+      "Ras el hanout",
+      "Baharat"
+    ],
+    "correctAnswer": 2,
+    "hint": "It can combine anywhere from 10 to over 30 different spices.",
+    "explanation": "Ras el hanout ('head of the shop') is Morocco's signature spice blend, mixing warm aromatics such as cumin, coriander, ginger, cinnamon, and cardamom.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en"
+  },
+  {
+    "id": "GAS032",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which iconic Peruvian dish consists of raw fish marinated in lime juice with red onion and chili pepper?",
+    "options": [
+      "Empanada",
+      "Feijoada",
+      "Churrasco",
+      "Ceviche"
+    ],
+    "correctAnswer": 3,
+    "hint": "The acidity of lime juice cures the fish without heat.",
+    "explanation": "Peruvian ceviche, inscribed by UNESCO in 2023, cures fresh fish in lime juice with red onion, ají chili, sweet potato, and corn.",
+    "source": "UNESCO — Peruvian Ceviche (2023)",
+    "language": "en",
+    "countryTag": "PE"
+  },
+  {
+    "id": "GAS033",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Which cereal grain is the primary ingredient in both Japanese sake and Italian risotto?",
+    "options": [
+      "Rice",
+      "Barley",
+      "Corn",
+      "Rye"
+    ],
+    "correctAnswer": 0,
+    "hint": "Different varieties are used, such as Arborio or Carnaroli in Italy.",
+    "explanation": "Rice comes in thousands of cultivars, including starch-rich short grains (Arborio, Carnaroli) for creamy risotto and specialized brewing rice for sake.",
+    "source": "Culinary Encyclopedia",
+    "language": "en"
+  },
+  {
+    "id": "GAS034",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Which crescent-shaped Moroccan pastry is filled with almond paste scented with orange blossom water and cinnamon?",
+    "options": [
+      "Chebakia",
+      "Gazelle horns (Kaab el ghazal)",
+      "Ghriba",
+      "Briouate"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name evokes a graceful desert antelope.",
+    "explanation": "Kaab el ghazal (gazelle horns) are iconic Moroccan pastries made of delicate dough wrapped around fragrant almond paste.",
+    "source": "Moroccan Pastry Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS035",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "easy",
+    "question": "Which beloved Belgian dish pairs steamed bivalve shellfish with crispy fried potatoes?",
+    "options": [
+      "Carbonnade flamande",
+      "Waterzooi",
+      "Moules-frites",
+      "Stoemp"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is a staple of brasseries in Brussels and along the Belgian coast.",
+    "explanation": "Moules-frites (mussels and fries) is an iconic Belgian dish, traditionally served with mussels cooked in broth, shallots, and herbs.",
+    "source": "Belgian Culinary Heritage",
+    "language": "en",
+    "countryTag": "BE"
+  },
+  {
+    "id": "GAS036",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Which popular Japanese noodle soup pairs wheat noodles with a rich broth (such as shoyu, miso, or tonkotsu), topped with nori and soft-boiled egg?",
+    "options": [
+      "Udon",
+      "Soba",
+      "Sukiyaki",
+      "Ramen"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its broth is sometimes simmered for more than ten hours.",
+    "explanation": "Ramen is a Japanese dish featuring alkaline wheat noodles in a deeply flavorful broth, topped with ingredients like ajitama egg, nori, and scallions.",
+    "source": "Japanese Culinary Academy",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS037",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "easy",
+    "question": "Of which Moroccan imperial city is 'tangia' (meat slow-cooked in a clay urn buried in embers) the signature dish?",
+    "options": [
+      "Marrakesh",
+      "Fez",
+      "Tangier",
+      "Agadir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Craftsmen traditionally placed the clay pot in the embers of the local hammam furnace.",
+    "explanation": "Tangia Marrakchia is Marrakesh's iconic dish—beef or lamb slow-cooked with preserved lemon, saffron, cumin, garlic, and smen in a clay urn.",
+    "source": "Marrakesh Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS038",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "In culinary terminology, what is a 'bain-marie' (water bath)?",
+    "options": [
+      "Grilling directly over open embers",
+      "Gently heating a container placed inside another vessel of hot water",
+      "Deep-frying in hot oil",
+      "Flambéing a dessert with spirits"
+    ],
+    "correctAnswer": 1,
+    "hint": "It prevents delicate chocolate or egg custards from scorching.",
+    "explanation": "A bain-marie uses indirect heat from hot water to gently melt chocolate or cook delicate custards and sauces without scorching.",
+    "source": "Larousse Gastronomique",
+    "language": "en"
+  },
+  {
+    "id": "GAS039",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Which fresh green herb is the primary ingredient in traditional pesto alla genovese?",
+    "options": [
+      "Flat-leaf parsley",
+      "Peppermint",
+      "Basil",
+      "Tarragon"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is ground with pine nuts, garlic, Parmesan, and olive oil.",
+    "explanation": "Pesto alla genovese from Genoa, Italy, is traditionally crushed in a mortar using fresh sweet basil, pine nuts, garlic, olive oil, and aged cheeses.",
+    "source": "Consorzio del Pesto Genovese",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS040",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "What are the bite-sized Cantonese dishes (dumplings, steamed buns) traditionally served in bamboo baskets alongside tea?",
+    "options": [
+      "Tapas",
+      "Mezze",
+      "Antipasti",
+      "Dim sum"
+    ],
+    "correctAnswer": 3,
+    "hint": "The Cantonese phrase literally translates to 'touch the heart'.",
+    "explanation": "Dim sum comprises small steamed or fried dishes (such as har gow and siu mai) enjoyed during 'yum cha' tea gatherings in Cantonese cuisine.",
+    "source": "Cantonese Culinary Tradition",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GAS041",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Which sweet-and-savory Moroccan pie, traditionally associated with Fez, encloses spiced poultry, eggs, and toasted almonds in crisp warqa pastry dusted with cinnamon and powdered sugar?",
+    "options": [
+      "Pastilla (Bastilla)",
+      "Rfissa",
+      "Mrouzia",
+      "Seffa"
+    ],
+    "correctAnswer": 0,
+    "hint": "A popular modern variation is also made with seafood.",
+    "explanation": "Pastilla (bastilla) is a masterpiece of Moroccan royal cuisine from Fez, layering delicate warqa sheets with spiced poultry, almonds, powdered sugar, and cinnamon.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS042",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Which celebratory Moroccan dish, traditionally prepared for new mothers, layers shredded msemen (trid) with chicken, lentils, and fenugreek (helba) broth?",
+    "options": [
+      "Tangia",
+      "Rfissa",
+      "Mrouzia",
+      "Bissara"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is richly scented with ras el hanout and saffron.",
+    "explanation": "Rfissa combines shredded flaky flatbread (trid) with a fragrant chicken, lentil, onion, ras el hanout, and fenugreek stew.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS043",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which fifth basic taste, identified in 1908 by Japanese chemist Kikunae Ikeda in dashi broth, translates to 'pleasant savory taste'?",
+    "options": [
+      "Tartness",
+      "Astringency",
+      "Umami",
+      "Pungency"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is naturally abundant in kombu seaweed, aged Parmesan, and soy sauce.",
+    "explanation": "Identified in 1908 by Kikunae Ikeda through glutamate in kombu kelp, umami is the fifth basic taste alongside sweet, salty, sour, and bitter.",
+    "source": "Umami Information Center",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS044",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "To which botanical family does the plant that produces vanilla beans belong?",
+    "options": [
+      "Legumes",
+      "Laurels",
+      "Roses",
+      "Orchids"
+    ],
+    "correctAnswer": 3,
+    "hint": "Madagascar is the world's leading producer of Bourbon vanilla.",
+    "explanation": "Vanilla planifolia is a climbing vine in the orchid family—the only orchid widely cultivated for culinary use.",
+    "source": "FAO / Agricultural Botany",
+    "language": "en",
+    "countryTag": "MG"
+  },
+  {
+    "id": "GAS045",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "Which non-enzymatic chemical reaction, described by a French chemist in 1912, creates the browned crust and roasted aromas of bread and seared meat?",
+    "options": [
+      "Maillard reaction",
+      "Alcoholic fermentation",
+      "Emulsification",
+      "Gelatinization"
+    ],
+    "correctAnswer": 0,
+    "hint": "It occurs between amino acids and reducing sugars under heat.",
+    "explanation": "First described by Louis-Camille Maillard in 1912, the Maillard reaction between amino acids and sugars at high heat produces rich browning and complex flavors.",
+    "source": "Harold McGee — On Food and Cooking",
+    "language": "en"
+  },
+  {
+    "id": "GAS046",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Which light French pastry dough, cooked first on the stovetop and then baked, is used to make éclairs and profiteroles?",
+    "options": [
+      "Pâte sablée",
+      "Choux pastry (pâte à choux)",
+      "Puff pastry",
+      "Shortcrust pastry"
+    ],
+    "correctAnswer": 1,
+    "hint": "It puffs up purely through steam without any chemical leavener or yeast.",
+    "explanation": "Choux pastry is cooked in a saucepan with water/milk, butter, and flour, then enriched with eggs; steam expands the dough into hollow shells in the oven.",
+    "source": "Larousse Gastronomique",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS047",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which boat-shaped Georgian cheese bread topped with melted cheese, butter, and a runny egg yolk is known as Adjarian style?",
+    "options": [
+      "Lavash",
+      "Pide",
+      "Khachapuri (Adjaruli)",
+      "Focaccia"
+    ],
+    "correctAnswer": 2,
+    "hint": "It hails from a Caucasus country also famed for clay-amphora wine.",
+    "explanation": "Adjaruli khachapuri is Georgia's signature boat-shaped flatbread filled with bubbling sulguni cheese, butter, and a fresh egg yolk.",
+    "source": "Georgian Culinary Heritage",
+    "language": "en",
+    "countryTag": "GE"
+  },
+  {
+    "id": "GAS048",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Which cooked Moroccan salad, served warm or cold as a starter, mashes eggplants and tomatoes with garlic, cumin, and paprika?",
+    "options": [
+      "Taktouka",
+      "Shakshuka",
+      "Tabbouleh",
+      "Zaalouk"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is traditionally scooped up with crusty Moroccan bread (khobz).",
+    "explanation": "Zaalouk is a classic Moroccan cooked salad of smoky eggplant and tomatoes seasoned with olive oil, garlic, cumin, paprika, and cilantro.",
+    "source": "Traditional Moroccan Cuisine",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS049",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "On a bar of dark chocolate, what does a percentage such as '70%' represent?",
+    "options": [
+      "The total proportion of cacao ingredients (cocoa solids + cocoa butter)",
+      "The percentage of added sugar",
+      "The amount of milk solids",
+      "The roasting level of the beans"
+    ],
+    "correctAnswer": 0,
+    "hint": "The remaining 30% is primarily sugar.",
+    "explanation": "The percentage on dark chocolate indicates the combined proportion of cocoa solids and cocoa butter derived from the cacao bean.",
+    "source": "Codex Alimentarius — Chocolate Standard",
+    "language": "en"
+  },
+  {
+    "id": "GAS050",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "From which southern French port city does bouillabaisse, the saffron-scented rockfish stew served with rouille, originate?",
+    "options": [
+      "Nice",
+      "Marseille",
+      "Toulouse",
+      "Bordeaux"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name comes from the Provençal instruction to boil ('bouillir') and then lower ('abaisser') the heat.",
+    "explanation": "Bouillabaisse is Marseille's signature Provençal stew made from Mediterranean rockfish, saffron, fennel, and served with garlicky rouille sauce.",
+    "source": "Marseille Bouillabaisse Charter",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS051",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Which festive sweet-and-savory Moroccan lamb dish, traditionally cooked for Eid al-Adha, braises meat with ras el hanout, honey, raisins, and almonds?",
+    "options": [
+      "Pastilla",
+      "Tangia",
+      "Mrouzia",
+      "Mechoui"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its rich honey-and-spice glaze traditionally helped preserve the meat for days.",
+    "explanation": "Mrouzia is a classic Moroccan Eid al-Adha dish in which lamb is slowly caramelized with ras el hanout, saffron, honey, raisins, and toasted almonds.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS052",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "What is Brazil's national dish, a hearty stew of black beans and meats served with rice, greens, and farofa?",
+    "options": [
+      "Asado",
+      "Moqueca",
+      "Locro",
+      "Feijoada"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name comes from the Portuguese word 'feijão' (bean).",
+    "explanation": "Feijoada is Brazil's iconic black-bean stew, traditionally served with white rice, sautéed collard greens, orange slices, and toasted cassava flour (farofa).",
+    "source": "Brazilian Culinary Heritage",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GAS053",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Which spice is actually the dried, unopened flower bud of a tree native to the Maluku Islands (Indonesia)?",
+    "options": [
+      "Clove",
+      "Star anise",
+      "Black pepper",
+      "Coriander"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its shape resembles a small, aromatic dark brown nail.",
+    "explanation": "Cloves are the dried flower buds of Syzygium aromaticum, native to the Spice Islands (Maluku) of Indonesia.",
+    "source": "FAO — Spice Botany",
+    "language": "en"
+  },
+  {
+    "id": "GAS054",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "In professional kitchens, which French term refers to gathering, measuring, and prepping all ingredients before cooking begins?",
+    "options": [
+      "Deglazing",
+      "Mise en place",
+      "Mounting",
+      "Flambéing"
+    ],
+    "correctAnswer": 1,
+    "hint": "Literally 'putting in place', it is the golden rule of kitchen organization.",
+    "explanation": "Mise en place ('putting in place') is the disciplined preparation of all ingredients and tools prior to cooking.",
+    "source": "Auguste Escoffier — Le Guide Culinaire",
+    "language": "en"
+  },
+  {
+    "id": "GAS055",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Which braided flower-shaped Moroccan pastry, flavored with anise, sesame, and orange blossom, is fried and dipped in honey during Ramadan?",
+    "options": [
+      "Ghriba",
+      "Fekkas",
+      "Chebakia (Mkharka)",
+      "Sellou"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is almost always served alongside a bowl of harira soup.",
+    "explanation": "Chebakia is a hand-folded sesame-and-spice pastry deep-fried, soaked in honey, and sprinkled with toasted sesame seeds for Ramadan Iftar.",
+    "source": "Moroccan Pastry Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS056",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which spongy, mildly tangy sourdough flatbread made from teff flour serves as both plate and utensil in Ethiopian cuisine?",
+    "options": [
+      "Chapati",
+      "Pita",
+      "Kisra",
+      "Injera"
+    ],
+    "correctAnswer": 3,
+    "hint": "Diners tear off pieces of it to scoop up spiced stews (wats).",
+    "explanation": "Injera is a fermented flatbread made from teff—a gluten-free ancient grain native to the Horn of Africa—central to Ethiopian dining.",
+    "source": "Ethiopian Culinary Heritage",
+    "language": "en",
+    "countryTag": "ET"
+  },
+  {
+    "id": "GAS057",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "Which aged Italian vinegar, protected by PDO status in Modena and Reggio Emilia, is made traditionally from cooked grape must?",
+    "options": [
+      "Traditional balsamic vinegar",
+      "Sherry vinegar",
+      "Apple cider vinegar",
+      "Black rice vinegar"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is aged in wooden casks for at least 12 years, or 25+ years for 'extravecchio'.",
+    "explanation": "Aceto Balsamico Tradizionale di Modena DOP is crafted solely from cooked grape must aged in a series of wooden barrels.",
+    "source": "Consorzio Aceto Balsamico Tradizionale",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS058",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "medium",
+    "question": "Which slow-cooked dish from southwestern France (Castelnaudary, Carcassonne, Toulouse) combines white beans with duck confit and sausage?",
+    "options": [
+      "Choucroute garnie",
+      "Cassoulet",
+      "Potée auvergnate",
+      "Garbure"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after the 'cassole', the earthenware baking pot used to cook it.",
+    "explanation": "Cassoulet is a classic Languedoc stew of white beans, duck confit, and pork sausage slow-baked in an earthenware cassole.",
+    "source": "Académie Universelle du Cassoulet",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS059",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "What is the aged, salted, fermented clarified butter used to add deep savory aroma to Moroccan couscous, harira, and tangia?",
+    "options": [
+      "Ghee",
+      "Lben",
+      "Smen",
+      "Jben"
+    ],
+    "correctAnswer": 2,
+    "hint": "The longer it matures, the more intensely fragrant and cheese-like it becomes.",
+    "explanation": "Smen is traditional Moroccan preserved butter salted and aged in jars, often infused with thyme, adding distinctive depth to classic dishes.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS060",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which complex Mexican sauce from Puebla and Oaxaca blends dried chilies, spices, toasted seeds, and a hint of dark chocolate?",
+    "options": [
+      "Salsa verde",
+      "Chimichurri",
+      "Pico de gallo",
+      "Mole poblano"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is traditionally served over turkey or chicken at festive celebrations.",
+    "explanation": "Mole poblano is one of Mexico's most intricate sauces, harmonizing dried chilies, nuts, spices, and unsweetened chocolate.",
+    "source": "UNESCO — Traditional Mexican Cuisine",
+    "language": "en",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS061",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "From which European capital does Sachertorte—a dense chocolate cake layered with apricot jam and dark chocolate glaze—originate?",
+    "options": [
+      "Vienna",
+      "Budapest",
+      "Prague",
+      "Zurich"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was invented in 1832 by Franz Sacher for Prince Metternich.",
+    "explanation": "Sachertorte is Vienna's iconic chocolate cake, created in 1832 by 16-year-old apprentice Franz Sacher and famously served at Hotel Sacher.",
+    "source": "Austrian Culinary Heritage",
+    "language": "en",
+    "countryTag": "AT"
+  },
+  {
+    "id": "GAS062",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Which spice is made from the lacy red outer covering (aril) surrounding the nutmeg seed?",
+    "options": [
+      "Black cardamom",
+      "Mace",
+      "Sumac",
+      "Fenugreek"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its aroma resembles nutmeg but is lighter and more delicate.",
+    "explanation": "Mace is the dried reddish aril wrapped around the nutmeg seed (Myristica fragrans), prized for its warm, refined flavor.",
+    "source": "Encyclopedia of Spices",
+    "language": "en"
+  },
+  {
+    "id": "GAS063",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "What does it mean to 'deglaze' a pan after searing meat?",
+    "options": [
+      "To rinse it immediately under cold water",
+      "To add crushed ice to the sauce",
+      "To pour liquid (stock, wine, or water) into the hot pan to dissolve browned bits",
+      "To blot away excess oil with paper towels"
+    ],
+    "correctAnswer": 2,
+    "hint": "Those dissolved browned bits (fond) form the base of a rich pan sauce.",
+    "explanation": "Deglazing adds liquid to a hot pan to loosen and dissolve the flavorful caramelized residue (fond) stuck to the bottom.",
+    "source": "Larousse Gastronomique",
+    "language": "en"
+  },
+  {
+    "id": "GAS064",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "What is 'khlii' in traditional Moroccan gastronomy?",
+    "options": [
+      "A fresh goat cheese",
+      "A concentrated date syrup",
+      "A bread baked on hot pebbles",
+      "Spiced dried meat preserved (confit) in olive oil and fat"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is famously cooked with fried eggs for a hearty Moroccan breakfast.",
+    "explanation": "Khlii is a traditional Moroccan preserved meat (beef or lamb) marinated with coriander, cumin, and garlic, sun-dried, and slow-cooked in fat and olive oil.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS065",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which chilled summer soup from Andalusia blends ripe tomatoes, cucumber, bell pepper, garlic, stale bread, and olive oil?",
+    "options": [
+      "Gazpacho",
+      "Vichyssoise",
+      "Tarator",
+      "Borscht"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is served ice-cold in a bowl or even a glass.",
+    "explanation": "Andalusian gazpacho is a refreshing raw vegetable soup showcasing summer tomatoes, peppers, cucumber, and extra-virgin olive oil.",
+    "source": "Andalusian Culinary Heritage",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS066",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "Which famous Portuguese tart, created at the Jerónimos Monastery in Belém (Lisbon), pairs crisp puff pastry with blistered egg custard?",
+    "options": [
+      "Tarte Tropézienne",
+      "Pastel de nata",
+      "Sicilian cannolo",
+      "Crema catalana"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is often dusted with cinnamon and powdered sugar.",
+    "explanation": "Pastéis de nata (originally pastéis de Belém) were created by monks in Lisbon using surplus egg yolks, baked at very high heat for a caramelized top.",
+    "source": "Portuguese Culinary Heritage",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "GAS067",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "From which primary ingredient is traditional Japanese miso paste fermented?",
+    "options": [
+      "Split peas",
+      "Buckwheat",
+      "Soybeans",
+      "Adzuki beans"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is fermented with a mold culture called koji (Aspergillus oryzae).",
+    "explanation": "Miso is a traditional Japanese seasoning produced by fermenting soybeans with salt and koji (often cultured on rice or barley).",
+    "source": "Japanese Culinary Academy",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS068",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which root vegetable gives traditional Eastern European borscht its unmistakable ruby-red color?",
+    "options": [
+      "Purple carrot",
+      "Black radish",
+      "Turnip",
+      "Beetroot"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is commonly topped with a dollop of sour cream (smetana).",
+    "explanation": "Borscht—whose Ukrainian culinary culture was inscribed by UNESCO in 2022—gets its vivid crimson hue from beetroot.",
+    "source": "UNESCO — Borscht Culture (2022)",
+    "language": "en",
+    "countryTag": "UA"
+  },
+  {
+    "id": "GAS069",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Which nutrient-rich Moroccan Ramadan specialty is made from toasted flour, almonds, sesame seeds, anise, and honey without baking?",
+    "options": [
+      "Sellou (Sfouf / Zammita)",
+      "Ghriba bahla",
+      "Fekkas",
+      "Almond briouate"
+    ],
+    "correctAnswer": 0,
+    "hint": "It has a rich, fragrant, crumbly texture eaten by the spoonful.",
+    "explanation": "Sellou (also known as sfouf or zammita) combines toasted flour, ground almonds, toasted sesame, warm spices, butter, and honey for sustained energy during Ramadan.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS070",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "In cooking, what is an 'emulsion', such as mayonnaise or a vinaigrette?",
+    "options": [
+      "Slowly clarifying a meat stock",
+      "A dispersion of two normally unmixable liquids, such as oil and water",
+      "Reducing a juice into a thick syrup",
+      "Rapidly freezing a fruit sorbet"
+    ],
+    "correctAnswer": 1,
+    "hint": "In mayonnaise, egg yolk lecithin acts as the stabilizing emulsifier.",
+    "explanation": "An emulsion suspends tiny droplets of one liquid (like oil) within another (like vinegar or lemon juice), stabilized in mayonnaise by egg yolk lecithin.",
+    "source": "Culinary Science — Hervé This",
+    "language": "en"
+  },
+  {
+    "id": "GAS071",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "Which air-cured Italian dry ham from Emilia-Romagna, seasoned only with sea salt, holds PDO protection?",
+    "options": [
+      "Bresaola",
+      "Mortadella",
+      "Prosciutto di Parma",
+      "Speck"
+    ],
+    "correctAnswer": 2,
+    "hint": "It shares its hometown with Parmigiano Reggiano cheese.",
+    "explanation": "Prosciutto di Parma PDO is cured solely with sea salt and air-dried in the hills around Parma for at least a year.",
+    "source": "Consorzio del Prosciutto di Parma",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS072",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Which dried, crimson berry with a tangy, lemony flavor is ground into a ruby powder widely used in Levantine dishes like fattoush and za'atar?",
+    "options": [
+      "Smoked paprika",
+      "Pink peppercorn",
+      "Annatto",
+      "Sumac"
+    ],
+    "correctAnswer": 3,
+    "hint": "It adds bright citrus-like acidity without any liquid.",
+    "explanation": "Ground sumac (Rhus coriaria) is a staple spice of Levantine and Turkish cooking, prized for its tart, fruity acidity.",
+    "source": "Middle Eastern Spice Encyclopedia",
+    "language": "en"
+  },
+  {
+    "id": "GAS073",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Which famous French caramelized apple tart is baked upside down—with the pastry on top of the fruit—before being flipped to serve?",
+    "options": [
+      "Tarte Tatin",
+      "Tarte Bourdaloue",
+      "Normandy apple tart",
+      "Galette des rois"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is named after two hotelier sisters from the Sologne region.",
+    "explanation": "Popularized by sisters Stéphanie and Caroline Tatin in the late 19th century, Tarte Tatin bakes caramelized apples beneath pastry and is inverted onto a plate.",
+    "source": "Larousse Gastronomique",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS074",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Which Moroccan condiment, made by curing whole scored lemons in coarse salt and their own juice, is essential to chicken tagine with olives?",
+    "options": [
+      "Candied lemon peel",
+      "Preserved lemons (L'hamd mrakad)",
+      "Yuzu kosho",
+      "Mango pickle"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cooks especially prize the softened, intensely fragrant rind.",
+    "explanation": "Moroccan preserved lemons (l'hamd mrakad) lacto-ferment in salt and lemon juice, mellowing their tartness and intensifying their floral citrus aroma.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS075",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "medium",
+    "question": "Which Turkish specialty consists of thin slices of marinated meat stacked on a vertical rotisserie spit?",
+    "options": [
+      "Shish kebab",
+      "Lahmacun",
+      "Döner kebab",
+      "Köfte"
+    ],
+    "correctAnswer": 2,
+    "hint": "The Turkish word 'döner' literally means 'rotating'.",
+    "explanation": "Döner kebab originated in 19th-century Ottoman Turkey (associated with Bursa) and inspired related vertical-spit dishes like Levantine shawarma and Greek gyros.",
+    "source": "Ottoman Culinary History",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GAS076",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "In Auguste Escoffier's early 20th-century codification, what are the five 'mother sauces' of classical French cuisine?",
+    "options": [
+      "Béchamel, velouté, espagnole, hollandaise, and tomato",
+      "Mayonnaise, béarnaise, pesto, rouille, and bordelaise",
+      "Béchamel, mornay, gribiche, ravigote, and tartar",
+      "Velouté, allemande, suprême, choron, and aioli"
+    ],
+    "correctAnswer": 0,
+    "hint": "Four rely on a roux or thickener, while hollandaise is a warm butter emulsion.",
+    "explanation": "In Le Guide Culinaire (1903), Auguste Escoffier codified five mother sauces—béchamel, velouté, espagnole, tomato, and hollandaise—from which classic derivative sauces are built.",
+    "source": "Auguste Escoffier — Le Guide Culinaire (1903)",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS077",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Which scale, devised by an American pharmacist in 1912, measures the pungency (capsaicin heat) of chili peppers?",
+    "options": [
+      "Brix scale",
+      "Scoville scale",
+      "Mohs scale",
+      "Baumé scale"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sweet bell peppers score 0, while habanero chilies exceed 100,000 units.",
+    "explanation": "Wilbur Scoville created the Scoville scale (SHU) in 1912 to quantify the concentration of capsaicinoids responsible for chili pepper heat.",
+    "source": "American Pharmaceutical Association (1912)",
+    "language": "en",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS078",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Which two ingredients form the base of traditional Japanese 'ichiban dashi' stock?",
+    "options": [
+      "Soy sauce and sake",
+      "Miso paste and tofu",
+      "Kombu kelp and dried bonito flakes (katsuobushi)",
+      "Ginger and sesame oil"
+    ],
+    "correctAnswer": 2,
+    "hint": "Together they create a synergistic burst of umami for miso soup and noodle broths.",
+    "explanation": "Ichiban dashi ('first stock') is steeped from kombu kelp (glutamate) and shaved dried skipjack tuna, katsuobushi (inosinate).",
+    "source": "Japanese Culinary Academy",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS079",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "What is 'warqa' (ouarka), essential for Moroccan pastilla and briouates?",
+    "options": [
+      "A rare Atlas Mountain spice",
+      "A preserved lemon marinade",
+      "Roasted chickpea flour",
+      "A paper-thin pastry sheet made by dabbing dough onto a hot griddle"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name literally means 'leaf' or 'sheet' in Arabic.",
+    "explanation": "Warqa is a translucent Moroccan pastry sheet traditionally handmade by rapidly dabbing elastic dough onto a heated flat copper pan.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS080",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "In which year was the 'gastronomic meal of the French' inscribed on UNESCO's Intangible Cultural Heritage list?",
+    "options": [
+      "2010",
+      "2005",
+      "2015",
+      "2018"
+    ],
+    "correctAnswer": 0,
+    "hint": "Traditional Mexican cuisine was also inscribed in the exact same year.",
+    "explanation": "On 16 November 2010, UNESCO inscribed the gastronomic meal of the French alongside traditional Mexican cuisine.",
+    "source": "UNESCO — Intangible Heritage 2010",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS081",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "In classical French knife skills, what is a 'brunoise' cut?",
+    "options": [
+      "5 cm long sticks",
+      "Very tiny uniform cubes measuring about 1–2 mm per side",
+      "5 mm thick round slices",
+      "Rough 2 cm chunks"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is created by first cutting vegetables into a fine julienne and then dicing crosswise.",
+    "explanation": "A brunoise is an ultra-fine dice of 1–2 mm cubes used for delicate garnishes, sauces, and consommés.",
+    "source": "Classical French Culinary Technique",
+    "language": "en"
+  },
+  {
+    "id": "GAS082",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "hard",
+    "question": "What fundamentally distinguishes Italian meringue from French meringue?",
+    "options": [
+      "It contains no egg whites",
+      "It is baked at 250 °C",
+      "Hot sugar syrup (around 118 °C) is poured into whipped egg whites",
+      "It uses only brown sugar"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is glossy, stable, and ideal for macarons and lemon meringue pies.",
+    "explanation": "Unlike French meringue (whipped cold with granulated sugar), Italian meringue streams boiling 118–121 °C sugar syrup into beating egg whites, cooking and stabilizing them.",
+    "source": "French Pastry Reference",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS083",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "In Indian cuisine, what is the name for clarified butter simmered until the milk solids lightly caramelize, giving it a nutty aroma?",
+    "options": [
+      "Paneer",
+      "Raita",
+      "Lassi",
+      "Ghee"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its high smoke point (around 250 °C) makes it ideal for high-heat cooking.",
+    "explanation": "Ghee is traditional Indian clarified butter simmered to evaporate water and toast milk solids before straining, yielding a rich nutty flavor and high smoke point.",
+    "source": "Indian Culinary Reference",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GAS084",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Which prized winter black truffle, famously harvested in France's Périgord and Vaucluse regions, has the scientific name Tuber melanosporum?",
+    "options": [
+      "Périgord black truffle",
+      "Alba white truffle",
+      "Summer truffle (Tuber aestivum)",
+      "Black morel"
+    ],
+    "correctAnswer": 0,
+    "hint": "The Alba white truffle, by contrast, is Tuber magnatum.",
+    "explanation": "Tuber melanosporum is the famed Périgord black truffle, a subterranean mycorrhizal fungus harvested in winter near oak trees.",
+    "source": "French Truffle Growers Federation",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS085",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Which festive Moroccan dish shapes steamed vermicelli (or fine couscous) into a pyramid decorated with powdered sugar, cinnamon, and toasted almonds?",
+    "options": [
+      "Rfissa",
+      "Seffa",
+      "Mrouzia",
+      "Bissara"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its 'medfouna' version conceals spiced chicken inside the sweet pyramid.",
+    "explanation": "Seffa is a celebratory Moroccan dish of multi-steamed vermicelli or couscous, buttered and garnished with cinnamon lines, powdered sugar, and almonds.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS086",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "In which year did the Michelin Guide award its very first restaurant stars (initially a single star)?",
+    "options": [
+      "1900",
+      "1914",
+      "1926",
+      "1936"
+    ],
+    "correctAnswer": 2,
+    "hint": "The three-star hierarchy followed shortly afterward in 1931–1933.",
+    "explanation": "First published for motorists in 1900, the Michelin Guide introduced a single dining star in 1926 and expanded to the 1–3 star system in 1931–1933.",
+    "source": "Michelin Guide — History",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS087",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Which Asian spice, though called a 'pepper', actually belongs to the citrus family (Rutaceae) and creates a tingling, numbing sensation on the tongue?",
+    "options": [
+      "Kampot pepper",
+      "Long pepper",
+      "Tasmanian pepperberry",
+      "Sichuan peppercorn (Zanthoxylum)"
+    ],
+    "correctAnswer": 3,
+    "hint": "In Chinese gastronomy, this numbing sensation is called 'má' (麻).",
+    "explanation": "Sichuan pepper comes from dried husks of Zanthoxylum berries in the citrus family; a compound called hydroxy-alpha-sanshool triggers its signature tingling numbness.",
+    "source": "Harold McGee — On Food and Cooking",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GAS088",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "In sous-vide low-temperature cooking, what is the primary technical advantage of sealing food in a vacuum pouch submerged in a temperature-controlled water bath?",
+    "options": [
+      "Precise degree-level control ensuring even cooking without drying out",
+      "Instant charred crust without searing",
+      "Reducing cooking time to a few seconds",
+      "Eliminating the need for any seasoning"
+    ],
+    "correctAnswer": 0,
+    "hint": "An immersion circulator holds the water at the exact target internal temperature.",
+    "explanation": "Pioneered in France in the 1970s by Georges Pralus, sous-vide cooking holds food at its exact target core temperature, preventing overcooking and moisture loss.",
+    "source": "Modernist Cuisine / Georges Pralus",
+    "language": "en"
+  },
+  {
+    "id": "GAS089",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "Which Catalan chef led the pioneering restaurant elBulli (closed in 2011) and popularized modernist techniques like culinary foams and spherification?",
+    "options": [
+      "Martín Berasategui",
+      "Ferran Adrià",
+      "Joan Roca",
+      "José Andrés"
+    ],
+    "correctAnswer": 1,
+    "hint": "His three-Michelin-starred restaurant was located in Roses on the Costa Brava.",
+    "explanation": "Ferran Adrià transformed modern gastronomy at elBulli, popularizing spherification, culinary foams (espumas), and deconstruction.",
+    "source": "elBullifoundation",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS090",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Which granular hard Italian cheese, aged at least 12 months, is produced exclusively in a regulated zone covering Parma, Reggio Emilia, Modena, Bologna, and Mantua?",
+    "options": [
+      "Grana Padano",
+      "Pecorino Romano",
+      "Parmigiano Reggiano",
+      "Asiago"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its rind is stenciled with dotted lettering all around the wheel.",
+    "explanation": "Parmigiano Reggiano PDO is crafted from raw cow's milk with no additives across five specific northern Italian provinces and aged at least 12 months.",
+    "source": "Consorzio Parmigiano Reggiano",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS091",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Which traditional stuffed flatbread from southern Morocco's Tafilalet region encloses spiced meat, onions, almonds, and herbs inside baked dough?",
+    "options": [
+      "Harcha",
+      "Krachel",
+      "Rghaif",
+      "Medfouna (Berber pizza)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its Arabic name literally means 'buried'.",
+    "explanation": "Medfouna, the signature specialty of Rissani and the Tafilalet oasis, seals a fragrant spiced meat, egg, and almond filling inside a round crust.",
+    "source": "Tafilalet Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS092",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "hard",
+    "question": "Which early 19th-century French chef, dubbed the 'King of Chefs and the Chef of Kings', pioneered architectural pastry centerpieces (pièces montées) and vol-au-vent?",
+    "options": [
+      "Marie-Antoine Carême",
+      "Pierre Hermé",
+      "Gaston Lenôtre",
+      "François Vatel"
+    ],
+    "correctAnswer": 0,
+    "hint": "He cooked for Talleyrand, Tsar Alexander I, and Britain's future King George IV.",
+    "explanation": "Marie-Antoine Carême (1784–1833) codified haute cuisine and elaborate pastry architecture, and helped popularize the tall white chef's toque.",
+    "source": "History of French Gastronomy",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS093",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "Which dense, dark, slightly sweet Westphalian rye bread from Germany is slow-steam baked for 16 to 24 hours?",
+    "options": [
+      "Pretzel",
+      "Pumpernickel",
+      "Stollen",
+      "Kugelhopf"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its deep dark color comes naturally from extended Maillard browning, not added coloring.",
+    "explanation": "Westphalian Pumpernickel (PGI) achieves its dark color and malty sweetness through very long, low-temperature steam baking of coarse whole rye.",
+    "source": "European Commission — PGI Westfälischer Pumpernickel",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GAS094",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Which Central American country surpassed India to become the world's largest producer and exporter of green cardamom?",
+    "options": [
+      "Costa Rica",
+      "Honduras",
+      "Guatemala",
+      "Mexico"
+    ],
+    "correctAnswer": 2,
+    "hint": "The spice was introduced there in the early 20th century in the Alta Verapaz highlands.",
+    "explanation": "Introduced to the misty highlands of Alta Verapaz in the early 1900s, Guatemala is the world's leading producer and exporter of green cardamom.",
+    "source": "FAOSTAT — Cardamom Production",
+    "language": "en",
+    "countryTag": "GT"
+  },
+  {
+    "id": "GAS095",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "In chocolate making, what is the purpose of 'tempering' couverture chocolate?",
+    "options": [
+      "To increase the water content of chocolate",
+      "To remove all cocoa butter",
+      "To caramelize sugar at 180 °C",
+      "To align cocoa butter crystals into a stable form for shine and a clean snap"
+    ],
+    "correctAnswer": 3,
+    "hint": "It follows a precise curve of melting, cooling, and gently rewarming.",
+    "explanation": "Tempering directs cocoa butter into stable Form V (beta) crystals, giving finished chocolate a glossy sheen, crisp snap, and resistance to fat bloom.",
+    "source": "Chocolate Science Reference",
+    "language": "en"
+  },
+  {
+    "id": "GAS096",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "Which strictly regulated Japanese delicacy is prepared from pufferfish that contain the lethal neurotoxin tetrodotoxin?",
+    "options": [
+      "Fugu",
+      "Unagi",
+      "Bluefin tuna sashimi",
+      "Bonito tataki"
+    ],
+    "correctAnswer": 0,
+    "hint": "In Japan, only specially licensed chefs are legally permitted to prepare it.",
+    "explanation": "Fugu (pufferfish) contains potent tetrodotoxin in organs such as the liver and ovaries; Japanese chefs must pass rigorous licensing exams to serve it safely.",
+    "source": "Ministry of Health, Labour and Welfare of Japan",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS097",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Which single red grape variety is used to produce the classic red wines of Burgundy (excluding Beaujolais)?",
+    "options": [
+      "Cabernet Sauvignon",
+      "Pinot Noir",
+      "Syrah",
+      "Merlot"
+    ],
+    "correctAnswer": 1,
+    "hint": "For white Burgundy wines, the signature grape is Chardonnay.",
+    "explanation": "Classic red Burgundy appellations (such as Gevrey-Chambertin and Vosne-Romanée) are made exclusively from Pinot Noir grapes.",
+    "source": "Bourgogne Wine Board (BIVB)",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS098",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Which coarsely cracked grain is used to make Moroccan 'belboula' couscous, often enjoyed cold with fermented buttermilk (lben) as saikouk?",
+    "options": [
+      "Refined soft wheat",
+      "Sweet corn",
+      "Cracked barley",
+      "Buckwheat"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is rich in fiber and also cooked into a soothing hot morning soup.",
+    "explanation": "Belboula is coarsely ground barley semolina, traditionally steamed for rustic couscous, served cold with lben (saikouk), or simmered into a comforting soup.",
+    "source": "Moroccan Culinary Heritage",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS099",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "In traditional Roman cuisine, what are the four authentic ingredients of carbonara sauce (besides pasta and salt)?",
+    "options": [
+      "Heavy cream, smoked bacon, onion, and Emmental",
+      "Butter, garlic, parsley, and mozzarella",
+      "Tomato sauce, pancetta, basil, and ricotta",
+      "Guanciale, eggs, Pecorino Romano, and black pepper"
+    ],
+    "correctAnswer": 3,
+    "hint": "Authentic Roman carbonara never uses heavy cream.",
+    "explanation": "Traditional Roman pasta alla carbonara relies strictly on guanciale (cured pork jowl), eggs, Pecorino Romano cheese, and freshly cracked black pepper.",
+    "source": "Accademia Italiana della Cucina",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS100",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "What is the name of the traditional multi-course Japanese haute cuisine, rooted in Kyoto and celebrating seasonality and ritual presentation?",
+    "options": [
+      "Kaiseki",
+      "Teppanyaki",
+      "Izakaya",
+      "Bentō"
+    ],
+    "correctAnswer": 0,
+    "hint": "It evolved historically alongside the Japanese tea ceremony (chanoyu).",
+    "explanation": "Kaiseki-ryōri is Japan's pinnacle multi-course dining tradition, originating in Kyoto and emphasizing seasonal ingredients, harmony, and artistic plating.",
+    "source": "UNESCO — Washoku (2013)",
+    "language": "en",
+    "countryTag": "JP"
+  }
+]

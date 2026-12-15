@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "HIS001",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Which pharaoh is famous for his nearly intact tomb discovered in 1922 in the Valley of the Kings?",
+    "options": [
+      "Ramesses II",
+      "Tutankhamun",
+      "Khufu",
+      "Akhenaten"
+    ],
+    "correctAnswer": 1,
+    "hint": "He ascended the throne around age nine, and his golden funerary mask is world-famous.",
+    "explanation": "Discovered by Howard Carter in November 1922, the tomb of Tutankhamun (18th Dynasty) held an extraordinarily preserved funerary treasure.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS002",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Which Roman city was buried by the eruption of Mount Vesuvius in 79 AD?",
+    "options": [
+      "Pompeii",
+      "Ostia",
+      "Syracuse",
+      "Ravenna"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its ash-preserved ruins lie near modern-day Naples.",
+    "explanation": "The catastrophic eruption of Mount Vesuvius in 79 AD buried Pompeii and Herculaneum beneath thick layers of volcanic ash and pumice.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS003",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "In which ancient Greek city-state was democracy born in the 5th century BC?",
+    "options": [
+      "Sparta",
+      "Corinth",
+      "Athens",
+      "Thebes"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its most famous monument is the Parthenon on the Acropolis.",
+    "explanation": "Initiated by Cleisthenes around 508 BC and expanded under Pericles, Athenian democracy allowed male citizens to participate directly in the Assembly.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS004",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Which monumental Chinese structure was built across several dynasties to protect the northern frontier?",
+    "options": [
+      "The Forbidden City",
+      "The Summer Palace",
+      "The Temple of Heaven",
+      "The Great Wall"
+    ],
+    "correctAnswer": 3,
+    "hint": "It stretches for thousands of kilometers across northern China.",
+    "explanation": "Begun during the Warring States period and connected under Qin Shi Huang in the 3rd century BC, the Great Wall was extensively rebuilt during the Ming dynasty.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS005",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Which stele discovered in 1799 enabled Champollion to decipher Egyptian hieroglyphs?",
+    "options": [
+      "The Rosetta Stone",
+      "The Mesha Stele",
+      "The Code of Hammurabi",
+      "The Narmer Palette"
+    ],
+    "correctAnswer": 0,
+    "hint": "It bears the same decree inscribed in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
+    "explanation": "Found near Rashid (Rosetta) in Egypt in 1799, the Rosetta Stone gave Jean-François Champollion the key to deciphering Egyptian hieroglyphs in 1822.",
+    "source": "British Museum",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS006",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Which famous Roman general was assassinated in the Senate on the Ides of March in 44 BC?",
+    "options": [
+      "Mark Antony",
+      "Augustus",
+      "Julius Caesar",
+      "Scipio Africanus"
+    ],
+    "correctAnswer": 2,
+    "hint": "He conquered Gaul and famously crossed the Rubicon.",
+    "explanation": "Julius Caesar was assassinated on March 15, 44 BC, by a group of senators led notably by Brutus and Cassius.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS007",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Which pre-Columbian civilization built the citadel of Machu Picchu in the Andes?",
+    "options": [
+      "The Maya",
+      "The Inca",
+      "The Aztecs",
+      "The Olmecs"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its empire stretched along the Andes Mountains with Cusco as its capital.",
+    "explanation": "Machu Picchu was built in the 15th century by the Inca Empire, likely under Emperor Pachacuti, high in the mountains of modern-day Peru.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS008",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Between which two rivers did Mesopotamian civilization develop?",
+    "options": [
+      "The Nile and the Jordan",
+      "The Indus and the Ganges",
+      "The Danube and the Rhine",
+      "The Tigris and the Euphrates"
+    ],
+    "correctAnswer": 3,
+    "hint": "The name 'Mesopotamia' literally means 'between rivers' in Greek.",
+    "explanation": "Mesopotamia lay in the fertile basin between the Tigris and Euphrates rivers in modern-day Iraq, cradle of Sumer, Akkad, and Babylon.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS009",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "What was the capital of the Aztec Empire, founded on an island in Lake Texcoco?",
+    "options": [
+      "Tenochtitlan",
+      "Chichen Itza",
+      "Tikal",
+      "Cusco"
+    ],
+    "correctAnswer": 0,
+    "hint": "Modern-day Mexico City was built on its site.",
+    "explanation": "Founded around 1325, Tenochtitlan was one of the world's largest cities in the early 16th century before its conquest by Hernán Cortés in 1521.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MX"
+  },
+  {
+    "id": "HIS010",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Which great Phoenician trading city in North Africa rivaled Rome in the Punic Wars?",
+    "options": [
+      "Alexandria",
+      "Cyrene",
+      "Carthage",
+      "Leptis Magna"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its ruins lie near the modern capital of Tunisia.",
+    "explanation": "Founded by Phoenician settlers from Tyre in the 9th century BC, Carthage dominated the western Mediterranean before Rome destroyed it in 146 BC.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS011",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "In which Moroccan city did Fatima al-Fihri found the mosque-university of al-Qarawiyyin in 859?",
+    "options": [
+      "Marrakesh",
+      "Fez",
+      "Meknes",
+      "Rabat"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is one of Morocco's four imperial cities, renowned for its medieval medina.",
+    "explanation": "Founded in 859 in Fez by Fatima al-Fihri, al-Qarawiyyin is recognized by UNESCO as the oldest continually operating higher-learning institution in the world.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS012",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Which Frankish ruler was crowned Western Emperor in Rome on Christmas Day 800?",
+    "options": [
+      "Clovis I",
+      "Charles Martel",
+      "Hugh Capet",
+      "Charlemagne"
+    ],
+    "correctAnswer": 3,
+    "hint": "His name literally means 'Charles the Great'.",
+    "explanation": "Charlemagne, King of the Franks and Lombards, was crowned emperor by Pope Leo III on December 25, 800, at St. Peter's Basilica in Rome.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS013",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "In what year did the Ottomans led by Mehmed II capture Constantinople?",
+    "options": [
+      "1453",
+      "1389",
+      "1492",
+      "1517"
+    ],
+    "correctAnswer": 0,
+    "hint": "Many historians use this date to mark the end of the Middle Ages.",
+    "explanation": "On May 29, 1453, Ottoman Sultan Mehmed II captured Constantinople, bringing the Byzantine Empire to an end.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS014",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Which famous 1215 English charter limited the powers of King John?",
+    "options": [
+      "The Bill of Rights",
+      "The Edict of Nantes",
+      "Magna Carta",
+      "The Domesday Book"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its Latin name means 'Great Charter'.",
+    "explanation": "Sealed at Runnymede in June 1215, Magna Carta established a landmark principle by placing the monarch under the rule of law.",
+    "source": "British Library",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS015",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Which young French woman helped lift the Siege of Orléans in 1429 during the Hundred Years' War?",
+    "options": [
+      "Eleanor of Aquitaine",
+      "Joan of Arc",
+      "Blanche of Castile",
+      "Catherine de' Medici"
+    ],
+    "correctAnswer": 1,
+    "hint": "She is famously known as the 'Maid of Orléans'.",
+    "explanation": "Joan of Arc rallied French forces to relieve Orléans in May 1429 and paved the way for Charles VII's coronation at Reims.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS016",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "In what year did Christopher Columbus reach the Caribbean on his first transatlantic voyage?",
+    "options": [
+      "1488",
+      "1498",
+      "1500",
+      "1492"
+    ],
+    "correctAnswer": 3,
+    "hint": "He sailed under the Spanish crown with three ships: the Niña, the Pinta, and the Santa María.",
+    "explanation": "On October 12, 1492, Christopher Columbus's expedition made landfall in the Bahamas, initiating sustained contact between Europe and the Americas.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS017",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Which Portuguese navigator reached India by sea by sailing around Africa in 1498?",
+    "options": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral",
+      "Amerigo Vespucci"
+    ],
+    "correctAnswer": 0,
+    "hint": "He landed near Calicut (Kozhikode) on India's Malabar Coast.",
+    "explanation": "Vasco da Gama reached Calicut in May 1498, opening the first direct sea route between Europe and India around the Cape of Good Hope.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS018",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Which famous traveler born in Tangier in 1304 journeyed over 100,000 km across Africa, Asia, and Europe?",
+    "options": [
+      "Al-Idrisi",
+      "Ibn Khaldun",
+      "Ibn Battuta",
+      "Leo Africanus"
+    ],
+    "correctAnswer": 2,
+    "hint": "His travelogue is known as the 'Rihla'.",
+    "explanation": "Over nearly thirty years (1325–1354), Tangier-born scholar Ibn Battuta traveled from Morocco to China, India, and Mali, later dictating his famous Rihla.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS019",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Which 13th-century Venetian merchant introduced Europe to the Mongol Empire and Kublai Khan's China?",
+    "options": [
+      "John Cabot",
+      "Marco Polo",
+      "Giovanni da Verrazzano",
+      "Antonio Pigafetta"
+    ],
+    "correctAnswer": 1,
+    "hint": "His book is widely known as 'The Travels of Marco Polo'.",
+    "explanation": "Marco Polo traveled in Asia from 1271 to 1295, serving at Kublai Khan's court, and dictated an account that inspired generations of explorers.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS020",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Which Norwegian explorer led the first expedition to reach the South Pole in December 1911?",
+    "options": [
+      "Robert Falcon Scott",
+      "Ernest Shackleton",
+      "Fridtjof Nansen",
+      "Roald Amundsen"
+    ],
+    "correctAnswer": 3,
+    "hint": "He beat Robert Scott's British expedition by more than a month.",
+    "explanation": "Roald Amundsen and his team reached the geographic South Pole on December 14, 1911, aided by careful planning and sled dogs.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "NO"
+  },
+  {
+    "id": "HIS021",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year did the storming of the Bastille mark the beginning of the French Revolution?",
+    "options": [
+      "1789",
+      "1776",
+      "1799",
+      "1815"
+    ],
+    "correctAnswer": 0,
+    "hint": "This event took place on July 14.",
+    "explanation": "On July 14, 1789, Parisians stormed the royal fortress of the Bastille, an event that became the enduring symbol of the French Revolution.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS022",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year did the Berlin Wall fall?",
+    "options": [
+      "1985",
+      "1987",
+      "1989",
+      "1991"
+    ],
+    "correctAnswer": 2,
+    "hint": "This historic event happened on the night of November 9.",
+    "explanation": "Built in 1961 to divide East and West Berlin, the Berlin Wall fell on November 9, 1989, paving the way for German reunification in 1990.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS023",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year did astronaut Neil Armstrong walk on the Moon during the Apollo 11 mission?",
+    "options": [
+      "1965",
+      "1969",
+      "1971",
+      "1973"
+    ],
+    "correctAnswer": 1,
+    "hint": "It took place at the very end of the 1960s, on July 20.",
+    "explanation": "On July 20, 1969 (July 21 UTC), Neil Armstrong became the first human to set foot on the Moon, followed by Buzz Aldrin.",
+    "source": "NASA",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS024",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year was the United States Declaration of Independence adopted?",
+    "options": [
+      "1765",
+      "1783",
+      "1787",
+      "1776"
+    ],
+    "correctAnswer": 3,
+    "hint": "This event is celebrated every year on July 4.",
+    "explanation": "On July 4, 1776, the Second Continental Congress in Philadelphia adopted the Declaration of Independence, drafted primarily by Thomas Jefferson.",
+    "source": "National Archives (US)",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS025",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year did Morocco officially regain its independence from the French protectorate?",
+    "options": [
+      "1956",
+      "1952",
+      "1960",
+      "1962"
+    ],
+    "correctAnswer": 0,
+    "hint": "The Franco-Moroccan joint declaration was signed on March 2.",
+    "explanation": "On March 2, 1956, France formally recognized Morocco's independence, followed by Spain on April 7, 1956, under Sultan Mohammed V.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS026",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "In what year was the United Nations (UN) founded?",
+    "options": [
+      "1919",
+      "1939",
+      "1945",
+      "1950"
+    ],
+    "correctAnswer": 2,
+    "hint": "It was established right after the end of World War II.",
+    "explanation": "The United Nations Charter was signed in San Francisco in June 1945 and entered into force on October 24, 1945.",
+    "source": "United Nations",
+    "language": "en"
+  },
+  {
+    "id": "HIS027",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Which South African leader imprisoned for 27 years became his country's first Black president in 1994?",
+    "options": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Steve Biko",
+      "Thabo Mbeki"
+    ],
+    "correctAnswer": 1,
+    "hint": "He shared the 1993 Nobel Peace Prize with F. W. de Klerk.",
+    "explanation": "A leading figure in the anti-apartheid movement, Nelson Mandela was released in 1990 and elected president of South Africa in 1994.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "HIS028",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Which leader of Indian independence is famous for his philosophy of nonviolent resistance, satyagraha?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "B. R. Ambedkar",
+      "Mahatma Gandhi"
+    ],
+    "correctAnswer": 3,
+    "hint": "He led the famous Salt March in 1930.",
+    "explanation": "Mohandas Karamchand Gandhi, known as Mahatma ('Great Soul'), led the nonviolent independence movement that ended British rule in India in 1947.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS029",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "On which South Atlantic island did Napoleon Bonaparte spend his final years in exile until 1821?",
+    "options": [
+      "Saint Helena",
+      "Elba",
+      "Corsica",
+      "Madeira"
+    ],
+    "correctAnswer": 0,
+    "hint": "He was sent there by the British after his defeat at Waterloo in 1815.",
+    "explanation": "Following his defeat at Waterloo in June 1815, Napoleon was exiled to the remote British island of Saint Helena, where he died on May 5, 1821.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS030",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Who was the last active ruler of the Ptolemaic Kingdom of Egypt before Rome annexed it in 30 BC?",
+    "options": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Cleopatra VII",
+      "Berenice II"
+    ],
+    "correctAnswer": 2,
+    "hint": "She allied first with Julius Caesar and later with Mark Antony.",
+    "explanation": "Cleopatra VII Philopator, of the Ptolemaic dynasty, ruled Egypt until her death in 30 BC, when Egypt became a Roman province.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS031",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Which American minister delivered the famous 'I Have a Dream' speech in Washington in August 1963?",
+    "options": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "Frederick Douglass",
+      "John Lewis"
+    ],
+    "correctAnswer": 1,
+    "hint": "He received the 1964 Nobel Peace Prize for his leadership in the civil rights movement.",
+    "explanation": "On August 28, 1963, at the Lincoln Memorial, Martin Luther King Jr. delivered his landmark speech during the March on Washington for Jobs and Freedom.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS032",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "In which country is the ancient Nabataean city of Petra, famous for its rose-red rock-cut facades, located?",
+    "options": [
+      "Syria",
+      "Egypt",
+      "Oman",
+      "Jordan"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its most photographed monument is Al-Khazneh (The Treasury).",
+    "explanation": "Capital of the ancient Nabataean Kingdom, Petra lies in southern Jordan and has been a UNESCO World Heritage Site since 1985.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "JO"
+  },
+  {
+    "id": "HIS033",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "In which Indian city did Mughal Emperor Shah Jahan build the Taj Mahal?",
+    "options": [
+      "Agra",
+      "Jaipur",
+      "New Delhi",
+      "Varanasi"
+    ],
+    "correctAnswer": 0,
+    "hint": "This white marble mausoleum stands on the banks of the Yamuna River.",
+    "explanation": "Built between 1632 and 1653 in Agra in memory of Empress Mumtaz Mahal, the Taj Mahal is a masterpiece of Mughal architecture.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS034",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Which vast 12th-century Khmer temple complex appears on the national flag of Cambodia?",
+    "options": [
+      "Borobudur",
+      "Bagan",
+      "Angkor Wat",
+      "Prambanan"
+    ],
+    "correctAnswer": 2,
+    "hint": "It was built during the reign of King Suryavarman II.",
+    "explanation": "Built in the early 12th century as a Hindu temple dedicated to Vishnu and later transformed into a Buddhist site, Angkor Wat is the largest religious monument in the world.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "KH"
+  },
+  {
+    "id": "HIS035",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "In which Spanish city does the famous Nasrid palace complex of the Alhambra stand?",
+    "options": [
+      "Seville",
+      "Granada",
+      "Córdoba",
+      "Toledo"
+    ],
+    "correctAnswer": 1,
+    "hint": "This Andalusian city was the last Muslim stronghold in the Iberian Peninsula until 1492.",
+    "explanation": "Built chiefly in the 13th and 14th centuries by the Nasrid emirs, the Alhambra overlooks Granada against the backdrop of the Sierra Nevada.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS036",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which German craftsman developed movable metal-type printing in Europe around 1450?",
+    "options": [
+      "Galileo Galilei",
+      "Leonardo da Vinci",
+      "James Watt",
+      "Johannes Gutenberg"
+    ],
+    "correctAnswer": 3,
+    "hint": "He worked in Mainz and printed a famous 42-line Bible.",
+    "explanation": "Around 1450 in Mainz, Johannes Gutenberg combined a screw press, movable metal type, and oil-based ink, revolutionizing the spread of knowledge in Europe.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS037",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which Scottish bacteriologist discovered penicillin in 1928?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "correctAnswer": 0,
+    "hint": "He noticed a mold contaminating a Petri dish that killed surrounding bacteria.",
+    "explanation": "In September 1928 in London, Alexander Fleming observed that the mold Penicillium notatum inhibited staphylococcus bacteria, ushering in the antibiotic era.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS038",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which two American brothers achieved the first controlled powered airplane flight at Kitty Hawk in 1903?",
+    "options": [
+      "The Lumière brothers",
+      "The Montgolfier brothers",
+      "The Wright brothers",
+      "The Warner brothers"
+    ],
+    "correctAnswer": 2,
+    "hint": "Their first names were Orville and Wilbur.",
+    "explanation": "On December 17, 1903, in North Carolina, Orville and Wilbur Wright completed four controlled, powered flights in the Wright Flyer.",
+    "source": "Smithsonian National Air and Space Museum",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS039",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "In which country is the invention of paper traditionally credited to Cai Lun in 105 AD?",
+    "options": [
+      "India",
+      "China",
+      "Japan",
+      "Egypt"
+    ],
+    "correctAnswer": 1,
+    "hint": "This took place during the Eastern Han dynasty.",
+    "explanation": "Although earlier fragments exist, the Chinese court official Cai Lun perfected and standardized papermaking from plant fibers around 105 AD.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS040",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which British computer scientist invented the World Wide Web at CERN in 1989?",
+    "options": [
+      "Alan Turing",
+      "Vint Cerf",
+      "Linus Torvalds",
+      "Tim Berners-Lee"
+    ],
+    "correctAnswer": 3,
+    "hint": "He designed HTTP and HTML as well as the first web browser.",
+    "explanation": "In March 1989 at CERN in Geneva, Tim Berners-Lee proposed a global hypertext system that became the World Wide Web, placed in the public domain in 1993.",
+    "source": "CERN",
+    "language": "en",
+    "countryTag": "CH"
+  },
+  {
+    "id": "HIS041",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Which 18th-century BC king of Babylon is famous for his law code inscribed on a basalt stele?",
+    "options": [
+      "Hammurabi",
+      "Nebuchadnezzar II",
+      "Sargon of Akkad",
+      "Ashurbanipal"
+    ],
+    "correctAnswer": 0,
+    "hint": "His code is famously associated with the principle 'an eye for an eye'.",
+    "explanation": "King of Babylon (c. 1792–1750 BC), Hammurabi had roughly 282 legal provisions carved onto a diorite stele now preserved in the Louvre.",
+    "source": "Louvre Museum",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS042",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "At which 490 BC battle did the Athenians repel the Persian invasion of Darius I?",
+    "options": [
+      "Salamis",
+      "Thermopylae",
+      "Marathon",
+      "Plataea"
+    ],
+    "correctAnswer": 2,
+    "hint": "This victory inspired the name of a famous Olympic long-distance race.",
+    "explanation": "In 490 BC, Athenian hoplites led by Miltiades defeated the Persian force on the plain of Marathon, about 40 km from Athens.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS043",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Which Carthaginian general crossed the Alps with war elephants in 218 BC to invade Roman Italy?",
+    "options": [
+      "Hamilcar Barca",
+      "Hannibal Barca",
+      "Hasdrubal",
+      "Mago"
+    ],
+    "correctAnswer": 1,
+    "hint": "He inflicted a crushing defeat on Rome at the Battle of Cannae in 216 BC.",
+    "explanation": "During the Second Punic War, Hannibal Barca marched his army from Iberia across the Alps into Italy, achieving a tactical masterpiece at Cannae.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS044",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Which great library of antiquity, founded under the Ptolemies, was the foremost scholarly center of the Hellenistic world?",
+    "options": [
+      "The Library of Pergamum",
+      "The Library of Nineveh",
+      "The Library of Celsus",
+      "The Library of Alexandria"
+    ],
+    "correctAnswer": 3,
+    "hint": "It stood in the Egyptian city founded by Alexander the Great.",
+    "explanation": "Established in the 3rd century BC under Ptolemy I and Ptolemy II, the Library of Alexandria held hundreds of thousands of papyrus scrolls.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS045",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Which ruler founded the Achaemenid Persian Empire in the 6th century BC and captured Babylon in 539 BC?",
+    "options": [
+      "Cyrus the Great",
+      "Xerxes I",
+      "Darius III",
+      "Cambyses II"
+    ],
+    "correctAnswer": 0,
+    "hint": "A famous clay cylinder bearing his name is housed in the British Museum.",
+    "explanation": "Cyrus II, known as Cyrus the Great, united the Medes and Persians and conquered Lydia and Babylon in 539 BC, founding the Achaemenid Empire.",
+    "source": "British Museum",
+    "language": "en",
+    "countryTag": "IR"
+  },
+  {
+    "id": "HIS046",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Which 14th-century emperor of Mali is famous for his lavish 1324 pilgrimage to Mecca?",
+    "options": [
+      "Sundiata Keita",
+      "Askia Muhammad",
+      "Mansa Musa",
+      "Sonni Ali"
+    ],
+    "correctAnswer": 2,
+    "hint": "His distribution of gold in Cairo reportedly depressed its value for years.",
+    "explanation": "Mansa Musa ruled the Mali Empire at its height and helped transform Timbuktu into a major center of scholarship and architecture.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ML"
+  },
+  {
+    "id": "HIS047",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Which major Indus Valley archaeological city is famous for its grid urban plan and Great Bath?",
+    "options": [
+      "Taxila",
+      "Mohenjo-daro",
+      "Persepolis",
+      "Ur"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name means 'Mound of the Dead' in Sindhi.",
+    "explanation": "Located in modern-day Pakistan, Mohenjo-daro (c. 2500–1900 BC) showcases the advanced urban planning and drainage systems of the Harappan civilization.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "PK"
+  },
+  {
+    "id": "HIS048",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Which renowned center of scholarship and translation flourished in Baghdad under the Abbasid Caliphate, notably under al-Ma'mun?",
+    "options": [
+      "Al-Nizamiyya",
+      "Al-Azhar",
+      "The School of Córdoba",
+      "The House of Wisdom"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its Arabic name is 'Bayt al-Hikma'.",
+    "explanation": "The House of Wisdom (Bayt al-Hikma) in Baghdad, expanded in the 9th century under Caliph al-Ma'mun, was pivotal to the translation movement and advances in mathematics, astronomy, and medicine.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS049",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Which 6th-century Byzantine emperor codified Roman law and commissioned the rebuilding of Hagia Sophia?",
+    "options": [
+      "Justinian I",
+      "Constantine I",
+      "Heraclius",
+      "Basil II"
+    ],
+    "correctAnswer": 0,
+    "hint": "His wife was the influential Empress Theodora.",
+    "explanation": "Justinian I (r. 527–565) ordered the compilation of the Corpus Juris Civilis and built the current Hagia Sophia in Constantinople, completed in 537.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS050",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Which 1066 battle enabled William the Conqueror to become King of England?",
+    "options": [
+      "Agincourt",
+      "Crécy",
+      "Hastings",
+      "Bannockburn"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its events are depicted in detail on the famous Bayeux Tapestry.",
+    "explanation": "On October 14, 1066, William, Duke of Normandy, defeated Anglo-Saxon King Harold Godwinson at Hastings, establishing Norman rule in England.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS051",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Which Ayyubid sultan recaptured Jerusalem from the Crusaders in 1187 after the Battle of Hattin?",
+    "options": [
+      "Baibars",
+      "Saladin",
+      "Nur al-Din",
+      "Qalawun"
+    ],
+    "correctAnswer": 1,
+    "hint": "He founded the Ayyubid dynasty and faced Richard the Lionheart.",
+    "explanation": "Salah al-Din al-Ayyubi (Saladin) won the decisive Battle of Hattin in July 1187 and entered Jerusalem in October of that year.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS052",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "By what birth name was Genghis Khan, founder of the Mongol Empire in the 13th century, known?",
+    "options": [
+      "Ögedei",
+      "Kublai",
+      "Batu",
+      "Temüjin"
+    ],
+    "correctAnswer": 3,
+    "hint": "He received the title 'Genghis Khan' ('Universal Ruler') at a kurultai in 1206.",
+    "explanation": "Born around 1162 as Temüjin, he united the nomadic tribes of the Mongolian steppe before being proclaimed Genghis Khan in 1206.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MN"
+  },
+  {
+    "id": "HIS053",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Which Amazigh dynasty founded in the 11th century established Marrakesh and united the western Maghreb and al-Andalus?",
+    "options": [
+      "The Almoravids",
+      "The Saadians",
+      "The Marinids",
+      "The Wattasids"
+    ],
+    "correctAnswer": 0,
+    "hint": "Yusuf ibn Tashfin was its most famous ruler.",
+    "explanation": "Originating in the western Sahara, the Almoravids founded Marrakesh around 1070 and built an empire spanning from the Senegal River to Muslim Spain.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS054",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Which devastating pandemic, known as the Black Death, decimated much of Europe between 1347 and 1352?",
+    "options": [
+      "Cholera",
+      "Smallpox",
+      "Bubonic plague",
+      "Typhus"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is caused by the bacterium Yersinia pestis, spread by fleas on rodents.",
+    "explanation": "Caused by Yersinia pestis, the Black Death killed roughly one-third to one-half of Europe's population in the mid-14th century.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "HIS055",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Which Basque navigator completed the first circumnavigation of the globe in 1522 aboard the Victoria after Magellan's death?",
+    "options": [
+      "Francis Drake",
+      "Juan Sebastián Elcano",
+      "Alonso de Ojeda",
+      "Hernando de Soto"
+    ],
+    "correctAnswer": 1,
+    "hint": "Only one of the five ships that sailed from Seville in 1519 made it back to Spain.",
+    "explanation": "After Ferdinand Magellan was killed in the Philippines in 1521, Juan Sebastián Elcano took command of the Victoria and returned to Spain in September 1522.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS056",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Which Chinese admiral of the Ming dynasty led seven major maritime expeditions across the Indian Ocean between 1405 and 1433?",
+    "options": [
+      "Sun Tzu",
+      "Ban Chao",
+      "Zhang Qian",
+      "Zheng He"
+    ],
+    "correctAnswer": 3,
+    "hint": "His 'treasure ships' reached India, the Persian Gulf, and East Africa.",
+    "explanation": "Commissioned by the Yongle Emperor, Admiral Zheng He commanded seven massive diplomatic and trade voyages reaching as far as East Africa.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS057",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Which British navigator charted New Zealand and the eastern coast of Australia during his 1768–1771 voyage?",
+    "options": [
+      "James Cook",
+      "William Bligh",
+      "Henry Hudson",
+      "George Vancouver"
+    ],
+    "correctAnswer": 0,
+    "hint": "His ship on that first Pacific expedition was HMS Endeavour.",
+    "explanation": "Aboard HMS Endeavour, Captain James Cook produced the first complete European chart of New Zealand and landed at Botany Bay in Australia in 1770.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS058",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Which 1494 treaty divided newly discovered lands outside Europe between Spain and Portugal?",
+    "options": [
+      "The Treaty of Utrecht",
+      "The Peace of Westphalia",
+      "The Treaty of Tordesillas",
+      "The Treaty of Zaragoza"
+    ],
+    "correctAnswer": 2,
+    "hint": "It drew a meridian line in the Atlantic west of the Cape Verde Islands.",
+    "explanation": "Signed on June 7, 1494, the Treaty of Tordesillas granted Portugal lands east of the meridian (including Brazil) and Spain lands to the west.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS059",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Which Soviet cosmonaut became the first human to journey into outer space on April 12, 1961?",
+    "options": [
+      "Alexei Leonov",
+      "Yuri Gagarin",
+      "Gherman Titov",
+      "Sergei Korolev"
+    ],
+    "correctAnswer": 1,
+    "hint": "He completed one orbit around Earth aboard Vostok 1.",
+    "explanation": "On April 12, 1961, Yuri Gagarin completed a 108-minute orbital flight aboard Vostok 1, marking a milestone in space exploration.",
+    "source": "NASA",
+    "language": "en",
+    "countryTag": "RU"
+  },
+  {
+    "id": "HIS060",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Which period of rapid modernization in Japan began in 1868 with the end of the Tokugawa shogunate?",
+    "options": [
+      "The Edo period",
+      "The Heian period",
+      "The Shōwa era",
+      "The Meiji Restoration"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name means 'enlightened rule'.",
+    "explanation": "The Meiji Restoration (1868–1912) transformed feudal Japan into a modern industrial and constitutional state.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "HIS061",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Which U.S. economic aid program launched in 1948 helped rebuild Western Europe after World War II?",
+    "options": [
+      "The Marshall Plan",
+      "The Dawes Plan",
+      "The New Deal",
+      "The Bretton Woods system"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was named after the U.S. Secretary of State who proposed it at Harvard in 1947.",
+    "explanation": "Officially the European Recovery Program, the Marshall Plan (1948–1951) provided roughly $13 billion in aid to help rebuild Western European economies.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS062",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "In what year was the Suez Canal, linking the Mediterranean Sea to the Red Sea, officially opened?",
+    "options": [
+      "1848",
+      "1859",
+      "1869",
+      "1882"
+    ],
+    "correctAnswer": 2,
+    "hint": "It opened under Khedive Ismail Pasha after ten years of construction.",
+    "explanation": "Opened on November 17, 1869, under the leadership of Ferdinand de Lesseps, the Suez Canal dramatically shortened maritime voyages between Europe and Asia.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS063",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Which treaty signed on June 28, 1919, formally ended the state of war between Germany and the Allied Powers after World War I?",
+    "options": [
+      "The Congress of Vienna",
+      "The Treaty of Versailles",
+      "The Treaty of Frankfurt",
+      "The Treaty of Brest-Litovsk"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was signed in the Hall of Mirrors of a famous palace near Paris.",
+    "explanation": "Signed in the Hall of Mirrors at the Palace of Versailles on June 28, 1919, the Treaty of Versailles redrew European borders and established the League of Nations.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS064",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "In what year did the Cuban Missile Crisis bring the Cold War to the brink of nuclear war?",
+    "options": [
+      "1956",
+      "1959",
+      "1968",
+      "1962"
+    ],
+    "correctAnswer": 3,
+    "hint": "It lasted thirteen days in October between John F. Kennedy and Nikita Khrushchev.",
+    "explanation": "In October 1962, the discovery of Soviet nuclear missile sites in Cuba triggered a thirteen-day standoff resolved through diplomacy.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "CU"
+  },
+  {
+    "id": "HIS065",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Which 14th-century North African historian and scholar wrote the 'Muqaddimah', a pioneering work of sociology and historiography?",
+    "options": [
+      "Ibn Khaldun",
+      "Averroes",
+      "Al-Farabi",
+      "Avicenna"
+    ],
+    "correctAnswer": 0,
+    "hint": "Born in Tunis in 1332, he formulated the concept of 'asabiyyah' (social cohesion).",
+    "explanation": "Ibn Khaldun (1332–1406) wrote the Muqaddimah in 1377, widely regarded as a foundational work in sociology, economics, and the philosophy of history.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS066",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Which Polish-born scientist was the first person to win two Nobel Prizes in two different scientific fields?",
+    "options": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Marie Curie",
+      "Dorothy Hodgkin"
+    ],
+    "correctAnswer": 2,
+    "hint": "She discovered polonium and radium alongside her husband Pierre.",
+    "explanation": "Marie Skłodowska-Curie won the Nobel Prize in Physics in 1903 (shared with Pierre Curie and Henri Becquerel) and the Nobel Prize in Chemistry in 1911.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS067",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Which military leader nicknamed 'El Libertador' led several South American nations to independence in the early 19th century?",
+    "options": [
+      "José de San Martín",
+      "Simón Bolívar",
+      "Bernardo O'Higgins",
+      "Miguel Hidalgo"
+    ],
+    "correctAnswer": 1,
+    "hint": "A South American country is named after him.",
+    "explanation": "Simón Bolívar (1783–1830) played a decisive role in securing independence for Venezuela, Colombia, Ecuador, Peru, and Bolivia.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "VE"
+  },
+  {
+    "id": "HIS068",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Who founded the Republic of Turkey in 1923 and became its first president?",
+    "options": [
+      "İsmet İnönü",
+      "Enver Pasha",
+      "Suleiman the Magnificent",
+      "Mustafa Kemal Atatürk"
+    ],
+    "correctAnswer": 3,
+    "hint": "His surname means 'Father of the Turks'.",
+    "explanation": "Mustafa Kemal Atatürk proclaimed the Republic of Turkey on October 29, 1923, and enacted sweeping political, legal, and educational reforms.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS069",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Which major Roman archaeological site in Morocco, a UNESCO World Heritage Site, lies near Meknes?",
+    "options": [
+      "Volubilis",
+      "Lixus",
+      "Chellah",
+      "Banasa"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is renowned for its well-preserved mosaics and the Triumphal Arch of Caracalla.",
+    "explanation": "An administrative center of Mauretania Tingitana, Volubilis preserves remarkable Roman ruins and mosaics inscribed by UNESCO in 1997.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS070",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Which Ethiopian town is famous for its eleven medieval monolithic churches carved directly out of volcanic rock?",
+    "options": [
+      "Axum",
+      "Gondar",
+      "Lalibela",
+      "Harar"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its Church of Saint George (Bete Giyorgis) is carved in the shape of a cross.",
+    "explanation": "Hewn in the 12th–13th centuries under King Gebre Mesqel Lalibela, the rock-hewn churches of Lalibela were among the first UNESCO World Heritage Sites in 1978.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ET"
+  },
+  {
+    "id": "HIS071",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "On which Indonesian island is Borobudur, the world's largest Buddhist monument, located?",
+    "options": [
+      "Bali",
+      "Java",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "correctAnswer": 1,
+    "hint": "It stands near the city of Yogyakarta.",
+    "explanation": "Built in the 8th and 9th centuries under the Sailendra dynasty, Borobudur stands in central Java and features nine stacked platforms.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ID"
+  },
+  {
+    "id": "HIS072",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Near which Chinese city was Emperor Qin Shi Huang's Terracotta Army discovered in 1974?",
+    "options": [
+      "Beijing",
+      "Nanjing",
+      "Chengdu",
+      "Xi'an"
+    ],
+    "correctAnswer": 3,
+    "hint": "This ancient capital was the eastern starting point of the Silk Road.",
+    "explanation": "Discovered by farmers in 1974 near Xi'an in Shaanxi province, the Terracotta Army consists of thousands of life-sized warriors guarding Qin Shi Huang's mausoleum.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS073",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Which Scottish engineer decisively improved the steam engine with a separate condenser in 1769?",
+    "options": [
+      "James Watt",
+      "George Stephenson",
+      "Richard Arkwright",
+      "Michael Faraday"
+    ],
+    "correctAnswer": 0,
+    "hint": "The SI unit of power is named after him.",
+    "explanation": "By patenting the separate condenser in 1769, James Watt dramatically improved steam engine efficiency and helped drive the Industrial Revolution.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS074",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Against which fatal disease did Louis Pasteur successfully administer his first human vaccine in July 1885?",
+    "options": [
+      "Tuberculosis",
+      "Smallpox",
+      "Rabies",
+      "Diphtheria"
+    ],
+    "correctAnswer": 2,
+    "hint": "The young patient, Joseph Meister, had been bitten by an infected dog.",
+    "explanation": "In July 1885, Louis Pasteur successfully treated nine-year-old Joseph Meister with his attenuated rabies vaccine, saving the boy's life.",
+    "source": "Institut Pasteur",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS075",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Which Italian physicist invented the first electric battery in 1800?",
+    "options": [
+      "Luigi Galvani",
+      "Alessandro Volta",
+      "Guglielmo Marconi",
+      "Evangelista Torricelli"
+    ],
+    "correctAnswer": 1,
+    "hint": "The unit of electric potential, the volt, is named in his honor.",
+    "explanation": "In 1800, Alessandro Volta built the voltaic pile by stacking zinc and copper discs separated by brine-soaked cardboard, producing the first steady electric current.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS076",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Which treaty signed around 1259 BC between Ramesses II and Hittite King Hattusili III is the oldest surviving peace treaty?",
+    "options": [
+      "The Peace of Callias",
+      "The Peace of Nicias",
+      "The Treaty of Dardanos",
+      "The Treaty of Kadesh"
+    ],
+    "correctAnswer": 3,
+    "hint": "It ended decades of rivalry following a famous chariot battle in modern-day Syria.",
+    "explanation": "Concluded around 1259 BC, the Egyptian–Hittite treaty (often called the Treaty of Kadesh) survives in both Egyptian hieroglyphs and Akkadian cuneiform.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS077",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "At which decisive 331 BC battle did Alexander the Great finally defeat Persian King Darius III?",
+    "options": [
+      "Gaugamela",
+      "Granicus",
+      "Issus",
+      "Hydaspes"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was fought near Arbela (modern Erbil) in northern Iraq.",
+    "explanation": "Alexander the Great's victory at Gaugamela on October 1, 331 BC, sealed the collapse of the Achaemenid Persian Empire.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS078",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Which 3rd-century BC Mauryan emperor embraced Buddhism after the bloody Kalinga War?",
+    "options": [
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Ashoka",
+      "Kanishka"
+    ],
+    "correctAnswer": 2,
+    "hint": "He had edicts of moral conduct carved on pillars and rocks across India.",
+    "explanation": "Shaken by the devastation of the Kalinga War (c. 261 BC), Ashoka promoted nonviolence and sent Buddhist missions across Asia.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS079",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Which 2nd-century BC bronze geared device recovered off a Greek island in 1901 calculated astronomical positions?",
+    "options": [
+      "The Astrolabe of Hipparchus",
+      "The Antikythera mechanism",
+      "The Phaistos Disc",
+      "The Nebra Sky Disc"
+    ],
+    "correctAnswer": 1,
+    "hint": "Containing over thirty gear wheels, it is often called the oldest known analog computer.",
+    "explanation": "Recovered from a shipwreck off the island of Antikythera in 1901, this intricate geared mechanism predicted eclipses and tracked the Olympic Games cycle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS080",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "Which medieval dry-stone city in southern Africa, built between the 11th and 15th centuries, gave its name to a modern country?",
+    "options": [
+      "Kilwa Kisiwani",
+      "Mapungubwe",
+      "Khami",
+      "Great Zimbabwe"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its Great Enclosure and granite walls were constructed entirely without mortar.",
+    "explanation": "Capital of a prosperous Shona kingdom trading gold with the Swahili coast, Great Zimbabwe inspired the name and national emblem of modern Zimbabwe.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ZW"
+  },
+  {
+    "id": "HIS081",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "What knotted-string recording system did the Inca Empire use for accounting and administrative records?",
+    "options": [
+      "Quipu",
+      "Abacus",
+      "Codex",
+      "Stele"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name comes from Quechua and literally means 'knot'.",
+    "explanation": "Without a conventional written script, Inca administrators used the quipu—colored, knotted cords—to track censuses, tribute, and storehouse inventories.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS082",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "Which Neolithic site in southeastern Turkey, dating to the 10th millennium BC, contains the oldest known monumental megaliths?",
+    "options": [
+      "Çatalhöyük",
+      "Troy",
+      "Göbekli Tepe",
+      "Hattusa"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its circular enclosures feature T-shaped limestone pillars carved with animals.",
+    "explanation": "Dating to roughly 9600–8200 BC, Göbekli Tepe predates Stonehenge by more than six millennia and reshaped our understanding of the Neolithic era.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS083",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Which 843 treaty divided the Carolingian Empire among Charlemagne's three grandsons?",
+    "options": [
+      "The Treaty of Meerssen",
+      "The Treaty of Verdun",
+      "The Concordat of Worms",
+      "The Golden Bull"
+    ],
+    "correctAnswer": 1,
+    "hint": "It split the empire among Lothair I, Louis the German, and Charles the Bald.",
+    "explanation": "Signed in August 843, the Treaty of Verdun created West Francia, Middle Francia, and East Francia, laying early foundations for modern France and Germany.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS084",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Which decisive 1212 battle broke Almohad dominance in the Iberian Peninsula?",
+    "options": [
+      "Sagrajas",
+      "Alarcos",
+      "Guadalete",
+      "Las Navas de Tolosa"
+    ],
+    "correctAnswer": 3,
+    "hint": "It pitted a coalition of Iberian Christian kings against Almohad Caliph Muhammad al-Nasir.",
+    "explanation": "On July 16, 1212, the Christian coalition's victory at Las Navas de Tolosa opened the way for the rapid advance of the Reconquista into Andalusia.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS085",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Which medieval commercial confederation of northern European merchant cities dominated trade in the Baltic and North Seas?",
+    "options": [
+      "The Hanseatic League",
+      "The Lombard League",
+      "The Swabian League",
+      "The Delian League"
+    ],
+    "correctAnswer": 0,
+    "hint": "Lübeck served as its leading city.",
+    "explanation": "Emerging in the 13th century around Lübeck and Hamburg, the Hanseatic League linked dozens of trading cities with outposts from London to Novgorod.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS086",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Which Portuguese navigator was the first European to round the southern tip of Africa (the Cape of Good Hope) in 1488?",
+    "options": [
+      "Diogo Cão",
+      "Gil Eanes",
+      "Bartolomeu Dias",
+      "Afonso de Albuquerque"
+    ],
+    "correctAnswer": 2,
+    "hint": "He originally called it the 'Cape of Storms'.",
+    "explanation": "In 1488, Bartolomeu Dias rounded the southern tip of Africa, proving that a sea route existed from the Atlantic into the Indian Ocean.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS087",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Which German cartographer first used the name 'America' on his famous 1507 world map?",
+    "options": [
+      "Gerardus Mercator",
+      "Martin Waldseemüller",
+      "Abraham Ortelius",
+      "Piri Reis"
+    ],
+    "correctAnswer": 1,
+    "hint": "He chose the name in honor of Florentine navigator Amerigo Vespucci.",
+    "explanation": "In 1507, Martin Waldseemüller published the world map Universalis Cosmographia, labeling the newly recognized continent 'America' after Amerigo Vespucci.",
+    "source": "Library of Congress",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS088",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Which 19th-century Scottish explorer mapped much of southern Africa and named Victoria Falls in 1855?",
+    "options": [
+      "Richard Francis Burton",
+      "John Hanning Speke",
+      "Mungo Park",
+      "David Livingstone"
+    ],
+    "correctAnswer": 3,
+    "hint": "In 1871, journalist Henry Morton Stanley famously found him at Ujiji on Lake Tanganyika.",
+    "explanation": "Scottish physician and missionary David Livingstone explored the Zambezi basin and became the first European to view Mosi-oa-Tunya (Victoria Falls) in 1855.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS089",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Which 1884–1885 international conference established European rules for the colonial partition of Africa?",
+    "options": [
+      "The Berlin Conference",
+      "The Congress of Vienna",
+      "The Algeciras Conference",
+      "The Bandung Conference"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was convened by German Chancellor Otto von Bismarck.",
+    "explanation": "Held from November 1884 to February 1885 with no African representation, the Berlin Conference formalized European colonial claims across Africa.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS090",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Which 1955 Asian-African conference laid the groundwork for the Non-Aligned Movement?",
+    "options": [
+      "The Yalta Conference",
+      "The Potsdam Conference",
+      "The Bandung Conference",
+      "The San Francisco Conference"
+    ],
+    "correctAnswer": 2,
+    "hint": "It was held in Indonesia and brought together 29 Asian and African nations.",
+    "explanation": "Held in April 1955 in Bandung, Indonesia, with leaders such as Nehru, Nasser, Zhou Enlai, and Sukarno, it championed decolonization and peaceful coexistence.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ID"
+  },
+  {
+    "id": "HIS091",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Which series of treaties signed in 1648 ended the Thirty Years' War and established the principle of state sovereignty?",
+    "options": [
+      "The Peace of Augsburg",
+      "The Peace of Westphalia",
+      "The Treaty of the Pyrenees",
+      "The Treaties of Nijmegen"
+    ],
+    "correctAnswer": 1,
+    "hint": "The treaties were signed in the German cities of Münster and Osnabrück.",
+    "explanation": "The Peace of Westphalia (October 1648) ended both the Thirty Years' War and the Eighty Years' War, laying foundations for the modern system of sovereign states.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "NL"
+  },
+  {
+    "id": "HIS092",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "In what year did France permanently abolish slavery in its colonies through the decree championed by Victor Schœlcher?",
+    "options": [
+      "1794",
+      "1815",
+      "1833",
+      "1848"
+    ],
+    "correctAnswer": 3,
+    "hint": "The decree was signed on April 27 by the Provisional Government of the Second Republic.",
+    "explanation": "Following an earlier 1794 abolition reversed by Napoleon in 1802, the decree of April 27, 1848 permanently abolished slavery in French colonies.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS093",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Which 19th-century British mathematician wrote the first published algorithm intended for Charles Babbage's Analytical Engine?",
+    "options": [
+      "Ada Lovelace",
+      "Sophie Germain",
+      "Emmy Noether",
+      "Mary Somerville"
+    ],
+    "correctAnswer": 0,
+    "hint": "She was the daughter of the British poet Lord Byron.",
+    "explanation": "In her 1843 notes on Babbage's Analytical Engine, Ada Lovelace published an algorithm for computing Bernoulli numbers and envisioned general-purpose computing.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS094",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Which 9th-century Persian mathematician working in Baghdad gave rise to the words 'algebra' and 'algorithm'?",
+    "options": [
+      "Omar Khayyam",
+      "Al-Biruni",
+      "Al-Khwarizmi",
+      "Ibn al-Haytham"
+    ],
+    "correctAnswer": 2,
+    "hint": "His foundational treatise is titled 'Kitab al-Jabr wal-Muqabala'.",
+    "explanation": "Muhammad ibn Musa al-Khwarizmi (c. 780–850) systematized equation solving in his treatise on algebra and helped spread the Hindu–Arabic numeral system.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "UZ"
+  },
+  {
+    "id": "HIS095",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Which revolutionary leader spearheaded the Saint-Domingue slave revolt that paved the way for Haiti's independence in 1804?",
+    "options": [
+      "Henri Christophe",
+      "Toussaint Louverture",
+      "Alexandre Pétion",
+      "Vicente Guerrero"
+    ],
+    "correctAnswer": 1,
+    "hint": "Captured by Napoleon's forces in 1802, he died imprisoned at Fort de Joux in France.",
+    "explanation": "Toussaint Louverture turned the 1791 uprising into a disciplined army, paving the way for Haiti to become the first independent Black republic.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "HT"
+  },
+  {
+    "id": "HIS096",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "Which iconic Malian landmark is the largest mud-brick (adobe) building in the world?",
+    "options": [
+      "The Sankore Mosque",
+      "The Larabanga Mosque",
+      "The Palace of Sikasso",
+      "The Great Mosque of Djenné"
+    ],
+    "correctAnswer": 3,
+    "hint": "Each year, the community gathers for the Crépissage festival to replaster its clay walls.",
+    "explanation": "Rebuilt in 1907 in the Sudano-Sahelian style on the site of a 13th-century mosque, the Great Mosque of Djenné is a UNESCO World Heritage Site.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ML"
+  },
+  {
+    "id": "HIS097",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "Which pre-Inca Andean civilization created giant animal and geometric geoglyphs in the desert of southern Peru?",
+    "options": [
+      "The Nazca",
+      "The Moche",
+      "The Chimú",
+      "The Chavín"
+    ],
+    "correctAnswer": 0,
+    "hint": "These huge figures, such as the hummingbird and spider, are best viewed from the air.",
+    "explanation": "Between roughly 500 BC and 500 AD, the Nazca culture removed dark surface pebbles to expose lighter desert soil, forming hundreds of vast geoglyphs.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS098",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Which 18th-century English clockmaker solved the problem of determining longitude at sea by inventing the marine chronometer?",
+    "options": [
+      "Christiaan Huygens",
+      "Robert Hooke",
+      "John Harrison",
+      "Edmond Halley"
+    ],
+    "correctAnswer": 2,
+    "hint": "His famous H4 timekeeper, completed in 1759, resembled a large pocket watch.",
+    "explanation": "After decades of work, self-taught carpenter and clockmaker John Harrison created the H4 marine chronometer, enabling accurate longitude calculation at sea.",
+    "source": "Royal Museums Greenwich",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS099",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "At which American research facility was the first transistor invented in December 1947 by Bardeen, Brattain, and Shockley?",
+    "options": [
+      "MIT Radiation Laboratory",
+      "Bell Labs",
+      "Xerox PARC",
+      "Los Alamos Laboratory"
+    ],
+    "correctAnswer": 1,
+    "hint": "This New Jersey research center belonged to the telecommunications giant AT&T.",
+    "explanation": "Invented in December 1947 at Bell Labs in Murray Hill, New Jersey, the transistor revolutionized modern electronics and earned its inventors the 1956 Nobel Prize in Physics.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS100",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Which German physicist discovered X-rays in November 1895 and won the very first Nobel Prize in Physics in 1901?",
+    "options": [
+      "Max Planck",
+      "Heinrich Hertz",
+      "Otto Hahn",
+      "Wilhelm Röntgen"
+    ],
+    "correctAnswer": 3,
+    "hint": "He produced the famous first X-ray image of his wife Bertha's hand.",
+    "explanation": "In November 1895 in Würzburg, Wilhelm Conrad Röntgen discovered unknown rays capable of passing through soft tissue, founding diagnostic medical imaging.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "DE"
+  }
+]

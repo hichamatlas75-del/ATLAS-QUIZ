@@ -1,0 +1,1901 @@
+[
+  {
+    "id": "CUL001",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Quel écrivain français est l'auteur du célèbre roman « Les Misérables », publié en 1862 ?",
+    "options": [
+      "Alexandre Dumas",
+      "Honoré de Balzac",
+      "Victor Hugo",
+      "Émile Zola"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a également écrit « Notre-Dame de Paris ».",
+    "explanation": "Publié en 1862, « Les Misérables » est le chef-d'œuvre de Victor Hugo, qui suit notamment le destin de Jean Valjean dans la France du XIXe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL002",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Quel dramaturge anglais a écrit les tragédies « Hamlet », « Macbeth » et « Roméo et Juliette » ?",
+    "options": [
+      "William Shakespeare",
+      "Christopher Marlowe",
+      "Charles Dickens",
+      "Oscar Wilde"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est né à Stratford-upon-Avon en 1564.",
+    "explanation": "William Shakespeare (1564–1616), surnommé le Barde d'Avon, est considéré comme l'un des plus grands dramaturges de la littérature mondiale.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL003",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Quel romancier espagnol a créé le personnage de Don Quichotte de la Manche ?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Federico García Lorca",
+      "Calderón de la Barca"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son roman, publié en 1605 et 1615, est souvent considéré comme le premier roman moderne.",
+    "explanation": "Miguel de Cervantes publia les deux parties de « Don Quichotte » en 1605 et 1615, œuvre fondatrice du roman moderne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL004",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Quel écrivain et aviateur français a écrit et illustré le conte philosophique « Le Petit Prince » en 1943 ?",
+    "options": [
+      "Jules Verne",
+      "Albert Camus",
+      "Marcel Pagnol",
+      "Antoine de Saint-Exupéry"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a disparu en mer lors d'une mission de reconnaissance aérienne en juillet 1944.",
+    "explanation": "Publié pour la première fois à New York en 1943, « Le Petit Prince » d'Antoine de Saint-Exupéry est l'un des livres les plus traduits au monde.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL005",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Quel écrivain égyptien est devenu en 1988 le premier auteur de langue arabe à recevoir le prix Nobel de littérature ?",
+    "options": [
+      "Naguib Mahfouz",
+      "Taha Hussein",
+      "Tawfiq al-Hakim",
+      "Mahmoud Darwich"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est notamment célèbre pour sa « Trilogie du Caire ».",
+    "explanation": "Naguib Mahfouz (1911–2006) reçut le prix Nobel de littérature en 1988 pour une œuvre romanesque qui dépeint avec finesse la société égyptienne contemporaine.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL006",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "À quel poète grec antique attribue-t-on les deux grandes épopées « L'Iliade » et « L'Odyssée » ?",
+    "options": [
+      "Hésiode",
+      "Sophocle",
+      "Homère",
+      "Euripide"
+    ],
+    "correctAnswer": 2,
+    "hint": "La tradition le représente souvent comme un aède aveugle.",
+    "explanation": "Composées vers le VIIIe siècle av. J.-C., « L'Iliade » et « L'Odyssée » sont attribuées à Homère et constituent les piliers de la littérature grecque antique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "CUL007",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Quel maître de la Renaissance italienne a peint « La Joconde » (Mona Lisa), exposée au musée du Louvre ?",
+    "options": [
+      "Michel-Ange",
+      "Léonard de Vinci",
+      "Raphaël",
+      "Sandro Botticelli"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a également peint « La Cène » à Milan.",
+    "explanation": "Peinte au début du XVIe siècle par Léonard de Vinci, « La Joconde » est célèbre pour son sourire énigmatique et sa technique du sfumato.",
+    "source": "Louvre Museum",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL008",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Quel peintre néerlandais a réalisé « La Nuit étoilée » en 1889 à Saint-Rémy-de-Provence ?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Piet Mondrian",
+      "Vincent van Gogh"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est aussi célèbre pour sa série des « Tournesols ».",
+    "explanation": "Peinte en juin 1889 lors de son séjour à Saint-Rémy-de-Provence, « La Nuit étoilée » de Vincent van Gogh est conservée au MoMA de New York.",
+    "source": "MoMA",
+    "language": "fr",
+    "countryTag": "NL"
+  },
+  {
+    "id": "CUL009",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Quel artiste espagnol a peint la toile monumentale « Guernica » en 1937 pour dénoncer le bombardement de cette ville basque ?",
+    "options": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco de Goya"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est l'un des cofondateurs du cubisme avec Georges Braque.",
+    "explanation": "Réalisée en noir, blanc et gris pour le pavillon espagnol de l'Exposition universelle de 1937, « Guernica » de Pablo Picasso est un symbole universel contre la guerre.",
+    "source": "Museo Reina Sofía",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL010",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Quel tableau de Claude Monet, peint en 1872 au Havre, a donné son nom au mouvement impressionniste ?",
+    "options": [
+      "Les Nymphéas",
+      "Le Déjeuner sur l'herbe",
+      "Impression, soleil levant",
+      "Le Bal du moulin de la Galette"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il représente le port du Havre dans la brume matinale avec un soleil orangé.",
+    "explanation": "Exposé en 1874, « Impression, soleil levant » de Claude Monet inspira au critique Louis Leroy le terme d'« impressionnisme ».",
+    "source": "Musée Marmottan Monet",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL011",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Quel peintre expressionniste norvégien est l'auteur de la célèbre œuvre « Le Cri » (1893) ?",
+    "options": [
+      "Gustav Klimt",
+      "Edvard Munch",
+      "Egon Schiele",
+      "Wassily Kandinsky"
+    ],
+    "correctAnswer": 1,
+    "hint": "On y voit une silhouette angoissée sur un pont sous un ciel rouge orangé.",
+    "explanation": "Edvard Munch réalisa plusieurs versions du « Cri » à partir de 1893, icône de l'angoisse existentielle dans l'art moderne.",
+    "source": "National Museum of Norway",
+    "language": "fr",
+    "countryTag": "NO"
+  },
+  {
+    "id": "CUL012",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Quel compositeur allemand a composé la Symphonie n° 9, dont le final « L'Ode à la joie » est l'hymne européen, alors qu'il était devenu sourd ?",
+    "options": [
+      "Jean-Sébastien Bach",
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms",
+      "Ludwig van Beethoven"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cette symphonie a été créée à Vienne en 1824.",
+    "explanation": "Complètement sourd lors de sa création en mai 1824, Ludwig van Beethoven révolutionna la forme symphonique en introduisant un chœur et des solistes vocaux dans la Neuvième Symphonie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL013",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Quel enfant prodige né à Salzbourg en 1756 a composé « La Flûte enchantée » et « Les Noces de Figaro » ?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Joseph Haydn",
+      "Antonio Vivaldi"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a composé plus de 600 œuvres avant de mourir à seulement 35 ans.",
+    "explanation": "Wolfgang Amadeus Mozart (1756–1791) est l'une des figures majeures du classicisme viennois, ayant excellé dans l'opéra, la symphonie et le concerto.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "AT"
+  },
+  {
+    "id": "CUL014",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Quel compositeur baroque vénitien est l'auteur des quatre célèbres concertos pour violon intitulés « Les Quatre Saisons » ?",
+    "options": [
+      "Claudio Monteverdi",
+      "Gioachino Rossini",
+      "Antonio Vivaldi",
+      "Giuseppe Verdi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il était surnommé « le Prêtre roux ».",
+    "explanation": "Publiées en 1725 dans le recueil Il cimento dell'armonia e dell'inventione, « Les Quatre Saisons » d'Antonio Vivaldi comptent parmi les œuvres les plus populaires du répertoire baroque.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL015",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Quelle chanteuse égyptienne légendaire, surnommée « l'Astre d'Orient » (Kawkab al-Sharq), est célèbre pour « Inta Omri » et « Al-Atlal » ?",
+    "options": [
+      "Fairuz",
+      "Oum Kalthoum",
+      "Asmahan",
+      "Warda al-Jazairia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses concerts radiodiffusés du premier jeudi du mois paralysaient les rues du monde arabe.",
+    "explanation": "Oum Kalthoum (morte en 1975) est considérée comme l'une des plus grandes voix de la musique arabe du XXe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL016",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "De quelle ville anglaise est originaire le célèbre groupe de rock The Beatles ?",
+    "options": [
+      "Manchester",
+      "Londres",
+      "Birmingham",
+      "Liverpool"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ils ont fait leurs débuts au Cavern Club au début des années 1960.",
+    "explanation": "Formé à Liverpool en 1960 autour de John Lennon, Paul McCartney, George Harrison et Ringo Starr, The Beatles est le groupe le plus influent de l'histoire du rock.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL017",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Quels deux frères français ont organisé à Paris, en décembre 1895, la première projection publique payante du Cinématographe ?",
+    "options": [
+      "Auguste et Louis Lumière",
+      "Émile et Charles Pathé",
+      "Georges et Gaston Méliès",
+      "Jean et Luc Dardenne"
+    ],
+    "correctAnswer": 0,
+    "hint": "L'un de leurs premiers films montrait la sortie de leurs usines à Lyon.",
+    "explanation": "Le 28 décembre 1895, au Salon indien du Grand Café à Paris, Auguste et Louis Lumière inaugurèrent le cinéma comme spectacle public.",
+    "source": "Institut Lumière",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL018",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Quelle est la récompense suprême décernée chaque année au Festival de Cannes depuis 1955 ?",
+    "options": [
+      "Le Lion d'or",
+      "L'Ours d'or",
+      "La Palme d'or",
+      "Le Léopard d'or"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle reprend le symbole végétal présent sur les armoiries de la ville de Cannes.",
+    "explanation": "Créée en 1955 pour remplacer le Grand Prix, la Palme d'or est l'une des distinctions les plus prestigieuses du cinéma mondial.",
+    "source": "Festival de Cannes",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL019",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Quel acteur et réalisateur britannique du cinéma muet a créé le personnage emblématique de Charlot ?",
+    "options": [
+      "Buster Keaton",
+      "Charlie Chaplin",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il portait un chapeau melon, une petite moustache et une canne en bambou.",
+    "explanation": "Charlie Chaplin (1889–1977) a marqué l'histoire du cinéma avec « Le Kid », « Les Temps modernes » et « Le Dictateur ».",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL020",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Quel studio d'animation japonais cofondé par Hayao Miyazaki a produit « Le Voyage de Chihiro » et « Mon voisin Totoro » ?",
+    "options": [
+      "Toei Animation",
+      "Madhouse",
+      "Kyoto Animation",
+      "Studio Ghibli"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom fait référence à un vent chaud du Sahara.",
+    "explanation": "Fondé à Tokyo en 1985 par Hayao Miyazaki, Isao Takahata et Toshio Suzuki, le Studio Ghibli a remporté l'Oscar du meilleur film d'animation en 2003 pour « Le Voyage de Chihiro ».",
+    "source": "Academy Awards",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL021",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Dans quelle ville californienne se déroule chaque année la cérémonie des Oscars (Academy Awards) ?",
+    "options": [
+      "Los Angeles",
+      "San Francisco",
+      "San Diego",
+      "Sacramento"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a lieu au Dolby Theatre, dans le quartier d'Hollywood.",
+    "explanation": "Organisée par l'Academy of Motion Picture Arts and Sciences depuis 1929, la cérémonie des Oscars se tient à Los Angeles.",
+    "source": "Academy Awards",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL022",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Pour quelle occasion la tour Eiffel a-t-elle été construite à Paris et inaugurée en 1889 ?",
+    "options": [
+      "Les Jeux olympiques de Paris",
+      "Le bicentenaire de Versailles",
+      "L'Exposition universelle de 1889",
+      "L'inauguration du métro parisien"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette manifestation célébrait le centenaire de la Révolution française.",
+    "explanation": "Conçue par l'entreprise de Gustave Eiffel, la tour de 300 mètres servit d'arche d'entrée monumentale à l'Exposition universelle de Paris de 1889.",
+    "source": "Société d'Exploitation de la Tour Eiffel",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL023",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Quel architecte catalan a conçu la basilique de la Sagrada Família à Barcelone ?",
+    "options": [
+      "Santiago Calatrava",
+      "Antoni Gaudí",
+      "Ricardo Bofill",
+      "Rafael Moneo"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est la figure emblématique du modernisme catalan et a aussi dessiné le parc Güell.",
+    "explanation": "Antoni Gaudí (1852–1926) consacra les dernières décennies de sa vie à la Sagrada Família, dont la construction commencée en 1882 se poursuit encore.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL024",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Dans quelle ville australienne se dresse le célèbre Opéra aux toits en forme de voiles blanches, inauguré en 1973 ?",
+    "options": [
+      "Melbourne",
+      "Canberra",
+      "Brisbane",
+      "Sydney"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il surplombe le port de cette métropole, près du Harbour Bridge.",
+    "explanation": "Conçu par l'architecte danois Jørn Utzon et inauguré en 1973, l'Opéra de Sydney est l'un des chefs-d'œuvre de l'architecture du XXe siècle.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "AU"
+  },
+  {
+    "id": "CUL025",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Dans quelle ville marocaine se trouve la mosquée Hassan II, dotée de l'un des plus hauts minarets du monde ?",
+    "options": [
+      "Casablanca",
+      "Rabat",
+      "Tanger",
+      "Agadir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a été construite en partie sur l'océan Atlantique et inaugurée en 1993.",
+    "explanation": "Inaugurée en 1993 sur le littoral atlantique de Casablanca, la mosquée Hassan II est dotée d'un minaret haut de 210 mètres.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL026",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Quel célèbre amphithéâtre romain du Ier siècle, situé au cœur de Rome, pouvait accueillir environ 50 000 spectateurs ?",
+    "options": [
+      "Le Panthéon",
+      "Le Cirque Maxime",
+      "Le Colisée",
+      "Les thermes de Caracalla"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom antique officiel était l'amphithéâtre Flavien.",
+    "explanation": "Inauguré en 80 apr. J.-C. sous l'empereur Titus, le Colisée est le plus grand amphithéâtre jamais construit dans l'Empire romain.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL027",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Quel inventeur français a pris la plus ancienne photographie permanente connue (« Point de vue du Gras ») vers 1826–1827 ?",
+    "options": [
+      "Nadar",
+      "Nicéphore Niépce",
+      "Henri Cartier-Bresson",
+      "Robert Doisneau"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a ensuite collaboré avec Louis Daguerre.",
+    "explanation": "Joseph Nicéphore Niépce réalisa vers 1826–1827 la première héliographie durable sur plaque d'étain recouverte de bitume de Judée.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL028",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Quel procédé photographique sur plaque métallique argentée a été présenté au public en 1839 par Louis Daguerre ?",
+    "options": [
+      "Le calotype",
+      "Le polaroïd",
+      "Le cyanotype",
+      "Le daguerréotype"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom dérive directement de celui de son inventeur.",
+    "explanation": "Annoncé officiellement à Paris en 1839, le daguerréotype fut le premier procédé photographique largement commercialisé au monde.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL029",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Quelle entreprise fondée par George Eastman en 1888 a popularisé la photographie grand public avec le slogan « Vous appuyez sur le bouton, nous faisons le reste » ?",
+    "options": [
+      "Kodak",
+      "Leica",
+      "Nikon",
+      "Canon"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a lancé le célèbre appareil à pellicule en rouleau.",
+    "explanation": "En 1888, George Eastman lança l'appareil Kodak préchargé d'une pellicule souple, rendant la photographie accessible au grand public.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL030",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "En photographie, quel terme désigne l'appareil optique qui contrôle la quantité de lumière entrant par l'objectif en ouvrant ou fermant des lamelles ?",
+    "options": [
+      "Le viseur",
+      "Le trépied",
+      "Le diaphragme",
+      "Le flash"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son ouverture est exprimée par des valeurs comme f/2.8 ou f/16.",
+    "explanation": "Le diaphragme régule le diamètre d'ouverture de l'objectif, influençant à la fois l'exposition et la profondeur de champ.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "CUL031",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Quel sculpteur et peintre de la Renaissance a taillé la statue monumentale en marbre de « David » à Florence entre 1501 et 1504 ?",
+    "options": [
+      "Donatello",
+      "Michel-Ange",
+      "Le Bernin",
+      "Benvenuto Cellini"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a aussi peint le plafond de la chapelle Sixtine au Vatican.",
+    "explanation": "Haute de plus de 5 mètres, la statue de David sculptée par Michel-Ange dans un seul bloc de marbre de Carrare est conservée à la Galleria dell'Accademia de Florence.",
+    "source": "Galleria dell'Accademia",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL032",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on l'art traditionnel japonais du pliage du papier ?",
+    "options": [
+      "Ikebana",
+      "Kintsugi",
+      "Kabuki",
+      "Origami"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom vient des mots japonais « oru » (plier) et « kami » (papier).",
+    "explanation": "L'origami transforme une feuille de papier plane en figures géométriques ou animales, comme la célèbre grue, uniquement par pliage.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL033",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Quel sculpteur français est l'auteur de la célèbre statue en bronze « Le Penseur » ?",
+    "options": [
+      "Auguste Rodin",
+      "Camille Claudel",
+      "Constantin Brâncuși",
+      "Alberto Giacometti"
+    ],
+    "correctAnswer": 0,
+    "hint": "La figure devait initialement surplomber « La Porte de l'Enfer ».",
+    "explanation": "Conçu par Auguste Rodin dès 1880 pour « La Porte de l'Enfer », « Le Penseur » est devenu l'une des sculptures les plus célèbres au monde.",
+    "source": "Musée Rodin",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL034",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on l'art traditionnel marocain de la mosaïque composée de carreaux de terre cuite émaillée taillés à la main ?",
+    "options": [
+      "Le tadelakt",
+      "L'azulejo",
+      "Le zellige",
+      "La fresque"
+    ],
+    "correctAnswer": 2,
+    "hint": "On le retrouve abondamment sur les fontaines, les patios et les mosquées de Fès et Marrakech.",
+    "explanation": "Le zellige est un savoir-faire artisanal emblématique du Maroc et du Maghreb, formé de pièces géométriques d'argile émaillée assemblées avec précision.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL035",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Quel célèbre ballet composé par Piotr Ilitch Tchaïkovski met en scène la princesse Odette transformée en oiseau blanc ?",
+    "options": [
+      "Casse-Noisette",
+      "Le Lac des cygnes",
+      "La Belle au bois dormant",
+      "Giselle"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a été créé au théâtre Bolchoï de Moscou en 1877.",
+    "explanation": "Composé par Tchaïkovski en 1875–1876, « Le Lac des cygnes » est l'un des ballets les plus joués du répertoire classique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL036",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Quelle peintre mexicaine du XXe siècle est célèbre pour ses autoportraits intenses et sa maison bleue (« La Casa Azul ») à Mexico ?",
+    "options": [
+      "Remedios Varo",
+      "Tamara de Lempicka",
+      "Georgia O'Keeffe",
+      "Frida Kahlo"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle a été mariée au muraliste Diego Rivera.",
+    "explanation": "Frida Kahlo (1907–1954) a puisé dans la culture populaire mexicaine et sa propre histoire personnelle pour créer une œuvre devenue universelle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MX"
+  },
+  {
+    "id": "CUL037",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Quel créateur américain a fondé les studios qui ont produit le premier long-métrage d'animation en couleurs, « Blanche-Neige et les Sept Nains » (1937) ?",
+    "options": [
+      "Walt Disney",
+      "Chuck Jones",
+      "Tex Avery",
+      "Jim Henson"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est aussi le cocréateur de Mickey Mouse.",
+    "explanation": "Sorti en 1937, « Blanche-Neige et les Sept Nains » des studios Walt Disney a marqué un tournant majeur dans l'histoire du cinéma d'animation.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL038",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Quelle couturière française a révolutionné la mode du XXe siècle avec la « petite robe noire » et le parfum N° 5 ?",
+    "options": [
+      "Elsa Schiaparelli",
+      "Jeanne Lanvin",
+      "Coco Chanel",
+      "Madeleine Vionnet"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son prénom de naissance était Gabrielle.",
+    "explanation": "Gabrielle « Coco » Chanel (1883–1971) a libéré la silhouette féminine des corsets rigides et imposé une élégance moderne et épurée.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL039",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Quelle chanteuse française surnommée « la Môme » a immortalisé « La Vie en rose » et « Non, je ne regrette rien » ?",
+    "options": [
+      "Dalida",
+      "Édith Piaf",
+      "Barbara",
+      "Juliette Gréco"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom de scène évoque le moineau en argot parisien.",
+    "explanation": "Édith Piaf (1915–1963) demeure l'une des voix les plus emblématiques de la chanson française à travers le monde.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL040",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Quel musicien jamaïcain a fait connaître le reggae dans le monde entier avec des titres comme « No Woman, No Cry » et « One Love » ?",
+    "options": [
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Bunny Wailer",
+      "Bob Marley"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il était le leader du groupe The Wailers.",
+    "explanation": "Bob Marley (1945–1981) a hissé le reggae jamaïcain au rang de phénomène musical et culturel mondial.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JM"
+  },
+  {
+    "id": "CUL041",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quel écrivain colombien, prix Nobel de littérature 1982, a écrit « Cent ans de solitude », situé dans le village imaginaire de Macondo ?",
+    "options": [
+      "Gabriel García Márquez",
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Julio Cortázar"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est l'une des figures majeures du réalisme magique latino-américain.",
+    "explanation": "Publié en 1967, « Cent ans de solitude » de Gabriel García Márquez retrace la saga de la famille Buendía sur sept générations.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "CO"
+  },
+  {
+    "id": "CUL042",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quel écrivain russe a écrit le roman « Crime et Châtiment » (1866), centré sur le tourment moral de Raskolnikov ?",
+    "options": [
+      "Léon Tolstoï",
+      "Anton Tchekhov",
+      "Fiodor Dostoïevski",
+      "Ivan Tourgueniev"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est aussi l'auteur des « Frères Karamazov ».",
+    "explanation": "Publié en 1866, « Crime et Châtiment » de Fiodor Dostoïevski est un monument du roman psychologique et philosophique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL043",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quel auteur britannique a publié en 1949 le roman dystopique « 1984 », où figure la figure de « Big Brother » ?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H. G. Wells"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est également l'auteur de « La Ferme des animaux ».",
+    "explanation": "Publié en juin 1949, « 1984 » de George Orwell (Eric Arthur Blair) explore la surveillance de masse, la propagande et le totalitarisme.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL044",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quel poète florentin du XIVe siècle a écrit « La Divine Comédie », voyage allégorique à travers l'Enfer, le Purgatoire et le Paradis ?",
+    "options": [
+      "Pétrarque",
+      "Boccace",
+      "Le Tasse",
+      "Dante Alighieri"
+    ],
+    "correctAnswer": 3,
+    "hint": "Dans le poème, le poète romain Virgile lui sert de guide en Enfer et au Purgatoire.",
+    "explanation": "Achevée vers 1320 en dialecte toscan, « La Divine Comédie » de Dante Alighieri a joué un rôle fondateur dans la formation de la langue italienne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL045",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quel écrivain marocain a remporté le prix Goncourt en 1987 pour son roman « La Nuit sacrée » ?",
+    "options": [
+      "Tahar Ben Jelloun",
+      "Driss Chraïbi",
+      "Abdellatif Laâbi",
+      "Mohamed Choukri"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce roman prolonge l'histoire commencée dans « L'Enfant de sable ».",
+    "explanation": "Né à Fès en 1944, Tahar Ben Jelloun est devenu en 1987 le premier écrivain maghrébin lauréat du prix Goncourt avec « La Nuit sacrée ».",
+    "source": "Académie Goncourt",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL046",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Quelle dame de cour japonaise du XIe siècle a écrit « Le Dit du Genji », souvent considéré comme l'un des premiers romans de l'histoire ?",
+    "options": [
+      "Sei Shōnagon",
+      "Ono no Komachi",
+      "Murasaki Shikibu",
+      "Izumi Shikibu"
+    ],
+    "correctAnswer": 2,
+    "hint": "L'œuvre dépeint la vie raffinée de la cour impériale de l'époque de Heian.",
+    "explanation": "Rédigé au début du XIe siècle par Murasaki Shikibu, « Le Dit du Genji » est un chef-d'œuvre fondateur de la littérature japonaise classique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL047",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Quel maître néerlandais du XVIIe siècle a peint « La Jeune Fille à la perle », conservée au Mauritshuis de La Haye ?",
+    "options": [
+      "Frans Hals",
+      "Johannes Vermeer",
+      "Jan Steen",
+      "Pieter Brueghel l'Ancien"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il était originaire de Delft et excellait dans les scènes d'intérieur baignées de lumière.",
+    "explanation": "Peint vers 1665 par Johannes Vermeer, ce portrait (tronie) est célèbre pour son jeu de lumière subtil et le regard tourné vers le spectateur.",
+    "source": "Mauritshuis",
+    "language": "fr",
+    "countryTag": "NL"
+  },
+  {
+    "id": "CUL048",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Quel maître japonais de l'estampe ukiyo-e a créé « La Grande Vague de Kanagawa » vers 1831 ?",
+    "options": [
+      "Utagawa Hiroshige",
+      "Kitagawa Utamaro",
+      "Tōshūsai Sharaku",
+      "Katsushika Hokusai"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cette gravure sur bois appartient à la série des « Trente-six vues du mont Fuji ».",
+    "explanation": "Réalisée vers 1831 par Katsushika Hokusai, « La Grande Vague de Kanagawa » est l'estampe japonaise la plus célèbre au monde et a profondément influencé l'art occidental.",
+    "source": "Metropolitan Museum of Art",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL049",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Quel peintre baroque espagnol a peint « Les Ménines » en 1656, chef-d'œuvre conservé au musée du Prado à Madrid ?",
+    "options": [
+      "Diego Vélasquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo",
+      "Francisco de Zurbarán"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le peintre s'est représenté lui-même devant son chevalet aux côtés de l'infante Marguerite-Thérèse.",
+    "explanation": "Peint en 1656 à la cour de Philippe IV, « Les Ménines » de Diego Vélasquez est célèbre pour son jeu complexe de perspectives, de regards et de miroir.",
+    "source": "Museo del Prado",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL050",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Quel peintre surréaliste catalan est l'auteur de « La Persistance de la mémoire » (1931), célèbre pour ses montres molles ?",
+    "options": [
+      "René Magritte",
+      "Max Ernst",
+      "Salvador Dalí",
+      "Yves Tanguy"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il était également connu pour ses longues moustaches effilées.",
+    "explanation": "Peinte en 1931, « La Persistance de la mémoire » de Salvador Dalí explore l'élasticité du temps et du rêve, thème central du surréalisme.",
+    "source": "MoMA",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL051",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Quel compositeur français est l'auteur du célèbre « Boléro », créé à l'Opéra de Paris en 1928 ?",
+    "options": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Hector Berlioz",
+      "Camille Saint-Saëns"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette œuvre repose sur un thème unique répété en un long crescendo orchestral.",
+    "explanation": "Commandé par la danseuse Ida Rubinstein et créé en novembre 1928, le « Boléro » est l'œuvre la plus connue de Maurice Ravel.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL052",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Quel trompettiste américain a enregistré en 1959 « Kind of Blue », considéré comme l'album de jazz le plus vendu de l'histoire ?",
+    "options": [
+      "Louis Armstrong",
+      "Dizzy Gillespie",
+      "Chet Baker",
+      "Miles Davis"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il était entouré de John Coltrane, Bill Evans et Cannonball Adderley sur cet album.",
+    "explanation": "Enregistré en 1959, « Kind of Blue » de Miles Davis est un jalon majeur du jazz modal et l'un des albums les plus influents du XXe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL053",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Quel compositeur italien a écrit l'opéra « Aida », créé au Caire en 1871 ?",
+    "options": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Gaetano Donizetti",
+      "Vincenzo Bellini"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est aussi l'auteur de « La Traviata » et de « Rigoletto ».",
+    "explanation": "Commandé par le khédive d'Égypte Ismaïl Pacha, « Aida » de Giuseppe Verdi fut créé à l'Opéra khédival du Caire le 24 décembre 1871.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL054",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Quelle musique spirituelle et populaire marocaine, inscrite au patrimoine immatériel de l'UNESCO en 2019, est associée au guembri et aux qraqebs ?",
+    "options": [
+      "Le malhoun",
+      "L'ahwach",
+      "La musique gnaoua",
+      "La aïta"
+    ],
+    "correctAnswer": 2,
+    "hint": "Un célèbre festival international lui est consacré chaque année à Essaouira.",
+    "explanation": "Enracinée dans les échanges culturels subsahariens et maghrébins, la culture gnaoua mêle poésie, musique au guembri et percussions métalliques (qraqebs).",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL055",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Quel réalisateur américain a réalisé et interprété « Citizen Kane » en 1941, à seulement 25 ans ?",
+    "options": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "John Ford",
+      "Billy Wilder"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le film débute par le mot mystérieux « Rosebud ».",
+    "explanation": "Sorti en 1941, « Citizen Kane » d'Orson Welles a révolutionné le langage cinématographique par sa profondeur de champ, son montage et sa narration non linéaire.",
+    "source": "American Film Institute",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL056",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Quel film sud-coréen réalisé par Bong Joon-ho est devenu en 2020 le premier film en langue non anglaise à remporter l'Oscar du meilleur film ?",
+    "options": [
+      "Oldboy",
+      "Memories of Murder",
+      "Minari",
+      "Parasite"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il avait déjà remporté la Palme d'or à Cannes en 2019.",
+    "explanation": "Lors de la 92e cérémonie des Oscars en février 2020, « Parasite » de Bong Joon-ho a remporté quatre statuettes, dont celle du meilleur film.",
+    "source": "Academy Awards",
+    "language": "fr",
+    "countryTag": "KR"
+  },
+  {
+    "id": "CUL057",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Quel réalisateur japonais a dirigé les chefs-d'œuvre « Les Sept Samouraïs » (1954) et « Rashōmon » (1950) ?",
+    "options": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Takeshi Kitano"
+    ],
+    "correctAnswer": 0,
+    "hint": "« Les Sept Samouraïs » a directement inspiré le western « Les Sept Mercenaires ».",
+    "explanation": "Akira Kurosawa (1910–1998) est l'un des cinéastes les plus influents de l'histoire du cinéma mondial, ayant révélé le cinéma japonais au public international avec « Rashōmon ».",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL058",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Quel célèbre festival de cinéma, fondé en 1932, est le plus ancien festival cinématographique du monde ?",
+    "options": [
+      "Le Festival de Cannes",
+      "La Berlinale",
+      "La Mostra de Venise",
+      "Le Festival de Locarno"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa récompense suprême est le Lion d'or.",
+    "explanation": "Créée en 1932 dans le cadre de la Biennale de Venise, la Mostra de Venise est le doyen des festivals internationaux de cinéma.",
+    "source": "Venice Biennale",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL059",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Quel architecte sino-américain a conçu la célèbre pyramide de verre du musée du Louvre, inaugurée en 1989 ?",
+    "options": [
+      "Norman Foster",
+      "Ieoh Ming Pei",
+      "Renzo Piano",
+      "Frank Gehry"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a reçu le prix Pritzker d'architecture en 1983.",
+    "explanation": "Commandée par François Mitterrand dans le cadre du projet « Grand Louvre », la pyramide de verre et d'acier d'Ieoh Ming Pei est devenue une icône de Paris.",
+    "source": "Louvre Museum",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL060",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Quel architecte canado-américain a conçu le musée Guggenheim de Bilbao, célèbre pour ses courbes recouvertes de titane ?",
+    "options": [
+      "Rem Koolhaas",
+      "Santiago Calatrava",
+      "Zaha Hadid",
+      "Frank Gehry"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a également dessiné le Walt Disney Concert Hall à Los Angeles.",
+    "explanation": "Inauguré en 1997, le musée Guggenheim de Bilbao conçu par Frank Gehry est devenu l'un des symboles majeurs de l'architecture déconstructiviste.",
+    "source": "Guggenheim Museum Bilbao",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL061",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Quelle architecte irako-britannique est devenue en 2004 la première femme à remporter le prix Pritzker d'architecture ?",
+    "options": [
+      "Zaha Hadid",
+      "Kazuyo Sejima",
+      "Lina Bo Bardi",
+      "Gae Aulenti"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a notamment conçu le Centre Heydar-Aliyev à Bakou et le Grand Théâtre de Rabat.",
+    "explanation": "Surnommée la « reine de la courbe », Zaha Hadid (1950–2016) a profondément marqué l'architecture contemporaine par ses formes fluides et futuristes.",
+    "source": "Pritzker Architecture Prize",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL062",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Quel architecte de la Renaissance a conçu la coupole octogonale monumentale de la cathédrale Santa Maria del Fiore à Florence ?",
+    "options": [
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Filippo Brunelleschi",
+      "Andrea Palladio"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est aussi célèbre pour avoir formulé les principes géométriques de la perspective linéaire.",
+    "explanation": "Achevée en 1436 sans échafaudage de soutènement central, la coupole de Filippo Brunelleschi demeure la plus grande coupole en maçonnerie jamais construite.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL063",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Quel photographe français, cofondateur de l'agence Magnum Photos en 1947, a théorisé la notion d'« instant décisif » ?",
+    "options": [
+      "Robert Capa",
+      "Henri Cartier-Bresson",
+      "Brassaï",
+      "Elliott Erwitt"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il travaillait presque exclusivement avec un appareil Leica 35 mm et un objectif 50 mm.",
+    "explanation": "Henri Cartier-Bresson (1908–2004) est l'un des pionniers du photojournalisme moderne et de la photographie de rue.",
+    "source": "Magnum Photos",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL064",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Quel photographe américain est célèbre pour ses photographies monumentales en noir et blanc du parc national de Yosemite et pour le Zone System ?",
+    "options": [
+      "Edward Weston",
+      "Walker Evans",
+      "Alfred Stieglitz",
+      "Ansel Adams"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a consacré sa vie à la photographie des grands paysages de l'Ouest américain et à la protection de la nature.",
+    "explanation": "Ansel Adams (1902–1984) a développé le Zone System pour maîtriser la gamme des gris en photographie argentique et a immortalisé les parcs nationaux américains.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL065",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Quel photojournaliste américain a pris en 1984 le célèbre portrait « La Fille afghane » (Sharbat Gula) pour la couverture du National Geographic ?",
+    "options": [
+      "Steve McCurry",
+      "Sebastião Salgado",
+      "James Nachtwey",
+      "Martin Parr"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le portrait a été pris dans un camp de réfugiés près de Peshawar, au Pakistan.",
+    "explanation": "Paru en couverture de National Geographic en juin 1985, le portrait de Sharbat Gula par Steve McCurry est devenu l'une des photographies les plus reconnaissables du XXe siècle.",
+    "source": "National Geographic",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL066",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Quelle photographe américaine a immortalisé la Grande Dépression en 1936 avec son célèbre cliché « Mère migrante » ?",
+    "options": [
+      "Diane Arbus",
+      "Vivian Maier",
+      "Dorothea Lange",
+      "Annie Leibovitz"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle travaillait alors pour la Farm Security Administration en Californie.",
+    "explanation": "Prise à Nipomo en Californie en mars 1936, « Mère migrante » de Dorothea Lange (représentant Florence Owens Thompson) est l'image emblématique de la Grande Dépression.",
+    "source": "Library of Congress",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL067",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Quelle école d'art, d'architecture et de design fondée par Walter Gropius à Weimar en 1919 a révolutionné le design moderne ?",
+    "options": [
+      "De Stijl",
+      "Le Bauhaus",
+      "La Sécession viennoise",
+      "L'École de Paris"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle a ensuite déménagé à Dessau avant d'être fermée en 1933.",
+    "explanation": "Fondé en 1919 par Walter Gropius, le Bauhaus a uni beaux-arts, artisanat et production industrielle, façonnant durablement l'architecture et le design contemporains.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL068",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on l'art japonais qui consiste à réparer des céramiques brisées avec de la laque saupoudrée d'or ?",
+    "options": [
+      "Origami",
+      "Bonsaï",
+      "Ukiyo-e",
+      "Kintsugi"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom signifie littéralement « jointure en or ».",
+    "explanation": "Le kintsugi célèbre l'histoire et l'imperfection d'un objet en sublimant ses fissures plutôt qu'en les dissimulant.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL069",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Dans la classification traditionnelle des arts formulée par Ricciotto Canudo en 1911, quel art est surnommé le « septième art » ?",
+    "options": [
+      "Le cinéma",
+      "La photographie",
+      "La bande dessinée",
+      "La musique"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il s'ajoute aux six arts classiques : architecture, sculpture, peinture, musique, littérature et arts de la scène.",
+    "explanation": "Dans son manifeste de 1911, le théoricien italien Ricciotto Canudo qualifia le cinéma de « septième art », synthèse des arts de l'espace et du temps.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL070",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Quel art traditionnel andalou mêlant chant (cante), guitare (toque) et danse (baile) a été inscrit au patrimoine immatériel de l'UNESCO en 2010 ?",
+    "options": [
+      "Le fado",
+      "Le tango",
+      "Le flamenco",
+      "La sardane"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est étroitement associé aux villes de Séville, Grenade et Jerez de la Frontera.",
+    "explanation": "Né en Andalousie de multiples influences culturelles, le flamenco est une expression artistique majeure reconnue par l'UNESCO depuis 2010.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL071",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Quel écrivain et poète libano-américain a publié en 1923 le recueil philosophique mondialement célèbre « Le Prophète » ?",
+    "options": [
+      "Amin Maalouf",
+      "Gibran Khalil Gibran",
+      "Adonis",
+      "Mikhail Naimy"
+    ],
+    "correctAnswer": 1,
+    "hint": "Né à Bcharré au Liban, il a écrit ce livre en anglais à New York.",
+    "explanation": "Publié en 1923, « Le Prophète » de Gibran Khalil Gibran rassemble 26 textes poétiques sur l'amour, le travail et la liberté, traduits en plus de cent langues.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "LB"
+  },
+  {
+    "id": "CUL072",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Quel artiste américain, figure majeure du Pop Art, est célèbre pour ses sérigraphies des boîtes de soupe Campbell et de Marilyn Monroe ?",
+    "options": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Jean-Michel Basquiat",
+      "Andy Warhol"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son atelier new-yorkais était surnommé « The Factory ».",
+    "explanation": "Andy Warhol (1928–1987) a transformé les icônes de la culture de masse et de la publicité en œuvres d'art majeures du XXe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL073",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Quelle soprano gréco-américaine du XXe siècle, surnommée « La Divina », est considérée comme l'une des plus grandes cantatrices d'opéra de l'histoire ?",
+    "options": [
+      "Maria Callas",
+      "Joan Sutherland",
+      "Montserrat Caballé",
+      "Renata Tebaldi"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a triomphé à la Scala de Milan dans les opéras de Bellini, Cherubini et Verdi.",
+    "explanation": "Maria Callas (1923–1977) a révolutionné l'art lyrique par l'intensité dramatique de son jeu scénique et sa technique de bel canto.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "CUL074",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Quel couturier français, né à Oran et très attaché à Marrakech, a popularisé le smoking féminin en 1966 ?",
+    "options": [
+      "Christian Dior",
+      "Hubert de Givenchy",
+      "Yves Saint Laurent",
+      "Pierre Cardin"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a sauvegardé et restauré le célèbre Jardin Majorelle à Marrakech avec Pierre Bergé.",
+    "explanation": "Yves Saint Laurent (1936–2008) a profondément modernisé la garde-robe féminine et nourri son œuvre de son amour pour le Maroc.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL075",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Quel dessinateur belge, de son vrai nom Georges Remi, a créé la célèbre série de bande dessinée « Les Aventures de Tintin » en 1929 ?",
+    "options": [
+      "André Franquin",
+      "Hergé",
+      "Edgar P. Jacobs",
+      "Peyo"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son pseudonyme correspond aux initiales inversées de son nom, R. G.",
+    "explanation": "Maître de la « ligne claire », Hergé (1907–1983) a créé Tintin en 1929 dans Le Petit Vingtième, donnant naissance à 24 albums traduits dans le monde entier.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "BE"
+  },
+  {
+    "id": "CUL076",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Quel roman moderniste de James Joyce, publié en 1922, suit une seule journée de Leopold Bloom à Dublin (le 16 juin 1904) ?",
+    "options": [
+      "Gens de Dublin",
+      "Finnegans Wake",
+      "Portrait de l'artiste en jeune homme",
+      "Ulysse"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son titre renvoie au héros de l'Odyssée d'Homère et le 16 juin est célébré comme le « Bloomsday ».",
+    "explanation": "Publié à Paris en 1922 par Sylvia Beach, « Ulysse » de James Joyce est un sommet du modernisme littéraire et de la technique du monologue intérieur.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IE"
+  },
+  {
+    "id": "CUL077",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Dans la nouvelle « La Métamorphose » (1915) de Franz Kafka, quel est le nom du voyageur de commerce qui se réveille transformé en insecte monstrueux ?",
+    "options": [
+      "Gregor Samsa",
+      "Josef K.",
+      "Karl Rossmann",
+      "Georg Bendemann"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il vit avec ses parents et sa sœur Grete.",
+    "explanation": "Publiée en 1915, « La Métamorphose » raconte la transformation soudaine de Gregor Samsa et explore l'aliénation dans la société moderne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "CZ"
+  },
+  {
+    "id": "CUL078",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Quel est le titre du premier tome de la suite romanesque « À la recherche du temps perdu » de Marcel Proust, paru en 1913 ?",
+    "options": [
+      "À l'ombre des jeunes filles en fleurs",
+      "Le Côté de Guermantes",
+      "Du côté de chez Swann",
+      "Le Temps retrouvé"
+    ],
+    "correctAnswer": 2,
+    "hint": "On y trouve le célèbre épisode de la madeleine trempée dans le thé.",
+    "explanation": "Paru à compte d'auteur chez Grasset en novembre 1913, « Du côté de chez Swann » ouvre les sept volumes d'« À la recherche du temps perdu ».",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL079",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Quel dramaturge et poète nigérian est devenu en 1986 le premier écrivain africain lauréat du prix Nobel de littérature ?",
+    "options": [
+      "Chinua Achebe",
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o",
+      "Ben Okri"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est notamment l'auteur de la pièce « La Mort et l'Écuyer du roi ».",
+    "explanation": "Né en 1934 à Abeokuta, Wole Soyinka a reçu le prix Nobel de littérature en 1986 pour son œuvre théâtrale et poétique ancrée dans la culture yoruba et universelle.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "NG"
+  },
+  {
+    "id": "CUL080",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Quel maître primitif flamand a peint en 1434 « Les Époux Arnolfini », célèbre pour le miroir convexe reflétant le peintre au fond de la pièce ?",
+    "options": [
+      "Rogier van der Weyden",
+      "Hans Memling",
+      "Jérôme Bosch",
+      "Jan van Eyck"
+    ],
+    "correctAnswer": 3,
+    "hint": "On peut lire en latin au-dessus du miroir : « Johannes de Eyck fuit hic 1434 ».",
+    "explanation": "Conservé à la National Gallery de Londres, ce chef-d'œuvre de Jan van Eyck témoigne de sa maîtrise exceptionnelle de la peinture à l'huile et des détails optiques.",
+    "source": "National Gallery (London)",
+    "language": "fr",
+    "countryTag": "BE"
+  },
+  {
+    "id": "CUL081",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Quelle femme peintre baroque italienne du XVIIe siècle est célèbre pour ses tableaux dramatiques inspirés du Caravage, comme « Judith décapitant Holopherne » ?",
+    "options": [
+      "Artemisia Gentileschi",
+      "Sofonisba Anguissola",
+      "Lavinia Fontana",
+      "Élisabeth Vigée Le Brun"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle fut la première femme admise à l'Accademia delle Arti del Disegno de Florence.",
+    "explanation": "Artemisia Gentileschi (1593–v. 1656) s'imposa par sa maîtrise du clair-obscur caravagesque et ses représentations puissantes d'héroïnes bibliques et antiques.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL082",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Quel peintre romantique français a peint « Le Radeau de La Méduse » (1818–1819), inspiré d'un naufrage réel au large de la Mauritanie ?",
+    "options": [
+      "Eugène Delacroix",
+      "Jacques-Louis David",
+      "Théodore Géricault",
+      "Jean-Auguste-Dominique Ingres"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est mort prématurément à 32 ans en 1824.",
+    "explanation": "Exposé au Salon de 1819, « Le Radeau de La Méduse » de Théodore Géricault marqua l'avènement du romantisme en peinture.",
+    "source": "Louvre Museum",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL083",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Quel ballet d'Igor Stravinsky, chorégraphié par Vaslav Nijinski, a provoqué un célèbre scandale lors de sa création à Paris en mai 1913 ?",
+    "options": [
+      "L'Oiseau de feu",
+      "Le Sacre du printemps",
+      "Petrouchka",
+      "Les Noces"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses rythmes dissonants et sa chorégraphie avant-gardiste ont bouleversé le public du théâtre des Champs-Élysées.",
+    "explanation": "Créé le 29 mai 1913 par les Ballets russes, « Le Sacre du printemps » d'Igor Stravinsky est considéré comme l'un des actes fondateurs de la musique moderne du XXe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL084",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Quel compositeur baroque allemand a écrit « Les Variations Goldberg » et « Le Clavier bien tempéré » ?",
+    "options": [
+      "Georg Friedrich Haendel",
+      "Georg Philipp Telemann",
+      "Dietrich Buxtehude",
+      "Jean-Sébastien Bach"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il fut maître de chapelle (Kantor) à l'église Saint-Thomas de Leipzig pendant 27 ans.",
+    "explanation": "Jean-Sébastien Bach (1685–1750) a porté l'art du contrepoint et de la fugue à son sommet dans ses œuvres pour clavier, orchestre et chœur.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL085",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Quel musicien et savant du IXe siècle, venu de Bagdad à Cordoue, est traditionnellement crédité de l'ajout d'une cinquième corde au oud et de la codification de la musique arabo-andalouse ?",
+    "options": [
+      "Ziryab",
+      "Ishaq al-Mawsili",
+      "Al-Kindi",
+      "Al-Farabi"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son surnom signifie « merle noir » en référence à son teint et à la beauté de sa voix.",
+    "explanation": "Abu al-Hasan Ali ibn Nafi, dit Ziryab (v. 789–857), fonda un conservatoire à Cordoue et influença durablement la musique andalouse, la gastronomie et l'élégance de cour.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL086",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Quel pionnier français des effets spéciaux a réalisé en 1902 le célèbre court-métrage de science-fiction « Le Voyage dans la Lune » ?",
+    "options": [
+      "Ferdinand Zecca",
+      "Louis Feuillade",
+      "Georges Méliès",
+      "Abel Gance"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il était illusionniste de formation et dirigeait le théâtre Robert-Houdin à Paris.",
+    "explanation": "Sorti en 1902, « Le Voyage dans la Lune » de Georges Méliès est célèbre pour l'image de l'obus fiché dans l'œil de la Lune et pour ses trucages pionniers.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL087",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Quel réalisateur suédois a signé « Le Septième Sceau » (1957), où un chevalier médiéval joue aux échecs contre la Mort ?",
+    "options": [
+      "Victor Sjöström",
+      "Ingmar Bergman",
+      "Carl Theodor Dreyer",
+      "Roy Andersson"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a aussi réalisé « Les Fraises sauvages » et « Persona ».",
+    "explanation": "Sorti en 1957, « Le Septième Sceau » d'Ingmar Bergman est un chef-d'œuvre du cinéma d'auteur méditant sur la foi, le doute et la mortalité.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "SE"
+  },
+  {
+    "id": "CUL088",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Quel grand réalisateur égyptien a reçu le Prix du 50e anniversaire au Festival de Cannes en 1997 pour l'ensemble de son œuvre, dont « Gare centrale » et « Le Destin » ?",
+    "options": [
+      "Salah Abou Seif",
+      "Henri Barakat",
+      "Shadi Abdel Salam",
+      "Youssef Chahine"
+    ],
+    "correctAnswer": 3,
+    "hint": "Né à Alexandrie en 1926, il a aussi réalisé la trilogie autobiographique « Alexandrie... pourquoi ? ».",
+    "explanation": "Figure tutélaire du cinéma arabe, Youssef Chahine (1926–2008) a mêlé fresques historiques, engagement humaniste et comédie musicale pendant plus de cinquante ans.",
+    "source": "Festival de Cannes",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL089",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Quel architecte brésilien a conçu les principaux édifices civiques modernistes de Brasília, inaugurée en 1960 ?",
+    "options": [
+      "Oscar Niemeyer",
+      "Lúcio Costa",
+      "Paulo Mendes da Rocha",
+      "Roberto Burle Marx"
+    ],
+    "correctAnswer": 0,
+    "hint": "Tandis que Lúcio Costa a dessiné le plan d'urbanisme en forme d'avion, lui a signé la cathédrale et le Congrès national.",
+    "explanation": "Oscar Niemeyer (1907–2012), maître du béton armé aux formes courbes, a donné à Brasília son identité architecturale inscrite à l'UNESCO en 1987.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "CUL090",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Quel architecte américain, pionnier de l'« architecture organique », a conçu la célèbre maison sur la cascade (« Fallingwater ») en Pennsylvanie en 1935 ?",
+    "options": [
+      "Louis Sullivan",
+      "Ludwig Mies van der Rohe",
+      "Frank Lloyd Wright",
+      "Philip Johnson"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a également conçu le musée Guggenheim en spirale à New York.",
+    "explanation": "Construite au-dessus d'une chute d'eau pour la famille Kaufmann, Fallingwater (1935–1939) est le chef-d'œuvre de Frank Lloyd Wright.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL091",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Quel grand architecte impérial ottoman du XVIe siècle a conçu la mosquée Süleymaniye à Istanbul et la mosquée Selimiye à Edirne ?",
+    "options": [
+      "Sedefkar Mehmed Agha",
+      "Mimar Sinan",
+      "Davud Agha",
+      "Kemaleddin Bey"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a servi sous trois sultans ottomans, dont Soliman le Magnifique, pendant près de cinquante ans.",
+    "explanation": "Mimar Sinan (v. 1489–1588) a dirigé la construction de plus de 300 édifices et porté l'architecture ottomane classique à son apogée.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "CUL092",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Quel savant britannique a inventé le calotype (procédé négatif-positif sur papier) breveté en 1841, ancêtre de la photographie argentique moderne ?",
+    "options": [
+      "John Herschel",
+      "Eadweard Muybridge",
+      "Roger Fenton",
+      "William Henry Fox Talbot"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a publié « The Pencil of Nature », le premier livre commercial illustré de photographies.",
+    "explanation": "Contrairement au daguerréotype unique, le calotype de William Henry Fox Talbot permettait de tirer de multiples épreuves positives à partir d'un même négatif.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL093",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Quel photographe anglo-américain a prouvé en 1878, grâce à la chronophotographie, qu'un cheval au galop a parfois les quatre sabots décollés du sol ?",
+    "options": [
+      "Eadweard Muybridge",
+      "Étienne-Jules Marey",
+      "Man Ray",
+      "Mathew Brady"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son expérience célèbre s'intitule « The Horse in Motion » (Sallie Gardner at a Gallop).",
+    "explanation": "En déclenchant une batterie d'appareils photo reliés à des fils, Eadweard Muybridge décomposa le mouvement animal et ouvrit la voie au cinéma.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL094",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Quel célèbre photojournaliste de guerre d'origine hongroise a photographié le débarquement allié sur Omaha Beach le 6 juin 1944 ?",
+    "options": [
+      "André Kertész",
+      "László Moholy-Nagy",
+      "Robert Capa",
+      "Martin Munkácsi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Né Endre Friedmann, il est aussi l'un des cofondateurs de l'agence Magnum Photos.",
+    "explanation": "Robert Capa (1913–1954) a couvert cinq guerres, dont la guerre d'Espagne et le Jour J, laissant onze célèbres clichés d'Omaha Beach connus sous le nom de « Magnificent Eleven ».",
+    "source": "Magnum Photos",
+    "language": "fr",
+    "countryTag": "HU"
+  },
+  {
+    "id": "CUL095",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Quel artiste franco-américain a introduit le concept de « ready-made » en présentant un urinoir en porcelaine signé « R. Mutt » sous le titre « Fontaine » en 1917 ?",
+    "options": [
+      "Francis Picabia",
+      "Marcel Duchamp",
+      "Kurt Schwitters",
+      "Hans Arp"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est aussi célèbre pour « Nu descendant un escalier n° 2 » (1912).",
+    "explanation": "En proposant un objet industriel détourné comme œuvre d'art, Marcel Duchamp a jeté les bases de l'art conceptuel du XXe siècle.",
+    "source": "Tate Modern",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL096",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Quelle broderie médiévale de près de 70 mètres de long, conservée en Normandie, relate la conquête de l'Angleterre en 1066 ?",
+    "options": [
+      "La Dame à la licorne",
+      "La Tenture de l'Apocalypse",
+      "Les Tapisseries de Gobelins",
+      "La Tapisserie de Bayeux"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle est inscrite au registre Mémoire du monde de l'UNESCO.",
+    "explanation": "Réalisée au XIe siècle sur une toile de lin brodée de fils de laine, la Tapisserie de Bayeux constitue un témoignage artistique et historique unique sur l'année 1066.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL097",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Quel style majeur de calligraphie arabe, apparu dès les premiers siècles de l'islam et caractérisé par ses formes anguleuses et géométriques, tire son nom d'une ville d'Irak ?",
+    "options": [
+      "Le coufique",
+      "Le naskh",
+      "Le thuluth",
+      "Le ruq'ah"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a été largement utilisé pour les premiers manuscrits du Coran et l'ornementation architecturale.",
+    "explanation": "Nommé d'après la ville de Koufa en Irak, le style coufique est la plus ancienne forme monumentale de calligraphie arabe.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL098",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Quelle romancière anglaise a publié « Frankenstein ou le Prométhée moderne » en 1818, à l'âge de vingt ans ?",
+    "options": [
+      "Jane Austen",
+      "Emily Brontë",
+      "Mary Shelley",
+      "George Eliot"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a imaginé cette histoire lors d'un été pluvieux au bord du lac Léman en 1816.",
+    "explanation": "Publié anonymement en 1818, « Frankenstein » de Mary Shelley est considéré comme l'un des textes fondateurs de la science-fiction moderne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL099",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Quel écrivain argentin, devenu aveugle dans la seconde moitié de sa vie, est célèbre pour ses recueils de nouvelles labyrinthiques « Fictions » et « L'Aleph » ?",
+    "options": [
+      "Ernesto Sabato",
+      "Jorge Luis Borges",
+      "Adolfo Bioy Casares",
+      "Roberto Bolaño"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a dirigé la Bibliothèque nationale d'Argentine à Buenos Aires.",
+    "explanation": "Jorge Luis Borges (1899–1986) a profondément marqué la littérature du XXe siècle par ses récits érudits mêlant bibliothèques infinies, miroirs et labyrinthes.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "AR"
+  },
+  {
+    "id": "CUL100",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Quelle danseuse et chorégraphe américaine du XXe siècle a fondé une technique majeure de danse moderne fondée sur la « contraction et le relâchement » ?",
+    "options": [
+      "Isadora Duncan",
+      "Pina Bausch",
+      "Katherine Dunham",
+      "Martha Graham"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa carrière sur scène et comme chorégraphe a duré plus de soixante-dix ans.",
+    "explanation": "Martha Graham (1894–1991) a révolutionné la danse du XXe siècle par un vocabulaire corporel expressif qui a influencé des générations de chorégraphes.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  }
+]

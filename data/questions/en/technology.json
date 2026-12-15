@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "TEC001",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "What does the acronym CPU stand for in computing?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Power Utility",
+      "Central Program User",
+      "Control Panel Unit"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the main processor, often called the 'brain' of the computer.",
+    "explanation": "CPU stands for Central Processing Unit. It is the primary hardware component that executes program instructions.",
+    "source": "IEEE / Computer Science Terminology",
+    "language": "en"
+  },
+  {
+    "id": "TEC002",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "easy",
+    "question": "What does the acronym HTML stand for in web development?",
+    "options": [
+      "High Tech Modern Language",
+      "HyperText Markup Language",
+      "Hyperlink Text Management Logic",
+      "Home Tool Markup Language"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is a markup language designed to structure hypertext.",
+    "explanation": "HTML stands for HyperText Markup Language. It defines the structure and content of web pages using tags.",
+    "source": "W3C (World Wide Web Consortium)",
+    "language": "en"
+  },
+  {
+    "id": "TEC003",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "easy",
+    "question": "What does the acronym AI stand for?",
+    "options": [
+      "Automated Interface",
+      "Analytical Information",
+      "Artificial Intelligence",
+      "Algorithmic Interaction"
+    ],
+    "correctAnswer": 2,
+    "hint": "It aims to simulate human cognitive capabilities in machines.",
+    "explanation": "AI stands for Artificial Intelligence, the field focused on building systems capable of performing tasks that typically require human intelligence.",
+    "source": "ISO/IEC 22989",
+    "language": "en"
+  },
+  {
+    "id": "TEC004",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "easy",
+    "question": "Which company launched the first iPhone in 2007?",
+    "options": [
+      "Samsung",
+      "Nokia",
+      "Microsoft",
+      "Apple"
+    ],
+    "correctAnswer": 3,
+    "hint": "The device was unveiled by Steve Jobs in January 2007.",
+    "explanation": "Apple unveiled the original iPhone on January 9, 2007 and released it in June 2007, popularizing capacitive touchscreen smartphones.",
+    "source": "Apple Archives (2007)",
+    "language": "en"
+  },
+  {
+    "id": "TEC005",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "How many bits make up one standard byte?",
+    "options": [
+      "8 bits",
+      "4 bits",
+      "16 bits",
+      "32 bits"
+    ],
+    "correctAnswer": 0,
+    "hint": "It can represent 256 distinct values, from 0 to 255.",
+    "explanation": "One standard byte consists of 8 bits, allowing 2^8 = 256 distinct values (from 0 to 255).",
+    "source": "IEC 80000-13 Standard",
+    "language": "en"
+  },
+  {
+    "id": "TEC006",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "easy",
+    "question": "What does the acronym URL stand for?",
+    "options": [
+      "Universal Router Link",
+      "Uniform Resource Locator",
+      "User Reference List",
+      "Unified Registry Language"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is the full web address used to locate a resource online.",
+    "explanation": "URL stands for Uniform Resource Locator. It specifies the exact address of a resource on the Internet.",
+    "source": "RFC 3986 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC007",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "easy",
+    "question": "Which programming language was named after the British comedy group Monty Python?",
+    "options": [
+      "Ruby",
+      "Java",
+      "Python",
+      "Perl"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its creator Guido van Rossum was a fan of 'Monty Python's Flying Circus'.",
+    "explanation": "Guido van Rossum named Python in 1991 after the British comedy troupe Monty Python rather than the snake.",
+    "source": "Python Software Foundation",
+    "language": "en"
+  },
+  {
+    "id": "TEC008",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "easy",
+    "question": "What is the name of an attack that tricks a user with a fake email or website to steal credentials?",
+    "options": [
+      "Debugging",
+      "Compression",
+      "Virtualization",
+      "Phishing"
+    ],
+    "correctAnswer": 3,
+    "hint": "The name sounds like casting bait to catch a victim.",
+    "explanation": "Phishing is a social engineering attack that impersonates a trusted entity via email, SMS, or fake websites to steal sensitive information.",
+    "source": "CISA / NIST",
+    "language": "en"
+  },
+  {
+    "id": "TEC009",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "easy",
+    "question": "Which short-range wireless technology is commonly used to connect headphones to a smartphone?",
+    "options": [
+      "Bluetooth",
+      "Ethernet",
+      "Fiber optics",
+      "ADSL"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name honors a 10th-century Danish Viking king.",
+    "explanation": "Bluetooth enables short-range wireless communication between devices such as headphones and phones. It is named after King Harald Bluetooth.",
+    "source": "Bluetooth SIG",
+    "language": "en"
+  },
+  {
+    "id": "TEC010",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Who invented the World Wide Web in 1989 at CERN?",
+    "options": [
+      "Bill Gates",
+      "Tim Berners-Lee",
+      "Steve Wozniak",
+      "Mark Zuckerberg"
+    ],
+    "correctAnswer": 1,
+    "hint": "This British computer scientist also created the first web browser.",
+    "explanation": "In 1989 at CERN in Geneva, Tim Berners-Lee proposed the World Wide Web, combining HTTP, HTML, and URLs.",
+    "source": "CERN / W3C",
+    "language": "en"
+  },
+  {
+    "id": "TEC011",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "easy",
+    "question": "Which company launched the conversational AI ChatGPT in November 2022?",
+    "options": [
+      "Meta",
+      "IBM",
+      "OpenAI",
+      "Oracle"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its name combines the words 'Open' and 'AI'.",
+    "explanation": "OpenAI released ChatGPT on November 30, 2022, bringing large language models into mainstream use.",
+    "source": "OpenAI (2022)",
+    "language": "en"
+  },
+  {
+    "id": "TEC012",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "easy",
+    "question": "Which open-source mobile operating system is primarily developed by Google?",
+    "options": [
+      "iOS",
+      "Windows Phone",
+      "Symbian",
+      "Android"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its mascot is a small green robot.",
+    "explanation": "Android, acquired by Google in 2005 and released in 2008, is built on a Linux kernel and is the world's most widely used mobile OS.",
+    "source": "Android Open Source Project",
+    "language": "en"
+  },
+  {
+    "id": "TEC013",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "Which type of memory loses its contents as soon as the computer is turned off?",
+    "options": [
+      "RAM (Random Access Memory)",
+      "SSD drive",
+      "ROM (Read-Only Memory)",
+      "USB flash drive"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is volatile memory used as temporary working space.",
+    "explanation": "RAM (Random Access Memory) is volatile memory: it holds active data and programs, and its contents are cleared when power is lost.",
+    "source": "Computer Architecture Fundamentals",
+    "language": "en"
+  },
+  {
+    "id": "TEC014",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "easy",
+    "question": "Which language does the word 'robot' originate from, popularized in Karel Čapek's 1920 play R.U.R.?",
+    "options": [
+      "Japanese",
+      "Czech",
+      "German",
+      "Ancient Greek"
+    ],
+    "correctAnswer": 1,
+    "hint": "It derives from 'robota', meaning forced labor or drudgery.",
+    "explanation": "The word 'robot' was introduced in 1920 in Czech playwright Karel Čapek's play R.U.R. (coined by his brother Josef) from the Czech word 'robota'.",
+    "source": "Encyclopædia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "TEC015",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "easy",
+    "question": "What does HTTPS indicate compared to plain HTTP?",
+    "options": [
+      "An ad-free website",
+      "Guaranteed free access",
+      "An encrypted connection between browser and server",
+      "A faster file download"
+    ],
+    "correctAnswer": 2,
+    "hint": "The 'S' in HTTPS stands for 'Secure'.",
+    "explanation": "HTTPS uses TLS to encrypt communication between the browser and the server, protecting data confidentiality and integrity.",
+    "source": "IETF / RFC 2818",
+    "language": "en"
+  },
+  {
+    "id": "TEC016",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "easy",
+    "question": "In programming, what is a flaw in code that causes unexpected behavior called?",
+    "options": [
+      "A pixel",
+      "A router",
+      "A firewall",
+      "A bug"
+    ],
+    "correctAnswer": 3,
+    "hint": "The English word also refers to an insect.",
+    "explanation": "A bug is an error or flaw in a computer program that causes it to produce an incorrect or unexpected result.",
+    "source": "IEEE Std 610.12",
+    "language": "en"
+  },
+  {
+    "id": "TEC017",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "easy",
+    "question": "What does the term 'Wi-Fi' actually refer to?",
+    "options": [
+      "A Wi-Fi Alliance trademark for IEEE 802.11 wireless local networks",
+      "Wireless Fiber",
+      "Wide Frequency Internet",
+      "Web Interface Fidelity"
+    ],
+    "correctAnswer": 0,
+    "hint": "Contrary to popular belief, it is a brand name inspired by 'Hi-Fi', not an official acronym.",
+    "explanation": "Wi-Fi is a trademark of the Wi-Fi Alliance created as a play on 'Hi-Fi' to brand wireless local area networking based on IEEE 802.11 standards.",
+    "source": "Wi-Fi Alliance",
+    "language": "en"
+  },
+  {
+    "id": "TEC018",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which computer peripheral was first publicly demonstrated by Douglas Engelbart in 1968?",
+    "options": [
+      "The 3D printer",
+      "The computer mouse",
+      "The Blu-ray disc",
+      "The VR headset"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its wooden prototype had two perpendicular wheels and a cord resembling a tail.",
+    "explanation": "Douglas Engelbart invented the computer mouse at Stanford Research Institute and demonstrated it during the famous 'Mother of All Demos' on December 9, 1968.",
+    "source": "SRI International / Computer History Museum",
+    "language": "en"
+  },
+  {
+    "id": "TEC019",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "easy",
+    "question": "In AI, what is the branch where a machine learns patterns from data without being explicitly programmed rule by rule?",
+    "options": [
+      "Static Compilation",
+      "Network Routing",
+      "Machine Learning",
+      "Disk Fragmentation"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its name literally describes machines learning from examples.",
+    "explanation": "Machine Learning enables algorithms to learn patterns from data and improve their performance on tasks without explicit rule-by-rule programming.",
+    "source": "MIT Press / Tom Mitchell",
+    "language": "en"
+  },
+  {
+    "id": "TEC020",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "easy",
+    "question": "Which device or software filters incoming and outgoing network traffic based on security rules?",
+    "options": [
+      "A spreadsheet",
+      "A compiler",
+      "A printer driver",
+      "A firewall"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name evokes a barrier that stops fire from spreading.",
+    "explanation": "A firewall monitors and controls incoming and outgoing network traffic according to security rules to protect systems from unauthorized access.",
+    "source": "NIST SP 800-41",
+    "language": "en"
+  },
+  {
+    "id": "TEC021",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "What does the acronym PDF, the document format created by Adobe, stand for?",
+    "options": [
+      "Portable Document Format",
+      "Personal Data File",
+      "Printed Digital Form",
+      "Public Domain File"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was designed so documents look identical across any device.",
+    "explanation": "PDF stands for Portable Document Format. Created by Adobe in 1993 and standardized as ISO 32000, it preserves layout across platforms.",
+    "source": "ISO 32000 / Adobe",
+    "language": "en"
+  },
+  {
+    "id": "TEC022",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "easy",
+    "question": "Which reversible connector standard became mandatory for new smartphones sold in the European Union in late 2024?",
+    "options": [
+      "Micro-USB",
+      "USB-C",
+      "Lightning",
+      "VGA"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its oval plug can be inserted either side up.",
+    "explanation": "Under EU Directive 2022/2380, USB-C became the mandatory charging port for new smartphones sold in the European Union starting December 2024.",
+    "source": "EU Directive 2022/2380",
+    "language": "en"
+  },
+  {
+    "id": "TEC023",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "easy",
+    "question": "Which HTTP status code indicates that a requested web page was not found?",
+    "options": [
+      "200",
+      "301",
+      "404",
+      "500"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is probably the most famous error code on the Web.",
+    "explanation": "HTTP status code 404 (Not Found) indicates that the server could not find the requested resource at the given URL.",
+    "source": "RFC 9110 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC024",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "easy",
+    "question": "What is the name of the NASA rover that landed in Mars's Jezero Crater in February 2021?",
+    "options": [
+      "Apollo",
+      "Voyager",
+      "Sputnik",
+      "Perseverance"
+    ],
+    "correctAnswer": 3,
+    "hint": "It carried the small Martian helicopter Ingenuity.",
+    "explanation": "NASA's Perseverance rover landed on Mars on February 18, 2021 to search for signs of ancient microbial life and collect rock samples.",
+    "source": "NASA Mars 2020",
+    "language": "en"
+  },
+  {
+    "id": "TEC025",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "easy",
+    "question": "Which AI program developed by DeepMind defeated world Go champion Lee Sedol in 2016?",
+    "options": [
+      "AlphaGo",
+      "Deep Blue",
+      "Watson",
+      "ELIZA"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name combines the first Greek letter with the name of the board game.",
+    "explanation": "Google DeepMind's AlphaGo defeated South Korean Go champion Lee Sedol 4–1 in March 2016, a landmark achievement in AI.",
+    "source": "Nature (2016) / DeepMind",
+    "language": "en"
+  },
+  {
+    "id": "TEC026",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "Which open-source operating system kernel created by Linus Torvalds in 1991 has a penguin named Tux as its mascot?",
+    "options": [
+      "macOS",
+      "Linux",
+      "MS-DOS",
+      "Solaris"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name blends its creator's first name with 'Unix'.",
+    "explanation": "Linus Torvalds released the first version of the Linux kernel in 1991. Today Linux powers most web servers and supercomputers.",
+    "source": "Linux Foundation",
+    "language": "en"
+  },
+  {
+    "id": "TEC027",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "easy",
+    "question": "Which language is primarily used alongside HTML and CSS to make web pages interactive in the browser?",
+    "options": [
+      "C++",
+      "COBOL",
+      "JavaScript",
+      "Fortran"
+    ],
+    "correctAnswer": 2,
+    "hint": "Despite the similar name, it is completely distinct from Java.",
+    "explanation": "JavaScript, created by Brendan Eich in 1995, is the standard scripting language natively executed by web browsers for interactivity.",
+    "source": "ECMA-262 / MDN",
+    "language": "en"
+  },
+  {
+    "id": "TEC028",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "easy",
+    "question": "What does the acronym SIM stand for in 'SIM card'?",
+    "options": [
+      "Smart Internet Memory",
+      "Signal Interface Micro",
+      "System Internal Module",
+      "Subscriber Identity Module"
+    ],
+    "correctAnswer": 3,
+    "hint": "It identifies the subscriber to their mobile carrier.",
+    "explanation": "SIM stands for Subscriber Identity Module. The chip stores the credentials needed to authenticate a device on a cellular network.",
+    "source": "GSMA / ETSI",
+    "language": "en"
+  },
+  {
+    "id": "TEC029",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "easy",
+    "question": "Which unit is commonly used to measure Internet connection speed (bandwidth)?",
+    "options": [
+      "Megabits per second (Mbps)",
+      "Hertz per volt",
+      "Lumens per meter",
+      "Watt-hours"
+    ],
+    "correctAnswer": 0,
+    "hint": "Fiber plans are often advertised in Mbps or Gbps.",
+    "explanation": "Network throughput is measured in bits transmitted per second, typically megabits per second (Mbps) or gigabits per second (Gbps).",
+    "source": "ITU (International Telecommunication Union)",
+    "language": "en"
+  },
+  {
+    "id": "TEC030",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which square two-dimensional barcode, invented in Japan by Denso Wave in 1994, is widely scanned with smartphones?",
+    "options": [
+      "Morse Code",
+      "QR Code",
+      "ASCII Code",
+      "Caesar Cipher"
+    ],
+    "correctAnswer": 1,
+    "hint": "'QR' stands for 'Quick Response'.",
+    "explanation": "The QR Code (Quick Response Code) was invented in 1994 by Masahiro Hara at Denso Wave to track automotive parts at high speed.",
+    "source": "Denso Wave / ISO 18004",
+    "language": "en"
+  },
+  {
+    "id": "TEC031",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "easy",
+    "question": "What does the acronym 2FA stand for in cybersecurity?",
+    "options": [
+      "Two-File Access",
+      "Dual Firewall Analysis",
+      "Two-Factor Authentication",
+      "Two-Flow Algorithm"
+    ],
+    "correctAnswer": 2,
+    "hint": "For example, combining a password with a one-time code on your phone.",
+    "explanation": "Two-Factor Authentication (2FA) requires two distinct verification factors, greatly reducing the risk of account compromise.",
+    "source": "NIST SP 800-63B",
+    "language": "en"
+  },
+  {
+    "id": "TEC032",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "easy",
+    "question": "Which famous test, proposed by Alan Turing in 1950, evaluates a machine's ability to hold a conversation indistinguishable from a human?",
+    "options": [
+      "Moore's Test",
+      "Shannon's Test",
+      "Dijkstra's Test",
+      "The Turing Test"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after the British mathematician who called it 'the imitation game'.",
+    "explanation": "In his 1950 paper 'Computing Machinery and Intelligence', Alan Turing introduced the imitation game, now widely known as the Turing Test.",
+    "source": "Alan Turing, Mind (1950)",
+    "language": "en"
+  },
+  {
+    "id": "TEC033",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "easy",
+    "question": "Which computer component specializes in graphics rendering and is heavily used for AI workloads?",
+    "options": [
+      "GPU (Graphics Processing Unit)",
+      "Power supply unit",
+      "Sound card",
+      "Optical drive"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its acronym starts with 'G' for 'Graphics'.",
+    "explanation": "A GPU (Graphics Processing Unit) contains thousands of parallel cores ideal for both 3D graphics rendering and neural network training.",
+    "source": "Computer Hardware / IEEE",
+    "language": "en"
+  },
+  {
+    "id": "TEC034",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "easy",
+    "question": "Which system translates a human-readable domain name (like wikipedia.org) into a numerical IP address?",
+    "options": [
+      "GPS",
+      "DNS (Domain Name System)",
+      "USB",
+      "PDF"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is often compared to the phonebook of the Internet.",
+    "explanation": "The Domain Name System (DNS) resolves domain names into IP addresses so devices can locate servers across the Internet.",
+    "source": "RFC 1034 / RFC 1035",
+    "language": "en"
+  },
+  {
+    "id": "TEC035",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "easy",
+    "question": "In which number system do digital computers fundamentally represent all data?",
+    "options": [
+      "Decimal (base 10)",
+      "Roman numerals",
+      "Binary (base 2)",
+      "Sexagesimal (base 60)"
+    ],
+    "correctAnswer": 2,
+    "hint": "It uses only two digits: 0 and 1.",
+    "explanation": "Digital electronic circuits operate on two voltage states, directly mapping to the binary system made of 0s and 1s.",
+    "source": "Computer Science Fundamentals",
+    "language": "en"
+  },
+  {
+    "id": "TEC036",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "easy",
+    "question": "Which very short-range wireless technology enables contactless mobile payments with a smartphone?",
+    "options": [
+      "Wi-Fi 6",
+      "5G",
+      "Bluetooth Low Energy",
+      "NFC"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its acronym stands for 'Near Field Communication'.",
+    "explanation": "NFC (Near Field Communication) operates over a few centimeters, making it ideal for contactless payments and transit cards.",
+    "source": "NFC Forum / ISO 18092",
+    "language": "en"
+  },
+  {
+    "id": "TEC037",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "easy",
+    "question": "What does the acronym VPN stand for in networking?",
+    "options": [
+      "Virtual Private Network",
+      "Verified Public Node",
+      "Visual Protocol Network",
+      "Variable Packet Number"
+    ],
+    "correctAnswer": 0,
+    "hint": "It creates an encrypted tunnel to secure traffic over public networks.",
+    "explanation": "A VPN (Virtual Private Network) encrypts Internet traffic and routes it through a remote server to protect privacy and security.",
+    "source": "IETF / NIST SP 800-77",
+    "language": "en"
+  },
+  {
+    "id": "TEC038",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "easy",
+    "question": "Which type of autonomous home robot uses sensors to navigate rooms and clean floors?",
+    "options": [
+      "A welding arm",
+      "A robotic vacuum cleaner",
+      "An agricultural drone",
+      "An exoskeleton"
+    ],
+    "correctAnswer": 1,
+    "hint": "iRobot's Roomba, launched in 2002, is a well-known example.",
+    "explanation": "Robotic vacuum cleaners use infrared, optical, or LiDAR sensors to map rooms, avoid obstacles, and clean floors autonomously.",
+    "source": "IEEE Robotics & Automation",
+    "language": "en"
+  },
+  {
+    "id": "TEC039",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Which miniature electronic component, invented at Bell Labs in 1947, replaced vacuum tubes and enabled modern computing?",
+    "options": [
+      "The phonograph",
+      "The telegraph",
+      "The transistor",
+      "The dynamo"
+    ],
+    "correctAnswer": 2,
+    "hint": "Modern microprocessors contain billions of them.",
+    "explanation": "Invented in 1947 by John Bardeen, Walter Brattain, and William Shockley at Bell Labs, the transistor is the building block of modern digital electronics.",
+    "source": "Nobel Prize in Physics (1956) / Bell Labs",
+    "language": "en"
+  },
+  {
+    "id": "TEC040",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "easy",
+    "question": "What is malicious software that encrypts a victim's files and demands payment to unlock them called?",
+    "options": [
+      "Antivirus",
+      "Cookie",
+      "Package manager",
+      "Ransomware"
+    ],
+    "correctAnswer": 3,
+    "hint": "The word 'ransom' is right in its name.",
+    "explanation": "Ransomware encrypts a victim's files or locks their system and demands a ransom payment in exchange for restoring access.",
+    "source": "Europol / CISA",
+    "language": "en"
+  },
+  {
+    "id": "TEC041",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "medium",
+    "question": "What does the acronym LLM stand for in generative AI?",
+    "options": [
+      "Large Language Model",
+      "Linear Logic Machine",
+      "Local Learning Matrix",
+      "Layered Link Memory"
+    ],
+    "correctAnswer": 0,
+    "hint": "GPT, Claude, and Gemini belong to this family of models.",
+    "explanation": "LLM stands for Large Language Model—a neural network trained on vast text corpora to understand and generate human language.",
+    "source": "Stanford HAI / AI Index",
+    "language": "en"
+  },
+  {
+    "id": "TEC042",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "medium",
+    "question": "Which empirical observation formulated in 1965 predicted that the number of transistors on a microchip would roughly double every two years?",
+    "options": [
+      "Ohm's Law",
+      "Moore's Law",
+      "Newton's Law",
+      "Boyle's Law"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after Intel co-founder Gordon Moore.",
+    "explanation": "Gordon Moore observed in 1965 (and refined in 1975) that transistor counts on integrated circuits doubled roughly every two years.",
+    "source": "Gordon Moore, Electronics (1965)",
+    "language": "en"
+  },
+  {
+    "id": "TEC043",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "medium",
+    "question": "Which standard protocol is used to send email messages between mail servers?",
+    "options": [
+      "FTP",
+      "SSH",
+      "SMTP",
+      "SNMP"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its acronym begins with 'Simple Mail'.",
+    "explanation": "SMTP (Simple Mail Transfer Protocol) is the Internet standard protocol for sending and relaying email between servers.",
+    "source": "RFC 5321 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC044",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "Which distributed version control system was created by Linus Torvalds in 2005 to manage Linux kernel development?",
+    "options": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Git"
+    ],
+    "correctAnswer": 3,
+    "hint": "Platforms like GitHub and GitLab are built around it.",
+    "explanation": "Linus Torvalds created Git in 2005 as a fast, distributed version control system to track changes in the Linux kernel.",
+    "source": "Git SCM / Linux Kernel Archives",
+    "language": "en"
+  },
+  {
+    "id": "TEC045",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "medium",
+    "question": "What is a software security flaw unknown to the vendor and exploited before a patch exists called?",
+    "options": [
+      "A zero-day vulnerability",
+      "A brute-force attack",
+      "A false positive",
+      "An expired certificate"
+    ],
+    "correctAnswer": 0,
+    "hint": "The name means the vendor has 'zero days' of warning before exploitation.",
+    "explanation": "A zero-day vulnerability is a security flaw unknown to the software vendor or lacking an official patch at the time of discovery or exploitation.",
+    "source": "NIST / MITRE CVE",
+    "language": "en"
+  },
+  {
+    "id": "TEC046",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "medium",
+    "question": "How many bits are in a standard IPv4 address?",
+    "options": [
+      "16 bits",
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is typically written as four numbers from 0 to 255 separated by dots.",
+    "explanation": "An IPv4 address uses 32 bits (4 bytes), providing 2^32 (about 4.3 billion) unique addresses.",
+    "source": "RFC 791 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC047",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "medium",
+    "question": "Which display technology used in many flagship smartphones achieves true blacks by turning off individual pixels?",
+    "options": [
+      "TFT LCD",
+      "CRT",
+      "OLED",
+      "Monochrome E-Ink"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its acronym begins with 'Organic Light-Emitting'.",
+    "explanation": "OLED (Organic Light-Emitting Diode) pixels emit their own light and can switch off completely to display true blacks with high contrast.",
+    "source": "Society for Information Display (SID)",
+    "language": "en"
+  },
+  {
+    "id": "TEC048",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "medium",
+    "question": "Which laser-based sensor enables autonomous vehicles and robots to measure precise 3D distances?",
+    "options": [
+      "Mechanical gyroscope",
+      "Infrared thermometer",
+      "Barometer",
+      "LiDAR"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name stands for 'Light Detection and Ranging'.",
+    "explanation": "LiDAR emits laser pulses and measures their return time to generate a precise 3D point cloud of the surrounding environment.",
+    "source": "IEEE / SAE International",
+    "language": "en"
+  },
+  {
+    "id": "TEC049",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Who wrote the first published algorithm intended for a machine (Charles Babbage's Analytical Engine) in the 19th century?",
+    "options": [
+      "Ada Lovelace",
+      "Marie Curie",
+      "Grace Hopper",
+      "Hedy Lamarr"
+    ],
+    "correctAnswer": 0,
+    "hint": "She is widely regarded as the first computer programmer in history.",
+    "explanation": "In 1843, Ada Lovelace published an algorithm for computing Bernoulli numbers in her notes on Charles Babbage's Analytical Engine.",
+    "source": "Notes on the Analytical Engine (1843)",
+    "language": "en"
+  },
+  {
+    "id": "TEC050",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "medium",
+    "question": "In machine learning, what is the phenomenon where a model memorizes training data too closely and generalizes poorly to new data?",
+    "options": [
+      "Backpropagation",
+      "Overfitting",
+      "Tokenization",
+      "Quantization"
+    ],
+    "correctAnswer": 1,
+    "hint": "The model fits the training set 'overly' tightly.",
+    "explanation": "Overfitting happens when a model learns noise and specific details from the training set, hurting its predictive performance on unseen data.",
+    "source": "Goodfellow, Bengio & Courville, Deep Learning",
+    "language": "en"
+  },
+  {
+    "id": "TEC051",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "What does the acronym API stand for in software development?",
+    "options": [
+      "Automated Program Interpreter",
+      "Advanced Protocol Index",
+      "Application Programming Interface",
+      "Active Process Integration"
+    ],
+    "correctAnswer": 2,
+    "hint": "It allows two software systems to communicate through a defined contract.",
+    "explanation": "An API (Application Programming Interface) specifies the rules and endpoints that allow different software components to communicate.",
+    "source": "ISO/IEC 2382 / MDN",
+    "language": "en"
+  },
+  {
+    "id": "TEC052",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "medium",
+    "question": "What is the main difference between an SSD and a mechanical HDD?",
+    "options": [
+      "An SSD relies on spinning magnetic platters",
+      "An HDD is always faster than an SSD",
+      "An SSD can only store text files",
+      "An SSD uses flash memory with no moving parts"
+    ],
+    "correctAnswer": 3,
+    "hint": "Having no mechanical read/write arm makes SSDs faster and more shock-resistant.",
+    "explanation": "An SSD (Solid-State Drive) stores data on NAND flash memory chips with no moving parts, whereas an HDD uses spinning magnetic platters.",
+    "source": "SNIA / JEDEC",
+    "language": "en"
+  },
+  {
+    "id": "TEC053",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "medium",
+    "question": "Which lightweight text-based data-interchange format using key-value pairs is most widely used in REST web APIs?",
+    "options": [
+      "JSON",
+      "BMP",
+      "MP3",
+      "RTF"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its name stands for 'JavaScript Object Notation'.",
+    "explanation": "JSON (JavaScript Object Notation) is a lightweight, human-readable data format standardized in RFC 8259 and ubiquitous in web APIs.",
+    "source": "RFC 8259 / ECMA-404",
+    "language": "en"
+  },
+  {
+    "id": "TEC054",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "Which standard language is used to query and manage relational databases?",
+    "options": [
+      "CSS",
+      "SQL",
+      "SVG",
+      "YAML"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its acronym stands for 'Structured Query Language'.",
+    "explanation": "SQL (Structured Query Language) is the ISO-standardized language for querying, updating, and managing relational databases.",
+    "source": "ISO/IEC 9075",
+    "language": "en"
+  },
+  {
+    "id": "TEC055",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "medium",
+    "question": "Which type of attack floods a server with traffic from many devices to make it unavailable?",
+    "options": [
+      "A CSS injection",
+      "A font overflow",
+      "A DDoS attack",
+      "An NTP sync"
+    ],
+    "correctAnswer": 2,
+    "hint": "The acronym stands for 'Distributed Denial of Service'.",
+    "explanation": "A DDoS (Distributed Denial of Service) attack overwhelms a target server's bandwidth or resources using traffic from many distributed systems.",
+    "source": "CISA / NIST",
+    "language": "en"
+  },
+  {
+    "id": "TEC056",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "medium",
+    "question": "Which neural network architecture, introduced in the 2017 paper 'Attention Is All You Need', underpins modern LLMs?",
+    "options": [
+      "Single-layer Perceptron",
+      "Decision Tree",
+      "Boltzmann Machine",
+      "Transformer"
+    ],
+    "correctAnswer": 3,
+    "hint": "The 'T' in GPT stands for this architecture.",
+    "explanation": "Introduced by Vaswani et al. in 2017, the Transformer relies on self-attention to process sequences in parallel and capture long-range context.",
+    "source": "Vaswani et al., NeurIPS 2017",
+    "language": "en"
+  },
+  {
+    "id": "TEC057",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "medium",
+    "question": "Which standard TCP port does an HTTPS web server typically listen on?",
+    "options": [
+      "443",
+      "80",
+      "21",
+      "25"
+    ],
+    "correctAnswer": 0,
+    "hint": "Plain HTTP uses port 80; the secure version uses a three-digit port starting with 4.",
+    "explanation": "By IANA convention, HTTPS uses TCP port 443, whereas unencrypted HTTP uses port 80.",
+    "source": "IANA Service Name and Port Registry",
+    "language": "en"
+  },
+  {
+    "id": "TEC058",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "medium",
+    "question": "What does an eSIM enable in a modern smartphone?",
+    "options": [
+      "Doubling battery capacity",
+      "Activating a mobile plan digitally without a physical card",
+      "Increasing camera resolution",
+      "Replacing the graphics processor"
+    ],
+    "correctAnswer": 1,
+    "hint": "The 'e' stands for 'embedded'.",
+    "explanation": "An eSIM (embedded SIM) is built directly into the device and can be provisioned remotely with carrier profiles without inserting a physical SIM card.",
+    "source": "GSMA SGP.22",
+    "language": "en"
+  },
+  {
+    "id": "TEC059",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "medium",
+    "question": "Which science-fiction author formulated the famous 'Three Laws of Robotics' in 1942?",
+    "options": [
+      "Jules Verne",
+      "Arthur C. Clarke",
+      "Isaac Asimov",
+      "Philip K. Dick"
+    ],
+    "correctAnswer": 2,
+    "hint": "They first appeared in his short story 'Runaround'.",
+    "explanation": "Isaac Asimov introduced the Three Laws of Robotics in 1942 as a fictional ethical framework prioritizing human safety.",
+    "source": "Isaac Asimov, Runaround (1942)",
+    "language": "en"
+  },
+  {
+    "id": "TEC060",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Which American mathematician is considered the father of information theory for his landmark 1948 paper?",
+    "options": [
+      "John Nash",
+      "Kurt Gödel",
+      "Benoît Mandelbrot",
+      "Claude Shannon"
+    ],
+    "correctAnswer": 3,
+    "hint": "He popularized the 'bit' as the fundamental unit of information.",
+    "explanation": "Claude Shannon's 1948 paper 'A Mathematical Theory of Communication' founded modern information theory, data compression, and digital communication.",
+    "source": "Bell System Technical Journal (1948)",
+    "language": "en"
+  },
+  {
+    "id": "TEC061",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "medium",
+    "question": "What is the primary role of cache memory built into a CPU?",
+    "options": [
+      "Speeding up access to frequently used data and instructions",
+      "Archiving backups for years",
+      "Physically cooling the processor",
+      "Converting AC power to DC power"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is smaller but much faster than main RAM.",
+    "explanation": "CPU cache memory (L1, L2, L3) stores frequently accessed data and instructions close to the processor cores to minimize memory latency.",
+    "source": "Hennessy & Patterson, Computer Architecture",
+    "language": "en"
+  },
+  {
+    "id": "TEC062",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "medium",
+    "question": "What does the acronym CDN stand for in web infrastructure?",
+    "options": [
+      "Central Domain Name",
+      "Content Delivery Network",
+      "Cloud Database Node",
+      "Cached Data Number"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is a geographically distributed network of servers that delivers assets closer to users.",
+    "explanation": "A CDN (Content Delivery Network) caches and serves web content from edge servers near the user to reduce latency and improve reliability.",
+    "source": "IETF / Web Performance",
+    "language": "en"
+  },
+  {
+    "id": "TEC063",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "In object-oriented programming, what is the mechanism by which a class acquires properties and methods from a parent class?",
+    "options": [
+      "Compilation",
+      "Hashing",
+      "Inheritance",
+      "Serialization"
+    ],
+    "correctAnswer": 2,
+    "hint": "The term is borrowed from family lineage.",
+    "explanation": "Inheritance allows a subclass to reuse and extend attributes and methods defined in a superclass.",
+    "source": "ISO/IEC / Software Engineering",
+    "language": "en"
+  },
+  {
+    "id": "TEC064",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "medium",
+    "question": "In cryptography, what is the key difference between symmetric and asymmetric encryption?",
+    "options": [
+      "Symmetric only works on images",
+      "Asymmetric data can never be decrypted",
+      "Symmetric encryption uses no key",
+      "Symmetric uses one shared key; asymmetric uses a public/private key pair"
+    ],
+    "correctAnswer": 3,
+    "hint": "AES is symmetric, while RSA is a classic asymmetric algorithm.",
+    "explanation": "Symmetric encryption (e.g., AES) uses the same key for encryption and decryption, whereas asymmetric encryption (e.g., RSA) uses a mathematically linked public and private key pair.",
+    "source": "NIST FIPS 197 / RFC 8017",
+    "language": "en"
+  },
+  {
+    "id": "TEC065",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "medium",
+    "question": "What does the term 'hallucination' refer to in the context of a Large Language Model (LLM)?",
+    "options": [
+      "Confidently generating false or fabricated information",
+      "Hardware overheating of the GPU",
+      "A complete browser crash",
+      "Automatic translation of text"
+    ],
+    "correctAnswer": 0,
+    "hint": "The model states a factual error in a fluent, confident tone.",
+    "explanation": "An AI hallucination occurs when a language model produces plausible-sounding but factually incorrect or fabricated statements.",
+    "source": "ACM Computing Surveys (2023)",
+    "language": "en"
+  },
+  {
+    "id": "TEC066",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "medium",
+    "question": "Which robotics company is famous for dynamic robots such as the quadruped Spot and the humanoid Atlas?",
+    "options": [
+      "SpaceX",
+      "Boston Dynamics",
+      "Cisco",
+      "Spotify"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name includes a major university city in Massachusetts.",
+    "explanation": "Founded in 1992 by Marc Raibert as a spin-off from MIT, Boston Dynamics built renowned agile robots including Spot and Atlas.",
+    "source": "Boston Dynamics / MIT",
+    "language": "en"
+  },
+  {
+    "id": "TEC067",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "medium",
+    "question": "What is the base of the hexadecimal number system, commonly used for web colors (e.g., #FF5733) and memory addresses?",
+    "options": [
+      "Base 8",
+      "Base 12",
+      "Base 16",
+      "Base 20"
+    ],
+    "correctAnswer": 2,
+    "hint": "It uses digits 0–9 followed by letters A–F.",
+    "explanation": "Hexadecimal is base 16 (digits 0–9 and letters A–F). Each hex digit represents exactly 4 bits, making binary data compact to read.",
+    "source": "IEEE / W3C CSS Color Module",
+    "language": "en"
+  },
+  {
+    "id": "TEC068",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "Which open-source platform popularized since 2013 packages an application and its dependencies into a lightweight container?",
+    "options": [
+      "Photoshop",
+      "Excel",
+      "WordPress",
+      "Docker"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its logo depicts a whale carrying shipping containers.",
+    "explanation": "Docker leverages Linux kernel isolation features (namespaces and cgroups) to run applications in portable, reproducible containers.",
+    "source": "Docker / Open Container Initiative",
+    "language": "en"
+  },
+  {
+    "id": "TEC069",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "medium",
+    "question": "In the TCP/IP suite, what is the major difference between TCP and UDP?",
+    "options": [
+      "TCP guarantees reliable, ordered packet delivery, whereas UDP does not",
+      "UDP is always encrypted, while TCP is not",
+      "TCP only works over Wi-Fi",
+      "UDP cannot transmit video streams"
+    ],
+    "correctAnswer": 0,
+    "hint": "UDP prioritizes low latency (e.g., gaming, live streaming) without acknowledgments.",
+    "explanation": "TCP is connection-oriented and guarantees ordered, reliable delivery via acknowledgments and retransmissions; UDP is connectionless and faster with no delivery guarantee.",
+    "source": "RFC 9293 (TCP) / RFC 768 (UDP)",
+    "language": "en"
+  },
+  {
+    "id": "TEC070",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Which computer science pioneer and U.S. Navy Rear Admiral led the creation of the first compiler and helped shape COBOL?",
+    "options": [
+      "Katherine Johnson",
+      "Grace Hopper",
+      "Rosalind Franklin",
+      "Margaret Hamilton"
+    ],
+    "correctAnswer": 1,
+    "hint": "She is also famous for popularizing the term 'debugging' after a moth was found in the Mark II computer.",
+    "explanation": "Grace Hopper built the first compiler (A-0) in 1952 and was a key architect behind the COBOL programming language.",
+    "source": "IEEE / Computer History Museum",
+    "language": "en"
+  },
+  {
+    "id": "TEC071",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "medium",
+    "question": "In computer vision, which type of neural network specializes in image processing using sliding filters called convolutions?",
+    "options": [
+      "Shift Register",
+      "Dijkstra Graph",
+      "Convolutional Neural Network (CNN)",
+      "Cellular Automaton"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its widely used acronym is CNN.",
+    "explanation": "Convolutional Neural Networks (CNNs) apply convolution filters across images to automatically extract hierarchical visual features such as edges, textures, and shapes.",
+    "source": "LeCun et al., IEEE (1998)",
+    "language": "en"
+  },
+  {
+    "id": "TEC072",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "medium",
+    "question": "How does HTTPS relate to the TLS protocol?",
+    "options": [
+      "HTTPS is completely unrelated to HTTP",
+      "HTTPS is a compressed version of Ethernet",
+      "HTTPS is a secure operating system",
+      "HTTPS is HTTP layered over TLS encryption"
+    ],
+    "correctAnswer": 3,
+    "hint": "TLS (the successor to SSL) provides encryption and server authentication.",
+    "explanation": "HTTPS is simply the HTTP protocol running over Transport Layer Security (TLS) to provide encryption, integrity, and server authentication.",
+    "source": "RFC 8446 (TLS 1.3) / RFC 9110",
+    "language": "en"
+  },
+  {
+    "id": "TEC073",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "medium",
+    "question": "Which Reduced Instruction Set Computer (RISC) processor architecture powers nearly all modern smartphones?",
+    "options": [
+      "ARM",
+      "x86-64",
+      "SPARC",
+      "PowerPC"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is prized for its high energy efficiency.",
+    "explanation": "The ARM architecture dominates mobile devices—including Apple A-series, Qualcomm Snapdragon, and MediaTek chips—thanks to its power efficiency.",
+    "source": "ARM Architecture Reference Manual",
+    "language": "en"
+  },
+  {
+    "id": "TEC074",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "medium",
+    "question": "Which acronym refers to the widely used open-source middleware framework for developing robot software?",
+    "options": [
+      "BIOS",
+      "ROS (Robot Operating System)",
+      "DOS",
+      "RTOS-95"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its three letters start with R for 'Robot'.",
+    "explanation": "ROS (Robot Operating System) is an open-source set of software libraries and tools for building and coordinating robotic systems.",
+    "source": "Open Robotics / ROS",
+    "language": "en"
+  },
+  {
+    "id": "TEC075",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "medium",
+    "question": "In algorithms, what is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(log n)",
+      "O(2^n)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Each comparison halves the remaining search space.",
+    "explanation": "Binary search divides the search interval in half at every step, requiring at most ⌊log₂(n)⌋ + 1 comparisons, which is O(log n).",
+    "source": "Cormen et al., Introduction to Algorithms (CLRS)",
+    "language": "en"
+  },
+  {
+    "id": "TEC076",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "hard",
+    "question": "In deep learning, which algorithm efficiently computes the gradient of the loss function with respect to each weight using the chain rule?",
+    "options": [
+      "Kruskal's algorithm",
+      "Quicksort",
+      "Hough transform",
+      "Backpropagation"
+    ],
+    "correctAnswer": 3,
+    "hint": "Errors are propagated backward from the output layer to earlier layers.",
+    "explanation": "Backpropagation, popularized by Rumelhart, Hinton, and Williams (1986), applies the chain rule backward through a neural network to compute all weight gradients efficiently.",
+    "source": "Rumelhart, Hinton & Williams, Nature (1986)",
+    "language": "en"
+  },
+  {
+    "id": "TEC077",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "hard",
+    "question": "In quantum computing, which phenomenon allows a qubit to exist in a linear combination of |0⟩ and |1⟩ prior to measurement?",
+    "options": [
+      "Quantum superposition",
+      "Optical refraction",
+      "Thermal conduction",
+      "Frequency demodulation"
+    ],
+    "correctAnswer": 0,
+    "hint": "This principle is also famously illustrated by Schrödinger's cat.",
+    "explanation": "Unlike a classical bit, a qubit can exist in a superposition α|0⟩ + β|1⟩ (where |α|² + |β|² = 1) until measurement collapses it to a basis state.",
+    "source": "Nielsen & Chuang, Quantum Computation",
+    "language": "en"
+  },
+  {
+    "id": "TEC078",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "hard",
+    "question": "Which inter-domain routing protocol enables Autonomous Systems (AS) across the global Internet to exchange routing information?",
+    "options": [
+      "ARP (Address Resolution Protocol)",
+      "BGP (Border Gateway Protocol)",
+      "ICMP",
+      "DHCP"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is often described as the 'glue' connecting major Internet networks.",
+    "explanation": "BGP (Border Gateway Protocol, RFC 4271) is the exterior gateway protocol that exchanges reachability information between Autonomous Systems across the Internet.",
+    "source": "RFC 4271 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC079",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "hard",
+    "question": "Which cryptographic key-exchange method, published in 1976, allows two parties to establish a shared secret over an insecure channel?",
+    "options": [
+      "Huffman coding",
+      "Kalman filter",
+      "Diffie-Hellman key exchange",
+      "Newton-Raphson method"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is named after Whitfield Diffie and Martin Hellman.",
+    "explanation": "Published in 1976, Diffie-Hellman key exchange relies on the hardness of the discrete logarithm problem so two parties can agree on a shared secret over a public channel.",
+    "source": "Diffie & Hellman, IEEE Trans. Info. Theory (1976)",
+    "language": "en"
+  },
+  {
+    "id": "TEC080",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "hard",
+    "question": "In the CAP theorem for distributed systems, what are the three properties of which at most two can be simultaneously guaranteed?",
+    "options": [
+      "Compression, Authentication, Parallelism",
+      "Cryptography, Auditing, Persistence",
+      "Compilation, Abstraction, Polymorphism",
+      "Consistency, Availability, Partition tolerance"
+    ],
+    "correctAnswer": 3,
+    "hint": "The initials C, A, and P stand directly for these three guarantees.",
+    "explanation": "Formulated by Eric Brewer and proven by Gilbert and Lynch (2002), the CAP theorem states that during a network partition (P), a distributed data store must choose between Consistency (C) and Availability (A).",
+    "source": "Gilbert & Lynch, ACM SIGACT News (2002)",
+    "language": "en"
+  },
+  {
+    "id": "TEC081",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "hard",
+    "question": "Which training technique for large language models uses human preference rankings to align outputs with helpfulness and safety?",
+    "options": [
+      "RLHF (Reinforcement Learning from Human Feedback)",
+      "PCA (Principal Component Analysis)",
+      "FFT (Fast Fourier Transform)",
+      "DNSSEC"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its acronym combines Reinforcement Learning (RL) with Human Feedback (HF).",
+    "explanation": "RLHF trains a reward model from human comparisons and then fine-tunes the language model via reinforcement learning to better follow human intent.",
+    "source": "Ouyang et al., NeurIPS 2022 (InstructGPT)",
+    "language": "en"
+  },
+  {
+    "id": "TEC082",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "hard",
+    "question": "Which transport protocol underlies HTTP/3 (standardized in 2022) to reduce connection setup latency?",
+    "options": [
+      "Plain TCP without TLS",
+      "QUIC (over UDP)",
+      "ICMPv6",
+      "SCTP"
+    ],
+    "correctAnswer": 1,
+    "hint": "Originally developed by Google, it integrates TLS 1.3 directly into its handshake.",
+    "explanation": "HTTP/3 (RFC 9114) runs over QUIC (RFC 9000), a multiplexed UDP-based transport protocol that eliminates TCP head-of-line blocking and speeds up handshakes.",
+    "source": "RFC 9114 / RFC 9000 (IETF)",
+    "language": "en"
+  },
+  {
+    "id": "TEC083",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "hard",
+    "question": "In mobile robotics, what does the acronym SLAM stand for?",
+    "options": [
+      "Sensor Linear Actuator Mode",
+      "Servo Logic Automatic Motion",
+      "Simultaneous Localization and Mapping",
+      "Systematic Laser Axis Measurement"
+    ],
+    "correctAnswer": 2,
+    "hint": "It enables a robot to build a map of an unknown area while tracking its own position within it.",
+    "explanation": "SLAM (Simultaneous Localization and Mapping) refers to computational methods that allow an autonomous robot to map an unknown environment while simultaneously localizing itself.",
+    "source": "Durrant-Whyte & Bailey, IEEE Robotics & Automation (2006)",
+    "language": "en"
+  },
+  {
+    "id": "TEC084",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Which early packet-switching network, launched in 1969 by the U.S. Department of Defense, was the direct precursor to the Internet?",
+    "options": [
+      "Minitel",
+      "BitTorrent",
+      "Ethernet",
+      "ARPANET"
+    ],
+    "correctAnswer": 3,
+    "hint": "It initially connected four U.S. research institutions, including UCLA and Stanford.",
+    "explanation": "ARPANET sent its first host-to-host message between UCLA and SRI on October 29, 1969, and later adopted TCP/IP in 1983, forming the foundation of the modern Internet.",
+    "source": "DARPA / Internet Hall of Fame",
+    "language": "en"
+  },
+  {
+    "id": "TEC085",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "hard",
+    "question": "Which hardware security vulnerabilities disclosed in January 2018 exploited speculative execution to read protected memory?",
+    "options": [
+      "Spectre and Meltdown",
+      "Heartbleed",
+      "Stuxnet",
+      "WannaCry"
+    ],
+    "correctAnswer": 0,
+    "hint": "These two famous flaws affected modern out-of-order CPUs via cache side channels.",
+    "explanation": "Disclosed in January 2018 by Google Project Zero and academic researchers, Spectre and Meltdown exploited speculative execution and CPU cache side-channel timing.",
+    "source": "Google Project Zero / CVE-2017-5753 & CVE-2017-5754",
+    "language": "en"
+  },
+  {
+    "id": "TEC086",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "hard",
+    "question": "In a modern smartphone, what does the acronym SoC stand for?",
+    "options": [
+      "Storage of Cloud",
+      "System on a Chip",
+      "Signal over Cellular",
+      "Screen on Circuit"
+    ],
+    "correctAnswer": 1,
+    "hint": "It integrates the CPU, GPU, NPU, and memory controllers onto a single silicon die.",
+    "explanation": "A System on a Chip (SoC) combines the CPU, GPU, AI accelerator, memory controller, and often cellular modem onto one chip for compactness and power efficiency.",
+    "source": "IEEE Solid-State Circuits",
+    "language": "en"
+  },
+  {
+    "id": "TEC087",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "hard",
+    "question": "How many bits are in an IPv6 address, designed to solve IPv4 address exhaustion?",
+    "options": [
+      "48 bits",
+      "64 bits",
+      "128 bits",
+      "256 bits"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is exactly four times the length of a 32-bit IPv4 address.",
+    "explanation": "IPv6 uses 128-bit addresses (written as 8 groups of 4 hexadecimal digits), providing 2^128 (about 3.4 × 10^38) unique addresses.",
+    "source": "RFC 8200 / IETF",
+    "language": "en"
+  },
+  {
+    "id": "TEC088",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "hard",
+    "question": "Which systems programming language originally sponsored by Mozilla (1.0 in 2015) guarantees memory safety at compile time without a garbage collector via ownership rules?",
+    "options": [
+      "PHP",
+      "Lua",
+      "Visual Basic",
+      "Rust"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its compiler is famous for its 'borrow checker'.",
+    "explanation": "Rust enforces memory safety and prevents data races at compile time through its ownership and borrowing system, without requiring a runtime garbage collector.",
+    "source": "The Rust Programming Language / Mozilla",
+    "language": "en"
+  },
+  {
+    "id": "TEC089",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "hard",
+    "question": "Which quantum algorithm published by Peter Shor in 1994 can factor large integers in polynomial time on a fault-tolerant quantum computer?",
+    "options": [
+      "Shor's algorithm",
+      "Grover's algorithm",
+      "A* search algorithm",
+      "Dijkstra's algorithm"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its theoretical threat to RSA drives the development of post-quantum cryptography.",
+    "explanation": "Shor's algorithm uses the quantum Fourier transform to factor large integers in polynomial time, motivating the transition to post-quantum cryptography.",
+    "source": "Peter Shor, IEEE FOCS (1994)",
+    "language": "en"
+  },
+  {
+    "id": "TEC090",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "difficulty": "hard",
+    "question": "Which property of a cryptographic hash function like SHA-256 makes it computationally infeasible to find two distinct inputs producing the same digest?",
+    "options": [
+      "Linear reversibility",
+      "Collision resistance",
+      "Lossless compression",
+      "Sequential indexing"
+    ],
+    "correctAnswer": 1,
+    "hint": "When two different inputs produce the same hash, it is called a 'collision'.",
+    "explanation": "Collision resistance ensures that it is computationally infeasible to find two distinct inputs x ≠ y such that H(x) = H(y), a core property of SHA-256.",
+    "source": "NIST FIPS 180-4 (SHA-2)",
+    "language": "en"
+  },
+  {
+    "id": "TEC091",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "hard",
+    "question": "In robotics and control theory, what do the three letters of a PID controller stand for?",
+    "options": [
+      "Parallel, Industrial, Digital",
+      "Position, Inertia, Distance",
+      "Proportional, Integral, Derivative",
+      "Power, Intensity, Duty"
+    ],
+    "correctAnswer": 2,
+    "hint": "The three terms respond to present error, accumulated past error, and the rate of change of error.",
+    "explanation": "A PID controller continuously computes a control output from the Proportional (present), Integral (accumulated), and Derivative (rate of change) error terms.",
+    "source": "Åström & Hägglund, PID Controllers / IEEE",
+    "language": "en"
+  },
+  {
+    "id": "TEC092",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Which first commercial 4-bit single-chip microprocessor, released by Intel in 1971, launched the microprocessor era?",
+    "options": [
+      "Intel Pentium",
+      "Motorola 68000",
+      "AMD Ryzen",
+      "Intel 4004"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its model number both starts and ends with the digit 4.",
+    "explanation": "Released in November 1971 and designed by Federico Faggin, Ted Hoff, Stanley Mazor, and Masatoshi Shima, the 4-bit Intel 4004 contained 2,300 transistors.",
+    "source": "Intel Museum / IEEE Milestone",
+    "language": "en"
+  },
+  {
+    "id": "TEC093",
+    "category": "technology",
+    "subcategory": "internet",
+    "difficulty": "hard",
+    "question": "Which web vulnerability involves injecting malicious client-side JavaScript into web pages viewed by other users?",
+    "options": [
+      "XSS (Cross-Site Scripting)",
+      "ARP Spoofing",
+      "Buffer Underflow",
+      "DNS Amplification"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its three-letter acronym ends with 'SS'.",
+    "explanation": "Cross-Site Scripting (XSS) occurs when an application includes untrusted data in a web page without proper validation or escaping, allowing attackers to run scripts in victims' browsers.",
+    "source": "OWASP Top 10",
+    "language": "en"
+  },
+  {
+    "id": "TEC094",
+    "category": "technology",
+    "subcategory": "computing",
+    "difficulty": "hard",
+    "question": "In theoretical computer science, which famous open problem asks whether every problem whose solution can be quickly verified can also be quickly solved?",
+    "options": [
+      "Goldbach's conjecture",
+      "The P vs NP problem",
+      "The Riemann hypothesis",
+      "Fermat's Last Theorem"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is one of the seven Clay Millennium Prize Problems.",
+    "explanation": "The P versus NP problem asks whether problems verifiable in polynomial time (NP) can always be solved in polynomial time (P). It remains unsolved.",
+    "source": "Clay Mathematics Institute / Cook (1971)",
+    "language": "en"
+  },
+  {
+    "id": "TEC095",
+    "category": "technology",
+    "subcategory": "ai",
+    "difficulty": "hard",
+    "question": "In a standard Transformer, what is the time and memory complexity of full self-attention with respect to sequence length n?",
+    "options": [
+      "O(log n)",
+      "O(1)",
+      "O(n²)",
+      "O(n!)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Every token computes an attention score with every other token in the sequence.",
+    "explanation": "Standard scaled dot-product self-attention constructs an n × n attention matrix across all pairs of tokens, yielding O(n²) complexity.",
+    "source": "Vaswani et al., NeurIPS 2017",
+    "language": "en"
+  },
+  {
+    "id": "TEC096",
+    "category": "technology",
+    "subcategory": "networks",
+    "difficulty": "hard",
+    "question": "Which layer of the OSI model is responsible for logical addressing and packet routing across networks (where IP operates)?",
+    "options": [
+      "Layer 1 (Physical)",
+      "Layer 5 (Session)",
+      "Layer 7 (Application)",
+      "Layer 3 (Network)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Routers primarily operate at this layer.",
+    "explanation": "In the OSI model (ISO/IEC 7498-1), Layer 3 (Network layer) handles logical addressing and routing of packets between networks, as performed by IP.",
+    "source": "ISO/IEC 7498-1 (OSI Model)",
+    "language": "en"
+  },
+  {
+    "id": "TEC097",
+    "category": "technology",
+    "subcategory": "smartphones",
+    "difficulty": "hard",
+    "question": "Which orthogonal multicarrier modulation scheme is at the core of 4G LTE, 5G NR, and modern Wi-Fi?",
+    "options": [
+      "OFDM",
+      "AM (Amplitude Modulation)",
+      "Pulsed Morse",
+      "Analog FSK"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its acronym stands for 'Orthogonal Frequency-Division Multiplexing'.",
+    "explanation": "OFDM splits a radio channel into many closely spaced orthogonal subcarriers, boosting spectral efficiency and resilience against multipath fading.",
+    "source": "3GPP TS 38.211 / IEEE 802.11",
+    "language": "en"
+  },
+  {
+    "id": "TEC098",
+    "category": "technology",
+    "subcategory": "programming",
+    "difficulty": "hard",
+    "question": "In relational databases, what does the acronym ACID stand for regarding transactions?",
+    "options": [
+      "Access, Compression, Indexing, Deployment",
+      "Atomicity, Consistency, Isolation, Durability",
+      "Authentication, Cryptography, Integrity, Delivery",
+      "Allocation, Compilation, Interpretation, Debugging"
+    ],
+    "correctAnswer": 1,
+    "hint": "These four guarantees keep database transactions reliable even during failures.",
+    "explanation": "ACID (Atomicity, Consistency, Isolation, Durability) ensures that database transactions are processed completely, consistently, independently, and permanently.",
+    "source": "Härder & Reuter, ACM Computing Surveys (1983)",
+    "language": "en"
+  },
+  {
+    "id": "TEC099",
+    "category": "technology",
+    "subcategory": "robotics",
+    "difficulty": "hard",
+    "question": "In robotics kinematics, what is the problem of computing joint angles required to place a robot arm's end-effector at a target position and orientation?",
+    "options": [
+      "GPS triangulation",
+      "Linear color interpolation",
+      "Inverse kinematics",
+      "Pulse-width modulation"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is the reverse of forward kinematics (which computes pose from joint angles).",
+    "explanation": "Inverse kinematics (IK) solves for the joint angles needed to achieve a desired 3D position and orientation of a robotic manipulator's end-effector.",
+    "source": "Siciliano & Khatib, Springer Handbook of Robotics",
+    "language": "en"
+  },
+  {
+    "id": "TEC100",
+    "category": "technology",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Which prestigious annual award, presented by the ACM since 1966, is widely regarded as the Nobel Prize of computing?",
+    "options": [
+      "The Fields Medal",
+      "The Pritzker Prize",
+      "The Abel Prize",
+      "The Turing Award"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after the British pioneer of computability and AI.",
+    "explanation": "The A.M. Turing Award, presented annually by the Association for Computing Machinery (ACM) since 1966, honors major lasting contributions to computer science.",
+    "source": "ACM (Association for Computing Machinery)",
+    "language": "en"
+  }
+]

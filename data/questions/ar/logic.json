@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "LOG001",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد الذي يُكمل المتتالية: 2، 4، 6، 8، 10، ...؟",
+    "options": [
+      "12",
+      "11",
+      "14",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "hint": "نضيف العدد نفسه في كل خطوة.",
+    "explanation": "هذه متتالية حسابية أساسها +2، إذن: 10 + 2 = 12.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG002",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "ما ناتج 17 + 28؟",
+    "options": [
+      "43",
+      "45",
+      "47",
+      "55"
+    ],
+    "correctAnswer": 1,
+    "hint": "اجمع 17 + 20 أولاً ثم أضف 8.",
+    "explanation": "17 + 20 = 37، ثم 37 + 8 = 45.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG003",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "ما الشيء الذي يزداد بللاً كلما جفّف أكثر؟",
+    "options": [
+      "الإسفنج الجاف",
+      "الشمس",
+      "المنشفة",
+      "الرمل"
+    ],
+    "correctAnswer": 2,
+    "hint": "تستخدمه مباشرةً بعد الاستحمام.",
+    "explanation": "تمتص المنشفة الماء أثناء تجفيف الجسم أو الأسطح، لذلك تزداد بللاً كلما جفّفت أكثر.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG004",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "جميع القطط ثدييات. ميا قطة. ماذا نستنتج بيقين؟",
+    "options": [
+      "جميع الثدييات قطط",
+      "ميا طائر",
+      "لا يوجد ثديي هو قطة",
+      "ميا من الثدييات"
+    ],
+    "correctAnswer": 3,
+    "hint": "إذا كان أ ينتمي إلى ب، وكل ب هو ج، فإن أ هو ج.",
+    "explanation": "بحسب القياس المنطقي، بما أن كل القطط ثدييات وميا قطة، فميا بالضرورة من الثدييات.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG005",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد التالي في المتتالية: 3، 6، 12، 24، ...؟",
+    "options": [
+      "48",
+      "36",
+      "42",
+      "54"
+    ],
+    "correctAnswer": 0,
+    "hint": "كل حد يساوي ضعف الحد السابق له.",
+    "explanation": "هذه متتالية هندسية أساسها 2، إذن: 24 × 2 = 48.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG006",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "سعر الدفتر الواحد 3 دولارات. كم سعر 5 دفاتر متماثلة؟",
+    "options": [
+      "8 دولارات",
+      "15 دولاراً",
+      "12 دولاراً",
+      "18 دولاراً"
+    ],
+    "correctAnswer": 1,
+    "hint": "اضرب سعر الدفتر الواحد في عدد الدفاتر.",
+    "explanation": "5 × 3 = 15 دولاراً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG007",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "كم وجهاً يمتلك المكعب؟",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "hint": "تذكّر حجر النرد التقليدي.",
+    "explanation": "يمتلك المكعب 6 أوجه مربعة (مثل حجر النرد المرقّم من 1 إلى 6)، و8 رؤوس و12 حرفاً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG008",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "ما الكلمة المختلفة بين: تفاحة، موزة، جزرة، برتقالة؟",
+    "options": [
+      "تفاحة",
+      "موزة",
+      "برتقالة",
+      "جزرة"
+    ],
+    "correctAnswer": 3,
+    "hint": "ثلاثة من هذه الأطعمة فواكه.",
+    "explanation": "التفاحة والموزة والبرتقالة فواكه، بينما الجزرة خضار جذري.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG009",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "ما ناتج 9 × 8؟",
+    "options": [
+      "72",
+      "64",
+      "81",
+      "68"
+    ],
+    "correctAnswer": 0,
+    "hint": "احسب 10 × 8 ثم اطرح 8.",
+    "explanation": "10 × 8 = 80، ثم 80 − 8 = 72.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG010",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "في سباق جري، تجاوزت المتسابق الذي يحتل المركز 2. ما مركزك الآن؟",
+    "options": [
+      "المركز 1",
+      "المركز 2",
+      "المركز 3",
+      "المركز 4"
+    ],
+    "correctAnswer": 1,
+    "hint": "تأخذ بالضبط مكان المتسابق الذي تجاوزته للتو.",
+    "explanation": "عندما تتجاوز صاحب المركز 2 تحلّ مكانه فتصبح في المركز 2، بينما يظل صاحب المركز 1 أمامك.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG011",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد الذي يُكمل المتتالية: 5، 10، 15، 20، 25، ...؟",
+    "options": [
+      "28",
+      "35",
+      "30",
+      "40"
+    ],
+    "correctAnswer": 2,
+    "hint": "إنها مضاعفات العدد 5 المتتالية.",
+    "explanation": "بإضافة 5 في كل خطوة: 25 + 5 = 30.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG012",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "ما ناتج 100 − 37؟",
+    "options": [
+      "67",
+      "73",
+      "53",
+      "63"
+    ],
+    "correctAnswer": 3,
+    "hint": "اطرح 30 من 100 أولاً ثم اطرح 7.",
+    "explanation": "100 − 30 = 70، ثم 70 − 7 = 63.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG013",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "ما نصف العدد 84؟",
+    "options": [
+      "42",
+      "44",
+      "38",
+      "48"
+    ],
+    "correctAnswer": 0,
+    "hint": "اقسم 80 على 2 واقسم 4 على 2 ثم اجمع الناتجين.",
+    "explanation": "84 ÷ 2 = 40 + 2 = 42.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG014",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "علي أطول من سارة، وسارة أطول من عمر. من هو الأطول بين الثلاثة؟",
+    "options": [
+      "سارة",
+      "علي",
+      "عمر",
+      "لا يمكن التحديد"
+    ],
+    "correctAnswer": 1,
+    "hint": "رتّبهم من الأطول إلى الأقصر: علي > سارة > عمر.",
+    "explanation": "بخاصية التعدّي، بما أن علي > سارة وسارة > عمر، فإن علي هو الأطول.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG015",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "ما مجموع قياسات الزوايا الداخلية الثلاث لأي مثلث في الهندسة الإقليدية؟",
+    "options": [
+      "90°",
+      "270°",
+      "180°",
+      "360°"
+    ],
+    "correctAnswer": 2,
+    "hint": "يساوي قياس الزاوية المستقيمة.",
+    "explanation": "في أي مثلث في المستوى الإقليدي، يساوي مجموع زواياه الداخلية دائماً 180°.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG016",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد الذي يُكمل المتتالية: 1، 4، 9، 16، 25، ...؟",
+    "options": [
+      "30",
+      "32",
+      "49",
+      "36"
+    ],
+    "correctAnswer": 3,
+    "hint": "إنها مربعات الأعداد الصحيحة المتتالية: 1²، 2²، 3²...",
+    "explanation": "الحدود هي 1² و2² و3² و4² و5²، إذن الحد التالي هو 6² = 36.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG017",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "ما الشيء الذي له عقارب لكنه لا يلسع؟",
+    "options": [
+      "الساعة",
+      "العقرب الصحراوي",
+      "الميزان",
+      "المسطرة"
+    ],
+    "correctAnswer": 0,
+    "hint": "تُستخدم لمعرفة الساعات والدقائق.",
+    "explanation": "للساعة عقارب (للساعات والدقائق والثواني) تدل على الوقت ولا تلسع.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG018",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "كم حرفاً مختلفاً (دون احتساب التكرار) في كلمة «RADAR»؟",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "hint": "احسب كل حرف فريد مرة واحدة فقط: R وA وD.",
+    "explanation": "تتكون كلمة RADAR من 5 أحرف إجمالاً، لكنها تحتوي على 3 أحرف مختلفة فقط هي: R وA وD.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG019",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "ما ناتج 144 ÷ 12؟",
+    "options": [
+      "11",
+      "14",
+      "12",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "hint": "ما العدد الذي إذا ضُرب في نفسه كان الناتج 144؟",
+    "explanation": "12 × 12 = 144، إذن 144 ÷ 12 = 12.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG020",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "ما محيط مربع طول ضلعه 7 سم؟",
+    "options": [
+      "14 سم",
+      "49 سم",
+      "21 سم",
+      "28 سم"
+    ],
+    "correctAnswer": 3,
+    "hint": "للمربع 4 أضلاع متساوية في الطول.",
+    "explanation": "محيط المربع = 4 × طول الضلع = 4 × 7 = 28 سم.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG021",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد الذي يُكمل المتتالية التنازلية: 100، 90، 80، 70، ...؟",
+    "options": [
+      "60",
+      "65",
+      "50",
+      "55"
+    ],
+    "correctAnswer": 0,
+    "hint": "نطرح 10 في كل خطوة.",
+    "explanation": "هذه متتالية حسابية تنقص بمقدار 10 في كل خطوة: 70 − 10 = 60.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG022",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "كم شهراً في السنة يحتوي على 28 يوماً على الأقل؟",
+    "options": [
+      "1",
+      "12",
+      "6",
+      "11"
+    ],
+    "correctAnswer": 1,
+    "hint": "اقرأ السؤال بدقة: «28 يوماً على الأقل».",
+    "explanation": "جميع أشهر السنة الـ 12 تحتوي على 28 أو 29 أو 30 أو 31 يوماً، إذن كلها تحتوي على 28 يوماً على الأقل.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG023",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "«إذا أمطرت السماء، تبتلّ الأرض.» واليوم تمطر السماء. ماذا نستنتج؟",
+    "options": [
+      "السماء لا تمطر",
+      "الأرض جافة",
+      "الأرض مبتلّة",
+      "الثلج يتساقط"
+    ],
+    "correctAnswer": 2,
+    "hint": "طبّق القاعدة «إذا تحقق أ فإن ب يتحقق» مباشرةً.",
+    "explanation": "وفق قاعدة الإثبات المنطقي (Modus Ponens)، بما أن الشرط تحقق (المطر)، فإن النتيجة (ابتلال الأرض) تتحقق بالضرورة.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG024",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "ما ناتج 25 × 4؟",
+    "options": [
+      "80",
+      "120",
+      "90",
+      "100"
+    ],
+    "correctAnswer": 3,
+    "hint": "ضعف 25 هو 50، ثم ضاعف الناتج مرة أخرى.",
+    "explanation": "25 × 2 = 50، ثم 50 × 2 = 100.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG025",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "أيهما أثقل وزناً: 1 كيلوغرام من الريش أم 1 كيلوغرام من الحديد؟",
+    "options": [
+      "لهما الوزن نفسه تماماً",
+      "1 كيلوغرام من الحديد",
+      "1 كيلوغرام من الريش",
+      "يعتمد على الشكل"
+    ],
+    "correctAnswer": 0,
+    "hint": "انظر إلى الكتلة المذكورة لكل منهما.",
+    "explanation": "كلاهما له الكتلة نفسها بالضبط وهي 1 كيلوغرام، والفرق بينهما في الحجم فقط.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG026",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد التالي في متتالية فيبوناتشي الشهيرة: 1، 1، 2، 3، 5، 8، ...؟",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "15"
+    ],
+    "correctAnswer": 1,
+    "hint": "كل عدد يساوي مجموع العددين السابقين له.",
+    "explanation": "في متتالية فيبوناتشي، كل حد يساوي مجموع الحدين السابقين: 5 + 8 = 13.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG027",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "كم زاوية قائمة يمتلك المستطيل؟",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "hint": "قياس كل ركن من أركان المستطيل 90°.",
+    "explanation": "بحسب التعريف الهندسي، المستطيل شكل رباعي يمتلك 4 زوايا قائمة (كل منها 90°).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG028",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "ما الحرف اللاتيني الذي يُكمل المتتالية: A، C، E، G، ...؟",
+    "options": [
+      "H",
+      "J",
+      "K",
+      "I"
+    ],
+    "correctAnswer": 3,
+    "hint": "نتخطّى حرفاً واحداً في كل خطوة من الأبجدية.",
+    "explanation": "بالتقدّم حرفين في كل خطوة: A ثم C ثم E ثم G ثم I.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG029",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "كم دقيقة توجد في 3 ساعات و20 دقيقة؟",
+    "options": [
+      "200 دقيقة",
+      "180 دقيقة",
+      "220 دقيقة",
+      "160 دقيقة"
+    ],
+    "correctAnswer": 0,
+    "hint": "الساعة الواحدة تساوي 60 دقيقة.",
+    "explanation": "3 × 60 = 180 دقيقة، ثم 180 + 20 = 200 دقيقة.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG030",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "اختار ثلاثة أصدقاء (لينا، كريم، نادية) مشروباً مختلفاً لكل منهم: شاي أو قهوة أو عصير. لينا لا تشرب الشاي ولا القهوة. ماذا تشرب لينا؟",
+    "options": [
+      "الشاي",
+      "العصير",
+      "القهوة",
+      "لا يمكن التحديد"
+    ],
+    "correctAnswer": 1,
+    "hint": "استبعد المشروبين اللذين لا تشربهما لينا.",
+    "explanation": "باستبعاد الشاي والقهوة من الخيارات الثلاثة، يتبقى العصير فقط للينا.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG031",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "كم يساوي 15% من العدد 200؟",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "45"
+    ],
+    "correctAnswer": 2,
+    "hint": "15% من 100 تساوي 15؛ ضاعفها للعدد 200.",
+    "explanation": "(15 ÷ 100) × 200 = 15 × 2 = 30.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG032",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "ما الشيء الذي يكون أمامك دائماً لكنك لا تستطيع رؤيته أبداً؟",
+    "options": [
+      "المرآة",
+      "ظلّك",
+      "الأفق",
+      "المستقبل"
+    ],
+    "correctAnswer": 3,
+    "hint": "إنه مفهوم مرتبط بالزمن الذي لم يأتِ بعد.",
+    "explanation": "المستقبل أمامنا دائماً في الزمن، لكن لا أحد يستطيع رؤيته.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG033",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "ما العدد الذي يُكمل المتتالية: 2، 5، 8، 11، 14، ...؟",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "hint": "احسب الفرق الثابت بين كل حدين متتاليين.",
+    "explanation": "يزداد كل حد بمقدار 3 عن السابق، إذن: 14 + 3 = 17.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG034",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "إذا احتاجت 5 آلات إلى 5 دقائق لصنع 5 قطع، فكم دقيقة تحتاج 100 آلة لصنع 100 قطعة؟",
+    "options": [
+      "100 دقيقة",
+      "5 دقائق",
+      "20 دقيقة",
+      "دقيقة واحدة"
+    ],
+    "correctAnswer": 1,
+    "hint": "كم تستغرق آلة واحدة فقط لصنع قطعة واحدة؟",
+    "explanation": "تصنع كل آلة قطعة واحدة في 5 دقائق؛ وعند عمل 100 آلة معاً بالتوازي تصنع 100 قطعة في 5 دقائق أيضاً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG035",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "كم مرة يظهر الرقم 9 عند كتابة جميع الأعداد الصحيحة من 1 إلى 20؟",
+    "options": [
+      "مرة واحدة (1)",
+      "3 مرات",
+      "مرتان (2)",
+      "4 مرات"
+    ],
+    "correctAnswer": 2,
+    "hint": "اذكر الأعداد بين 1 و20 التي تحتوي على الرقم 9.",
+    "explanation": "العددان الوحيدان هما 9 و19، إذن يظهر الرقم 9 مرتين (2).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG036",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "ما مساحة مستطيل طوله 9 أمتار وعرضه 4 أمتار؟",
+    "options": [
+      "26 م²",
+      "13 م²",
+      "40 م²",
+      "36 م²"
+    ],
+    "correctAnswer": 3,
+    "hint": "اضرب الطول في العرض.",
+    "explanation": "المساحة = الطول × العرض = 9 × 4 = 36 م².",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG037",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "في حجر النرد القياسي، يساوي مجموع كل وجهين متقابلين دائماً 7. ما الرقم المقابل للرقم 2؟",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "hint": "احسب 7 − 2.",
+    "explanation": "بما أن مجموع الوجهين المتقابلين يساوي 7، فإن الوجه المقابل لـ 2 هو 7 − 2 = 5.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG038",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "عند جمع أي عددين صحيحين زوجيين، يكون الناتج دائماً:",
+    "options": [
+      "عدداً فردياً",
+      "عدداً زوجياً",
+      "عدداً أولياً",
+      "مضاعفاً للعدد 4"
+    ],
+    "correctAnswer": 1,
+    "hint": "اكتب العددين الزوجيين على الصورة 2a و2b.",
+    "explanation": "2a + 2b = 2(a + b)، وهو عدد يقبل القسمة على 2 دائماً، أي عدد زوجي دائماً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG039",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "ما الشيء الذي يملك مفاتيح كثيرة لكنه لا يفتح أي قفل؟",
+    "options": [
+      "سلسلة المفاتيح",
+      "الخزنة",
+      "البيانو",
+      "القفل الحديدي"
+    ],
+    "correctAnswer": 2,
+    "hint": "يُستخدم لعزف الموسيقى.",
+    "explanation": "يمتلك البيانو مفاتيح بيضاء وسوداء لعزف النغمات الموسيقية، ولا يفتح أي قفل.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG040",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "تعرّض أب وابنه لحادث. في المستشفى نظر الجرّاح إلى الفتى وقال: «لا أستطيع إجراء العملية له، إنه ابني!» كيف يكون ذلك ممكناً؟",
+    "options": [
+      "للفتى أخ توأم",
+      "أخطأ الجرّاح في الغرفة",
+      "هذا مستحيل منطقياً",
+      "الجرّاح هو والدة الفتى"
+    ],
+    "correctAnswer": 3,
+    "hint": "يمكن أن يكون الطبيب الجرّاح رجلاً أو امرأة.",
+    "explanation": "الطبيبة الجرّاحة هي ببساطة والدة الفتى، وهو لغز كلاسيكي يكشف التحيز المعرفي التلقائي.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG041",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية: 2، 6، 12، 20، 30، ...؟",
+    "options": [
+      "42",
+      "40",
+      "44",
+      "38"
+    ],
+    "correctAnswer": 0,
+    "hint": "لاحظ الفروق المتتالية: +4، +6، +8، +10...",
+    "explanation": "يزداد الفرق بمقدار 2 في كل خطوة، إذن نضيف 12 إلى 30 فنحصل على 42 (وهي أيضاً 6 × 7).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG042",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "ما ناتج 13 × 13؟",
+    "options": [
+      "156",
+      "169",
+      "179",
+      "163"
+    ],
+    "correctAnswer": 1,
+    "hint": "استخدم المتطابقة (10 + 3)² = 100 + 60 + 9.",
+    "explanation": "13 × 13 = 100 + 60 + 9 = 169.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG043",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "يكلف مضرب وكرة معاً 1.10 دولار، ويزيد سعر المضرب عن سعر الكرة بمقدار 1.00 دولار. كم سعر الكرة؟",
+    "options": [
+      "0.10 دولار",
+      "0.15 دولار",
+      "0.05 دولار",
+      "0.20 دولار"
+    ],
+    "correctAnswer": 2,
+    "hint": "لو كان سعر الكرة 0.10 لكان سعر المضرب 1.10 والمجموع 1.20.",
+    "explanation": "بفرض سعر الكرة x: فإن x + (x + 1.00) = 1.10 ومنه 2x = 0.10 إذن x = 0.05 دولار.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG044",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية: 3، 5، 9، 17، 33، ...؟",
+    "options": [
+      "64",
+      "66",
+      "61",
+      "65"
+    ],
+    "correctAnswer": 3,
+    "hint": "الفروق بين الحدود تتضاعف في كل خطوة: +2، +4، +8، +16...",
+    "explanation": "تتضاعف الزيادة في كل خطوة (+2، +4، +8، +16، +32)، إذن 33 + 32 = 65.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG045",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "إذا كانت العبارة «جميع المربعات مستطيلات» صحيحة، فأي عبارة مما يلي صحيحة بالضرورة؟",
+    "options": [
+      "إذا لم يكن الشكل مستطيلاً فإنه ليس مربعاً",
+      "جميع المستطيلات مربعات",
+      "بعض المربعات ليست مستطيلات",
+      "لا يوجد شكل مربع ومستطيل معاً"
+    ],
+    "correctAnswer": 0,
+    "hint": "استخدم العكس النقيض: «إذا أ فإن ب» تكافئ «إذا لم يتحقق ب فلن يتحقق أ».",
+    "explanation": "العكس النقيض لعبارة «مربع ← مستطيل» هو «ليس مستطيلاً ← ليس مربعاً»، وهو مكافئ منطقياً لها.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG046",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "كم حرفاً (ضلعاً) يمتلك المكعب؟",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "16"
+    ],
+    "correctAnswer": 1,
+    "hint": "احسب 4 أحرف في الأعلى، و4 في الأسفل، و4 عمودية.",
+    "explanation": "للمكعب 4 أحرف علوية و4 سفلية و4 عمودية، بمجموع 12 حرفاً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG047",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "تتضاعف مساحة نباتات زنبق الماء في بحيرة كل يوم. إذا غطت البحيرة بالكامل في اليوم 48، ففي أي يوم غطت نصف البحيرة؟",
+    "options": [
+      "اليوم 24",
+      "اليوم 36",
+      "اليوم 47",
+      "اليوم 46"
+    ],
+    "correctAnswer": 2,
+    "hint": "بما أن المساحة تتضاعف كل يوم، فكر في اليوم الذي يسبق اليوم 48 مباشرةً.",
+    "explanation": "لأن المساحة تتضاعف يومياً، فقد كانت تغطي نصف البحيرة في اليوم السابق مباشرةً لليوم 48، أي اليوم 47.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG048",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "كم يساوي ثلاثة أرباع (3/4) العدد 120؟",
+    "options": [
+      "80",
+      "96",
+      "75",
+      "90"
+    ],
+    "correctAnswer": 3,
+    "hint": "احسب ربع العدد 120 أولاً ثم اضربه في 3.",
+    "explanation": "120 ÷ 4 = 30، ثم 30 × 3 = 90.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG049",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "ما أصغر عدد متناظر (يُقرأ من اليمين كاليسار) أكبر تماماً من 121؟",
+    "options": [
+      "131",
+      "122",
+      "141",
+      "212"
+    ],
+    "correctAnswer": 0,
+    "hint": "العدد المتناظر يُقرأ بالطريقة نفسها من اليسار إلى اليمين ومن اليمين إلى اليسار.",
+    "explanation": "بتثبيت الرقم 1 على الطرفين وزيادة رقم العشرات من 2 إلى 3 نحصل على 131.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG050",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "يسير قطار بسرعة ثابتة مقدارها 90 كم/ساعة لمدة ساعتين و30 دقيقة. ما المسافة التي يقطعها؟",
+    "options": [
+      "210 كم",
+      "225 كم",
+      "240 كم",
+      "180 كم"
+    ],
+    "correctAnswer": 1,
+    "hint": "ساعتان و30 دقيقة تساوي 2.5 ساعة.",
+    "explanation": "المسافة = السرعة × الزمن = 90 × 2.5 = 180 + 45 = 225 كم.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG051",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية: 1، 8، 27، 64، ...؟",
+    "options": [
+      "100",
+      "128",
+      "125",
+      "81"
+    ],
+    "correctAnswer": 2,
+    "hint": "إنها مكعبات الأعداد الصحيحة المتتالية: 1³، 2³، 3³...",
+    "explanation": "1³ = 1، 2³ = 8، 3³ = 27، 4³ = 64، إذن الحد التالي هو 5³ = 125.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG052",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "أنا امرأة. ابنة تيريزا هي أم ابنتي. ما صلة قرابتي بتيريزا؟",
+    "options": [
+      "أمها",
+      "جدّتها",
+      "أختها",
+      "ابنتها"
+    ],
+    "correctAnswer": 3,
+    "hint": "بما أن المتحدثة امرأة، فمن تكون «أم ابنتي»؟",
+    "explanation": "بما أن المتحدثة امرأة، فإن «أم ابنتي» هي المتحدثة نفسها؛ إذن هي ابنة تيريزا.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG053",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "يقف أربعة أشخاص A وB وC وD في طابور. يقف A مباشرةً أمام B، ويقف C خلف B، ويقف D أمام A. من يقف في المركز الثاني من الأمام؟",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "hint": "رتّب الأشخاص الأربعة من الأمام إلى الخلف.",
+    "explanation": "الترتيب الوحيد من الأمام إلى الخلف هو: D ثم A ثم B ثم C، إذن A هو الثاني.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG054",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "ما ناتج 7 × 14؟",
+    "options": [
+      "94",
+      "98",
+      "104",
+      "88"
+    ],
+    "correctAnswer": 1,
+    "hint": "قسّم 14 إلى 10 + 4.",
+    "explanation": "7 × 14 = (7 × 10) + (7 × 4) = 70 + 28 = 98.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG055",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل متتالية الأعداد الأولية: 2، 3، 5، 7، 11، 13، ...؟",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "correctAnswer": 2,
+    "hint": "العدد الأولي لا يقبل القسمة إلا على 1 وعلى نفسه.",
+    "explanation": "الأعداد 14 و15 و16 غير أولية، فالعدد الأولي التالي بعد 13 هو 17.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG056",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "ما المتوسط الحسابي للأعداد: 12، 18، 24، 26؟",
+    "options": [
+      "19",
+      "21",
+      "22",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "hint": "اجمع الأعداد الأربعة ثم اقسم المجموع على 4.",
+    "explanation": "المجموع = 12 + 18 + 24 + 26 = 80، والمتوسط = 80 ÷ 4 = 20.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG057",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "ما قياس الزاوية بين عقربي الساعة عند تمام الساعة الثالثة (3:00)؟",
+    "options": [
+      "90°",
+      "60°",
+      "120°",
+      "45°"
+    ],
+    "correctAnswer": 0,
+    "hint": "الدائرة الكاملة 360° مقسّمة على 12 ساعة، أي 30° لكل ساعة.",
+    "explanation": "عند الساعة 3:00 يكون عقرب الدقائق على 12 وعقرب الساعات على 3، إذن الزاوية = 3 × 30° = 90°.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG058",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "رُسِمَ قُطرا مربع داخل المربع. كم مثلثاً مختلفاً في المجموع يمكن عَدّه في هذا الشكل؟",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "hint": "لا تنسَ المثلثات الكبيرة المتكوّنة من دمج مثلثين صغيرين متجاورين.",
+    "explanation": "يوجد 4 مثلثات صغيرة، إضافةً إلى 4 مثلثات كبيرة يمثل كل منها نصف المربع، فيكون المجموع 4 + 4 = 8 مثلثات.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG059",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "يحتوي درج على 10 جوارب سوداء و10 جوارب بيضاء مختلطة. في الظلام التام، ما أقل عدد من الجوارب يجب سحبه لضمان الحصول على زوج من اللون نفسه؟",
+    "options": [
+      "2",
+      "11",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "hint": "طبّق مبدأ برج الحمام على لونين اثنين.",
+    "explanation": "قد يكون أول جوربين بلونين مختلفين (أسود وأبيض)، أما الجورب الثالث فسيطابق أحدهما حتماً، إذن الحد الأدنى هو 3.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG060",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "كم يساوي 2 أس 6 (2⁶)؟",
+    "options": [
+      "32",
+      "128",
+      "48",
+      "64"
+    ],
+    "correctAnswer": 3,
+    "hint": "ضاعف العدد 2 خمس مرات متتالية: 2، 4، 8، 16، 32...",
+    "explanation": "2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG061",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية الهندسية: 81، 27، 9، 3، ...؟",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "1/3"
+    ],
+    "correctAnswer": 0,
+    "hint": "اقسم كل حد على 3.",
+    "explanation": "81 ÷ 3 = 27، 27 ÷ 3 = 9، 9 ÷ 3 = 3، إذن 3 ÷ 3 = 1.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG062",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "سلعة سعرها 150 دولاراً حصلت على خصم بنسبة 20%. ما سعرها الجديد؟",
+    "options": [
+      "130 دولاراً",
+      "120 دولاراً",
+      "125 دولاراً",
+      "115 دولاراً"
+    ],
+    "correctAnswer": 1,
+    "hint": "احسب 20% من 150 ثم اطرحها من 150.",
+    "explanation": "20% من 150 تساوي 30، إذن السعر بعد الخصم = 150 − 30 = 120 دولاراً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG063",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "كلما أخذتَ منه أكثر ازداد كِبَراً. ما هو؟",
+    "options": [
+      "الحساب البنكي",
+      "الجبل",
+      "الحفرة",
+      "خزان الماء"
+    ],
+    "correctAnswer": 2,
+    "hint": "فكّر فيما يحدث عندما تحفر في الأرض.",
+    "explanation": "كلما أزلتَ تراباً أكثر من الحفرة، ازداد حجمها واتساعها.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG064",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "كل من A وB إما صادق دائماً أو كاذب دائماً. قال A: «B يكذب.» وقال B: «كلانا يكذب.» من الصادق؟",
+    "options": [
+      "B صادق وA كاذب",
+      "كلاهما صادق",
+      "كلاهما كاذب",
+      "A صادق وB كاذب"
+    ],
+    "correctAnswer": 3,
+    "hint": "هل يمكن لشخص صادق أن يقول «كلانا يكذب»؟",
+    "explanation": "لا يمكن لـ B أن يكون صادقاً لأن قوله يناقض نفسه، إذن B كاذب. وبما أن A قال إن B يكذب، فـ A صادق.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG065",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "ما العنصر الذي يُكمل النمط: 1A، 2C، 3E، 4G، ...؟",
+    "options": [
+      "5I",
+      "5H",
+      "6I",
+      "5J"
+    ],
+    "correctAnswer": 0,
+    "hint": "تزداد الأرقام بمقدار 1 وتتقدم الحروف بمقدار 2.",
+    "explanation": "بعد الرقم 4 يأتي 5، وبعد الحرف G بحرفين يأتي I، فالإجابة 5I.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG066",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "إذا اصطادت 3 قطط 3 فئران في 3 دقائق، فكم دقيقة تحتاج 6 قطط لاصطياد 6 فئران بالمعدل نفسه؟",
+    "options": [
+      "6 دقائق",
+      "3 دقائق",
+      "1.5 دقيقة",
+      "9 دقائق"
+    ],
+    "correctAnswer": 1,
+    "hint": "كم تستغرق قطة واحدة لاصطياد فأر واحد؟",
+    "explanation": "تصطاد كل قطة فأراً واحداً في 3 دقائق، وعند عمل 6 قطط معاً تصطاد 6 فئران في 3 دقائق أيضاً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG067",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية: 4، 7، 13، 25، 49، ...؟",
+    "options": [
+      "96",
+      "98",
+      "97",
+      "95"
+    ],
+    "correctAnswer": 2,
+    "hint": "جرّب ضرب كل حد في 2 ثم طرح 1.",
+    "explanation": "تتبع المتتالية القاعدة a(n) = 2×a(n−1) − 1، إذن: 2 × 49 − 1 = 97.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG068",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "ما ناتج 35 × 12؟",
+    "options": [
+      "410",
+      "430",
+      "390",
+      "420"
+    ],
+    "correctAnswer": 3,
+    "hint": "حيلة سريعة: ضاعف 35 ونصّف 12 لتحصل على 70 × 6.",
+    "explanation": "35 × 12 = 70 × 6 = 420.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG069",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "ما مجموع الأعداد الصحيحة من 1 إلى 10 ضمناً؟",
+    "options": [
+      "55",
+      "45",
+      "50",
+      "65"
+    ],
+    "correctAnswer": 0,
+    "hint": "استخدم صيغة غاوس: n(n + 1) ÷ 2.",
+    "explanation": "1 + 2 + ... + 10 = (10 × 11) ÷ 2 = 55.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG070",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "كم مكعباً صغيراً طول ضلعه 1 سم يلزم لبناء مكعب كبير مصمت طول ضلعه 3 سم؟",
+    "options": [
+      "9",
+      "27",
+      "18",
+      "36"
+    ],
+    "correctAnswer": 1,
+    "hint": "احسب الحجم: الطول × العرض × الارتفاع.",
+    "explanation": "يحتوي المكعب ذو الأبعاد 3 × 3 × 3 على 3³ = 27 مكعباً صغيراً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG071",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "ما الشيء الهشّ للغاية الذي ينكسر بمجرد أن تنطق اسمه؟",
+    "options": [
+      "الزجاج",
+      "الوعد",
+      "الصمت",
+      "السرّ"
+    ],
+    "correctAnswer": 2,
+    "hint": "بمجرد أن تتكلم بصوت عالٍ يزول فوراً.",
+    "explanation": "ينكسر الصمت في اللحظة نفسها التي تنطق فيها اسمه بصوت مسموع.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG072",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "كم مرة يظهر الرقم 0 عند كتابة جميع الأعداد الصحيحة من 1 إلى 100؟",
+    "options": [
+      "10 مرات",
+      "9 مرات",
+      "12 مرة",
+      "11 مرة"
+    ],
+    "correctAnswer": 3,
+    "hint": "احسب مضاعفات العشرة ولا تنسَ أن العدد 100 يحتوي على صفرين!",
+    "explanation": "الأعداد من 10 إلى 90 تحتوي على 9 أصفار، والعدد 100 يحتوي على صفرين، فيكون المجموع 9 + 2 = 11.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG073",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "يحتوي صندوق واحد فقط من ثلاثة صناديق على ذهب، وعبارة واحدة فقط صحيحة. الصندوق 1: «الذهب هنا.» الصندوق 2: «الذهب ليس هنا.» الصندوق 3: «الذهب ليس في الصندوق 1.» أين الذهب؟",
+    "options": [
+      "في الصندوق 2",
+      "في الصندوق 1",
+      "في الصندوق 3",
+      "لا يمكن التحديد"
+    ],
+    "correctAnswer": 0,
+    "hint": "جرّب الاحتمالات الثلاثة لمكان الذهب واحسب عدد العبارات الصحيحة في كل حالة.",
+    "explanation": "إذا كان الذهب في 1 تصدق عبارتان، وإذا كان في 3 تصدق عبارتان، أما إذا كان في 2 فتصدق العبارة الثالثة وحدها. إذن الذهب في الصندوق 2.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG074",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "ما العدد الذي يُكمل المتتالية: 10، 12، 16، 22، 30، ...؟",
+    "options": [
+      "38",
+      "40",
+      "42",
+      "36"
+    ],
+    "correctAnswer": 1,
+    "hint": "احسب الفروق المتتالية: +2، +4، +6، +8...",
+    "explanation": "تزداد الفروق بمقدار 2 في كل خطوة (+2، +4، +6، +8، +10)، إذن 30 + 10 = 40.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG075",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "يستغرق نشر جذع شجرة إلى 4 قطع متساوية 12 دقيقة. كم دقيقة يستغرق نشر جذع مماثل إلى 6 قطع؟",
+    "options": [
+      "18 دقيقة",
+      "24 دقيقة",
+      "20 دقيقة",
+      "15 دقيقة"
+    ],
+    "correctAnswer": 2,
+    "hint": "كم عملية قطع تلزم للحصول على 4 قطع؟",
+    "explanation": "للحصول على 4 قطع نحتاج إلى 3 قطوع (4 دقائق لكل قطع). وللحصول على 6 قطع نحتاج إلى 5 قطوع: 5 × 4 = 20 دقيقة.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG076",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "ما العدد الذي يُكمل المتتالية: 1، 2، 6، 24، 120، ...؟",
+    "options": [
+      "600",
+      "480",
+      "840",
+      "720"
+    ],
+    "correctAnswer": 3,
+    "hint": "اضرب تباعاً في 2 ثم 3 ثم 4 ثم 5...",
+    "explanation": "إنها قيم المضروب (Factorials): 1!، 2!، 3!، 4!، 5!، إذن الحد التالي هو 6! = 120 × 6 = 720.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG077",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "في قاعة تضم 8 أشخاص، يصافح كل شخص جميع الآخرين مرة واحدة بالضبط. كم عدد المصافحات الإجمالي؟",
+    "options": [
+      "28",
+      "56",
+      "32",
+      "64"
+    ],
+    "correctAnswer": 0,
+    "hint": "استخدم صيغة التوافيق: n(n − 1) ÷ 2.",
+    "explanation": "يصافح كل شخص 7 آخرين، وبما أن كل مصافحة تجمع شخصين: (8 × 7) ÷ 2 = 28 مصافحة.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG078",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "طُلي السطح الخارجي لمكعب أبعاده 3 × 3 × 3 بالكامل، ثم قُطّع إلى 27 مكعباً صغيراً. كم مكعباً صغيراً ليس له أي وجه مطلي؟",
+    "options": [
+      "0",
+      "1",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "hint": "فقط المكعبات الواقعة كلياً في الداخل لا تلامس السطح.",
+    "explanation": "عدد المكعبات الداخلية غير المطلية في مكعب n × n × n هو (n − 2)³، وعند n = 3 يكون (3 − 2)³ = 1 في المركز تماماً.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG079",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "ما العدد الذي يُكمل المتتالية: 2، 5، 11، 23، 47، ...؟",
+    "options": [
+      "94",
+      "96",
+      "95",
+      "93"
+    ],
+    "correctAnswer": 2,
+    "hint": "اضرب كل حد في 2 ثم أضف 1.",
+    "explanation": "وفق القاعدة a(n) = 2×a(n−1) + 1: فإن 2 × 47 + 1 = 95.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG080",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "ما ناتج 99 × 99؟",
+    "options": [
+      "9901",
+      "9701",
+      "9899",
+      "9801"
+    ],
+    "correctAnswer": 3,
+    "hint": "استخدم المتطابقة (100 − 1)².",
+    "explanation": "(100 − 1)² = 10000 − 200 + 1 = 9801.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG081",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "لديك 8 عملات متطابقة المظهر، إحداها أثقل قليلاً. باستخدام ميزان ذي كفّتين، ما أقل عدد من الوزنات يضمن اكتشافها؟",
+    "options": [
+      "وزنتان (2)",
+      "3 وزنات",
+      "4 وزنات",
+      "وزنة واحدة"
+    ],
+    "correctAnswer": 0,
+    "hint": "للميزان ذي الكفّتين 3 نتائج ممكنة: ميل اليسار أو اليمين أو التوازن.",
+    "explanation": "قسّم العملات إلى (3، 3، 2) وزن 3 مقابل 3؛ أياً كانت النتيجة تتبقى مجموعة من 3 أو 2 عملات نكشف الأثقل فيها بوزنة واحدة إضافية، إذن المجموع وزنتان (2).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG082",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "تقطع سيارة مسافة ذهاباً بسرعة 60 كم/ساعة وتعود على الطريق نفسه بسرعة 40 كم/ساعة. ما سرعتها المتوسطة في رحلة الذهاب والإياب؟",
+    "options": [
+      "50 كم/ساعة",
+      "48 كم/ساعة",
+      "45 كم/ساعة",
+      "52 كم/ساعة"
+    ],
+    "correctAnswer": 1,
+    "hint": "ليست 50 كم/ساعة لأن زمن العودة أطول من زمن الذهاب.",
+    "explanation": "بفرض المسافة 120 كم: الذهاب يستغرق ساعتين والعودة 3 ساعات، فالمسافة الكلية 240 كم في 5 ساعات = 48 كم/ساعة (المتوسط التوافقي).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG083",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "في مسألة مونتي هول الشهيرة (3 أبواب، خلف أحدها سيارة وخلف الاثنين ماعز)، بعد اختيارك باباً يفتح المقدم باباً آخر خلفه ماعز. ما احتمال فوزك إذا بدّلت اختيارك؟",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "3/4"
+    ],
+    "correctAnswer": 2,
+    "hint": "احتمال أن يكون اختيارك الأول ماعزاً هو 2/3.",
+    "explanation": "احتمال إصابة السيارة في الاختيار الأول هو 1/3، واحتمال اختيار ماعز هو 2/3. وعند التبديل بعد كشف أحد الماعزين تفوز في كل حالة كان اختيارك الأول فيها ماعزاً، أي باحتمال 2/3.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG084",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "ما قياس الزاوية الصغرى بين عقربي الساعات والدقائق عند الساعة 3:30؟",
+    "options": [
+      "90°",
+      "60°",
+      "85°",
+      "75°"
+    ],
+    "correctAnswer": 3,
+    "hint": "عند 3:30 يتحرك عقرب الساعات إلى منتصف المسافة بين 3 و4.",
+    "explanation": "زاوية عقرب الدقائق = 180°، وزاوية عقرب الساعات = 3 × 30° + 15° = 105°، والفرق بينهما = 180° − 105° = 75°.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG085",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "ما العدد الذي يُكمل متتالية الأعداد المثلثية: 1، 3، 6، 10، 15، 21، ...؟",
+    "options": [
+      "28",
+      "27",
+      "26",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "hint": "نضيف تباعاً +2، +3، +4، +5، +6...",
+    "explanation": "الأعداد المثلثية تتبع الصيغة T(n) = n(n+1)/2، والحد السابع هو 21 + 7 = 28.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG086",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "يتسلق حلزون بئراً عمقها 10 أمتار؛ يصعد 3 أمتار نهاراً وينزلق مترين ليلاً. في أي يوم يصل إلى القمة؟",
+    "options": [
+      "اليوم 10",
+      "اليوم 8",
+      "اليوم 9",
+      "اليوم 7"
+    ],
+    "correctAnswer": 1,
+    "hint": "عندما يصل إلى القمة نهاراً لا يعود للانزلاق في الليل.",
+    "explanation": "بعد 7 أيام وليالٍ يكون عند ارتفاع 7 أمتار، وفي نهار اليوم 8 يصعد 3 أمتار ليبلغ 10 أمتار ويخرج.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG087",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "أمامك بابان: أحدهما للحرية والآخر لفخ. يقف أمامهما حارسان: أحدهما صادق دائماً والآخر كاذب دائماً. ما السؤال الواحد الذي يضمن لك معرفة باب الحرية؟",
+    "options": [
+      "«هل أنت الحارس الصادق؟»",
+      "«أي باب يؤدي إلى الحرية؟»",
+      "«أي باب سيقول الحارس الآخر إنه باب الحرية؟» ثم تختار الباب الآخر",
+      "«هل الحارس الآخر كاذب؟»"
+    ],
+    "correctAnswer": 2,
+    "hint": "دمج إجابة الحارسين معاً يضمن وجود كذبة واحدة فقط في السلسلة.",
+    "explanation": "الصادق سينقل كذب الكاذب (باب الفخ)، والكاذب سيعكس صدق الصادق (باب الفخ أيضاً)؛ إذن سيشير كلاهما إلى باب الفخ فتختار الباب الآخر.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG088",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "ما ناتج 125 × 8؟",
+    "options": [
+      "900",
+      "1200",
+      "800",
+      "1000"
+    ],
+    "correctAnswer": 3,
+    "hint": "لاحظ أن 125 = 5³ و8 = 2³، إذن الناتج يساوي 10³.",
+    "explanation": "125 × 8 = 5³ × 2³ = (5 × 2)³ = 1000.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG089",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "hard",
+    "question": "في شبكة مربعة أبعادها 4 × 4 خانات، كم مربعاً مختلفاً بحجم 2 × 2 يمكن تشكيله؟",
+    "options": [
+      "9",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "hint": "احسب عدد المواضع الممكنة للزاوية العلوية اليسرى لمربع 2 × 2.",
+    "explanation": "يمكن وضع الزاوية العلوية في 3 صفوف × 3 أعمدة = 9 مربعات مختلفة بحجم 2 × 2.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG090",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "ما العدد الذي يُكمل المتتالية: 1، 2، 4، 7، 11، 16، ...؟",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "correctAnswer": 1,
+    "hint": "لاحظ الفروق المتتالية: +1، +2، +3، +4، +5...",
+    "explanation": "تزداد الفروق بمقدار 1 في كل خطوة (+1، +2، +3، +4، +5، +6)، إذن 16 + 6 = 22.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG091",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "hard",
+    "question": "أتكلم بلا فم وأسمع بلا أذنين، ولا جسد لي، لكنني أستجيب لك في الوديان والجبال. من أنا؟",
+    "options": [
+      "الرعد",
+      "المذياع",
+      "الصدى",
+      "السحاب"
+    ],
+    "correctAnswer": 2,
+    "hint": "نادِ بصوت عالٍ في وادٍ وسيردّ عليك فوراً.",
+    "explanation": "الصدى هو ارتداد الموجات الصوتية عن الجبال والأسطح، فيكرر الصوت بلا فم ولا جسد.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG092",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "عند رمي حجري نرد متوازنين (لكل منهما 6 أوجه)، ما احتمال أن يكون مجموع الوجهين الظاهرين يساوي 7؟",
+    "options": [
+      "1/12",
+      "1/9",
+      "5/36",
+      "1/6"
+    ],
+    "correctAnswer": 3,
+    "hint": "احسب عدد الأزواج المرتبة (a, b) من أصل 36 التي مجموعها 7.",
+    "explanation": "توجد 6 حالات تحقق المجموع 7 هي: (1,6)، (2,5)، (3,4)، (4,3)، (5,2)، (6,1) من أصل 36 حالة، إذن الاحتمال = 6/36 = 1/6.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG093",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "ما أقل عدد من القطوع المستقيمة اللازمة لتقسيم كعكة أسطوانية إلى 8 قطع متساوية؟",
+    "options": [
+      "3 قطوع",
+      "4 قطوع",
+      "7 قطوع",
+      "6 قطوع"
+    ],
+    "correctAnswer": 0,
+    "hint": "تذكّر أنه يمكنك القطع أفقياً بالإضافة إلى القطع العمودي!",
+    "explanation": "قطعان عموديان متعامدان يقسمان الكعكة إلى 4 أرباع، ثم قطع أفقي واحد في المنتصف يضاعفها إلى 8 قطع متساوية بـ 3 قطوع فقط.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG094",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "ما مجموع قياسات الزوايا الداخلية لشكل سداسي (مضلّع له 6 أضلاع)؟",
+    "options": [
+      "540°",
+      "720°",
+      "360°",
+      "900°"
+    ],
+    "correctAnswer": 1,
+    "hint": "استخدم الصيغة (n − 2) × 180° لمضلّع له n ضلعاً.",
+    "explanation": "يمكن تقسيم الشكل السداسي إلى 4 مثلثات، إذن مجموع زواياه الداخلية = (6 − 2) × 180° = 720°.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG095",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "ما العدد الذي يُكمل المتتالية: 2، 12، 36، 80، 150، ...؟",
+    "options": [
+      "240",
+      "216",
+      "252",
+      "260"
+    ],
+    "correctAnswer": 2,
+    "hint": "جرّب الصيغة n³ + n² لقيم n = 1، 2، 3، 4، 5...",
+    "explanation": "كل حد يساوي n³ + n²، وعند n = 6 يكون: 6³ + 6² = 216 + 36 = 252.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG096",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "أنهى سمير وطارق ويوسف سباقاً في المراكز 1 و2 و3. سمير ليس الأول، وطارق ليس الثالث، وجاء يوسف مباشرةً أمام سمير. من فاز بالمركز الأول؟",
+    "options": [
+      "يوسف",
+      "سمير",
+      "لا يمكن التحديد",
+      "طارق"
+    ],
+    "correctAnswer": 3,
+    "hint": "يشكّل (يوسف، سمير) ثنائياً متتالياً في المركزين (1 و2) أو (2 و3).",
+    "explanation": "لو كان (يوسف، سمير) في المركزين 1 و2 لكان طارق ثالثاً وهذا ممنوع؛ إذن هما في المركزين 2 و3، وفاز طارق بالمركز الأول.",
+    "source": "المنطق الصوري",
+    "language": "ar"
+  },
+  {
+    "id": "LOG097",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "ما ناتج 17 × 23؟",
+    "options": [
+      "391",
+      "381",
+      "401",
+      "397"
+    ],
+    "correctAnswer": 0,
+    "hint": "لاحظ أن 17 = 20 − 3 و23 = 20 + 3.",
+    "explanation": "باستخدام الفرق بين مربعين: (20 − 3)(20 + 3) = 400 − 9 = 391.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG098",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "hard",
+    "question": "ما العدد التالي في متتالية كونواي الشهيرة (انظر وقل): 1، 11، 21، 1211، 111221، ...؟",
+    "options": [
+      "13112221",
+      "312211",
+      "311221",
+      "212211"
+    ],
+    "correctAnswer": 1,
+    "hint": "اقرأ العدد «111221» من اليسار إلى اليمين بعدّ الأرقام المتشابهة المتجاورة.",
+    "explanation": "العدد 111221 يُقرأ: ثلاثة من 1 (31)، ثم اثنان من 2 (22)، ثم واحد من 1 (11) ← 312211.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG099",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "يملأ الصنبور A حوضاً في 3 ساعات، ويملؤه الصنبور B في 6 ساعات. كم ساعة يستغرق ملء الحوض إذا فُتح الصنبوران معاً؟",
+    "options": [
+      "4.5 ساعات",
+      "3 ساعات",
+      "ساعتان (2)",
+      "1.5 ساعة"
+    ],
+    "correctAnswer": 2,
+    "hint": "اجمع معدل الملء في الساعة: 1/3 + 1/6.",
+    "explanation": "يملأ الصنبوران معاً 1/3 + 1/6 = 1/2 من الحوض في الساعة الواحدة، إذن يمتلئ الحوض كاملاً في ساعتين (2).",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  },
+  {
+    "id": "LOG100",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "لديك 25 حصاناً ومضمار من 5 مسارات دون ساعة توقيت. ما أقل عدد من السباقات يضمن تحديد أسرع 3 أحصنة بدقة؟",
+    "options": [
+      "6 سباقات",
+      "8 سباقات",
+      "9 سباقات",
+      "7 سباقات"
+    ],
+    "correctAnswer": 3,
+    "hint": "أجرِ أولاً 5 سباقات لخمس مجموعات، ثم سباقاً سادساً بين الفائزين الخمسة.",
+    "explanation": "5 سباقات تمهيدية + سباق سادس للفائزين (يحدد المركز الأول)، فيتبقى 5 مرشحين فقط للمركزين الثاني والثالث يُحسمون في سباق سابع. المجموع: 7 سباقات.",
+    "source": "تحقق رياضي",
+    "language": "ar"
+  }
+]

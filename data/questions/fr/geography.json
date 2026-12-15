@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "GEO001",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "À quel pays appartient ce drapeau rouge frappé d'une étoile verte à cinq branches ?",
+    "options": [
+      "Maroc",
+      "Tunisie",
+      "Algérie",
+      "Turquie"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce pays du Maghreb se situe à l'extrême nord-ouest de l'Afrique.",
+    "explanation": "Le drapeau du Maroc est rouge avec un pentagramme vert (le sceau de Salomon) au centre, adopté officiellement en 1915.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "MA",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GEO002",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays est représenté par ce drapeau tricolore bleu, blanc et rouge à bandes verticales ?",
+    "options": [
+      "Pays-Bas",
+      "France",
+      "Belgique",
+      "Italie"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa capitale est traversée par la Seine.",
+    "explanation": "Le drapeau tricolore français associe le bleu et le rouge de Paris au blanc royal ; il a été adopté en 1794.",
+    "source": "Présidence de la République française",
+    "language": "fr",
+    "flagCode": "FR",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO003",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays possède ce drapeau blanc orné d'un disque rouge en son centre ?",
+    "options": [
+      "Corée du Sud",
+      "Bangladesh",
+      "Japon",
+      "Chine"
+    ],
+    "correctAnswer": 2,
+    "hint": "On surnomme cet archipel asiatique le « pays du Soleil-Levant ».",
+    "explanation": "Le drapeau du Japon, appelé Nisshōki ou Hinomaru, représente le soleil levant sous la forme d'un disque rouge sur fond blanc.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "JP",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO004",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "À quel pays d'Amérique du Sud correspond ce drapeau vert, jaune et bleu ?",
+    "options": [
+      "Argentine",
+      "Colombie",
+      "Pérou",
+      "Brésil"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est le plus grand pays lusophone du monde.",
+    "explanation": "Le drapeau du Brésil présente un losange jaune sur fond vert avec un globe bleu étoilé portant la devise « Ordem e Progresso ».",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "BR",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO005",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays est représenté par ce drapeau composé de bandes rouges et blanches et d'un canton bleu étoilé ?",
+    "options": [
+      "États-Unis",
+      "Royaume-Uni",
+      "Australie",
+      "Canada"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ses 50 étoiles représentent chacun de ses États fédérés.",
+    "explanation": "Le drapeau des États-Unis compte 13 bandes pour les colonies d'origine et 50 étoiles pour les États actuels.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "US",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO006",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays possède ce drapeau surnommé l'« Union Jack » ?",
+    "options": [
+      "Irlande",
+      "Royaume-Uni",
+      "Nouvelle-Zélande",
+      "Norvège"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ce drapeau combine les croix de saint Georges, saint André et saint Patrick.",
+    "explanation": "L'Union Jack est le drapeau national du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "GB",
+    "countryTag": "GB"
+  },
+  {
+    "id": "GEO007",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "À quel pays européen appartient ce drapeau vert, blanc et rouge à bandes verticales ?",
+    "options": [
+      "Irlande",
+      "Mexique",
+      "Italie",
+      "Portugal"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa capitale abrite le Colisée.",
+    "explanation": "Le drapeau italien (il Tricolore) comporte trois bandes verticales égales : verte, blanche et rouge.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "IT",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO008",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays est représenté par ce drapeau à trois bandes horizontales noire, rouge et jaune ?",
+    "options": [
+      "Belgique",
+      "Autriche",
+      "Espagne",
+      "Allemagne"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est le pays le plus peuplé de l'Union européenne.",
+    "explanation": "Le drapeau de l'Allemagne comporte trois bandes horizontales égales : noir, rouge et or.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "DE",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GEO009",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "Quel pays arbore une feuille d'érable rouge au centre de son drapeau ?",
+    "options": [
+      "Canada",
+      "Suisse",
+      "Pérou",
+      "Autriche"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est le deuxième plus grand pays du monde par sa superficie.",
+    "explanation": "Adopté en 1965, le drapeau du Canada associe deux bandes rouges verticales à un carré blanc central orné d'une feuille d'érable à onze pointes.",
+    "source": "Gouvernement du Canada",
+    "language": "fr",
+    "flagCode": "CA",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO010",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "easy",
+    "question": "À quel pays appartient ce drapeau rouge, blanc et noir orné de l'aigle de Saladin ?",
+    "options": [
+      "Jordanie",
+      "Égypte",
+      "Algérie",
+      "Arabie saoudite"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le Nil traverse ce pays du sud au nord jusqu'à la Méditerranée.",
+    "explanation": "Le drapeau de l'Égypte présente trois bandes horizontales rouge, blanche et noire, avec l'aigle doré de Saladin au centre.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "EG",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO011",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de la France ?",
+    "options": [
+      "Lyon",
+      "Marseille",
+      "Paris",
+      "Bordeaux"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est surnommée la « Ville Lumière ».",
+    "explanation": "Paris est la capitale de la France et le siège de ses principales institutions politiques et culturelles.",
+    "source": "INSEE",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO012",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale du Japon ?",
+    "options": [
+      "Kyoto",
+      "Osaka",
+      "Hiroshima",
+      "Tokyo"
+    ],
+    "correctAnswer": 3,
+    "hint": "Autrefois appelée Edo, elle se situe sur l'île de Honshū.",
+    "explanation": "Tokyo est devenue la capitale impériale du Japon en 1868, succédant à Kyoto.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO013",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de l'Égypte ?",
+    "options": [
+      "Le Caire",
+      "Alexandrie",
+      "Louxor",
+      "Assouan"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle se trouve à proximité immédiate des pyramides de Gizeh.",
+    "explanation": "Le Caire est la capitale de l'Égypte et l'une des plus grandes métropoles d'Afrique et du monde arabe.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO014",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale du Brésil ?",
+    "options": [
+      "Rio de Janeiro",
+      "Brasilia",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette ville moderniste inaugurée en 1960 a été conçue par Oscar Niemeyer et Lúcio Costa.",
+    "explanation": "Brasilia est la capitale fédérale du Brésil depuis 1960, en remplacement de Rio de Janeiro.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO015",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de l'Espagne ?",
+    "options": [
+      "Barcelone",
+      "Séville",
+      "Madrid",
+      "Valence"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle se situe au centre de la péninsule Ibérique et abrite le musée du Prado.",
+    "explanation": "Madrid est la capitale de l'Espagne depuis le XVIe siècle et la ville la plus peuplée du pays.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GEO016",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de l'Italie ?",
+    "options": [
+      "Milan",
+      "Venise",
+      "Naples",
+      "Rome"
+    ],
+    "correctAnswer": 3,
+    "hint": "On la surnomme la « Ville éternelle ».",
+    "explanation": "Rome est la capitale de l'Italie depuis 1871 et enclave en son sein l'État de la Cité du Vatican.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO017",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale de l'Allemagne ?",
+    "options": [
+      "Berlin",
+      "Munich",
+      "Francfort",
+      "Hambourg"
+    ],
+    "correctAnswer": 0,
+    "hint": "La porte de Brandebourg en est l'un des monuments emblématiques.",
+    "explanation": "Berlin est la capitale de l'Allemagne réunifiée depuis 1990 et sa ville la plus peuplée.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GEO018",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "easy",
+    "question": "Quelle est la capitale du Royaume-Uni ?",
+    "options": [
+      "Manchester",
+      "Londres",
+      "Édimbourg",
+      "Liverpool"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle est traversée par la Tamise et abrite Big Ben.",
+    "explanation": "Londres est la capitale du Royaume-Uni et de l'Angleterre, située sur les rives de la Tamise.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "GEO019",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand continent du monde par sa superficie ?",
+    "options": [
+      "Afrique",
+      "Amérique du Nord",
+      "Asie",
+      "Europe"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il abrite à la fois la Chine, l'Inde et la majeure partie de la Russie.",
+    "explanation": "L'Asie couvre environ 44,5 millions de km², soit près de 30 % des terres émergées de la planète.",
+    "source": "National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "GEO020",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Quel continent ne possède aucune population civile permanente et est dédié à la recherche scientifique ?",
+    "options": [
+      "Océanie",
+      "Europe",
+      "Amérique du Sud",
+      "Antarctique"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il entoure le pôle Sud.",
+    "explanation": "L'Antarctique, régi par le traité sur l'Antarctique de 1959, n'accueille que des chercheurs et du personnel logistique en rotation.",
+    "source": "Secrétariat du Traité sur l'Antarctique",
+    "language": "fr"
+  },
+  {
+    "id": "GEO021",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Sur quel continent se trouvent le Maroc, le Kenya et l'Afrique du Sud ?",
+    "options": [
+      "Afrique",
+      "Asie",
+      "Europe",
+      "Amérique du Sud"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est le deuxième plus grand continent par sa superficie et sa population.",
+    "explanation": "L'Afrique compte 54 États souverains reconnus par l'ONU, s'étendant de la Méditerranée au cap des Aiguilles.",
+    "source": "Nations Unies",
+    "language": "fr"
+  },
+  {
+    "id": "GEO022",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Quel est le plus petit continent du monde par sa superficie terrestre ?",
+    "options": [
+      "Europe",
+      "Océanie",
+      "Antarctique",
+      "Amérique du Sud"
+    ],
+    "correctAnswer": 1,
+    "hint": "L'Australie en représente l'essentiel de la masse continentale.",
+    "explanation": "L'Océanie (souvent appelée continent australien en géographie physique) couvre environ 8,5 millions de km².",
+    "source": "National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "GEO023",
+    "category": "geography",
+    "subcategory": "continents",
+    "difficulty": "easy",
+    "question": "Sur quel continent s'étend la cordillère des Andes ?",
+    "options": [
+      "Asie",
+      "Afrique",
+      "Amérique du Sud",
+      "Europe"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle longe la côte pacifique du Venezuela jusqu'au Chili et à l'Argentine.",
+    "explanation": "La cordillère des Andes est la plus longue chaîne de montagnes continentale du monde, située en Amérique du Sud.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO024",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand et le plus profond océan de la planète ?",
+    "options": [
+      "Océan Atlantique",
+      "Océan Indien",
+      "Océan Arctique",
+      "Océan Pacifique"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il sépare l'Asie et l'Océanie des Amériques.",
+    "explanation": "L'océan Pacifique couvre environ 165 millions de km², soit près d'un tiers de la surface totale de la Terre.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO025",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel océan borde la côte ouest du Maroc et sépare l'Afrique et l'Europe des Amériques ?",
+    "options": [
+      "Océan Atlantique",
+      "Océan Pacifique",
+      "Océan Indien",
+      "Océan Austral"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son nom provient de la mythologie grecque (le titan Atlas).",
+    "explanation": "L'océan Atlantique est le deuxième plus grand océan du monde ; il baigne les côtes ouest de l'Europe et de l'Afrique.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO026",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel océan est bordé par l'Afrique de l'Est, l'Inde et l'Australie ?",
+    "options": [
+      "Océan Atlantique",
+      "Océan Indien",
+      "Océan Arctique",
+      "Océan Pacifique"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il porte le nom du sous-continent qui le domine au nord.",
+    "explanation": "L'océan Indien est le troisième plus grand océan du globe et représente environ 20 % des eaux océaniques terrestres.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO027",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Quel est le plus petit et le moins profond des cinq océans du monde ?",
+    "options": [
+      "Océan Indien",
+      "Océan Austral",
+      "Océan Arctique",
+      "Océan Atlantique"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il entoure le pôle Nord.",
+    "explanation": "L'océan Arctique couvre environ 14 millions de km² autour du pôle Nord et est en grande partie recouvert de banquise.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO028",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand pays du monde par sa superficie ?",
+    "options": [
+      "Canada",
+      "Chine",
+      "États-Unis",
+      "Russie"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il s'étend sur onze fuseaux horaires entre l'Europe de l'Est et l'Asie du Nord.",
+    "explanation": "La Russie couvre plus de 17 millions de km², soit plus d'un neuvième des terres émergées habitées.",
+    "source": "CIA World Factbook",
+    "language": "fr"
+  },
+  {
+    "id": "GEO029",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Quel est aujourd'hui le pays le plus peuplé du monde selon les Nations Unies ?",
+    "options": [
+      "Inde",
+      "Chine",
+      "Indonésie",
+      "États-Unis"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce pays d'Asie du Sud a dépassé la Chine en 2023.",
+    "explanation": "Avec plus de 1,4 milliard d'habitants, l'Inde est devenue le pays le plus peuplé du monde en 2023 selon l'ONU.",
+    "source": "Nations Unies (DESA)",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GEO030",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Dans quel pays se trouve la Grande Muraille ?",
+    "options": [
+      "Japon",
+      "Chine",
+      "Mongolie",
+      "Corée du Sud"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa capitale est Pékin.",
+    "explanation": "La Grande Muraille de Chine est un ensemble de fortifications militaires construites sur plusieurs siècles pour protéger le nord de l'Empire chinois.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO031",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "easy",
+    "question": "Quel pays méditerranéen est célèbre pour sa forme géographique rappelant une botte ?",
+    "options": [
+      "Grèce",
+      "Espagne",
+      "Italie",
+      "Portugal"
+    ],
+    "correctAnswer": 2,
+    "hint": "La Sicile se trouve juste au bout de sa pointe sud.",
+    "explanation": "La péninsule italienne s'avance dans la mer Méditerranée avec une silhouette caractéristique en forme de botte.",
+    "source": "National Geographic",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GEO032",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Quel est le plus long fleuve d'Afrique ?",
+    "options": [
+      "Congo",
+      "Niger",
+      "Zambèze",
+      "Nil"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il se jette dans la mer Méditerranée par un vaste delta en Égypte.",
+    "explanation": "Long d'environ 6 650 km, le Nil traverse onze pays d'Afrique de l'Est et du Nord avant de se jeter dans la Méditerranée.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO033",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Quel fleuve traverse la ville de Paris ?",
+    "options": [
+      "La Seine",
+      "La Loire",
+      "Le Rhône",
+      "La Garonne"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il se jette dans la Manche au Havre.",
+    "explanation": "La Seine traverse Paris d'est en ouest en entourant l'île de la Cité avant de rejoindre la Manche.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO034",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "easy",
+    "question": "Quel fleuve d'Amérique du Sud possède le plus grand débit d'eau au monde ?",
+    "options": [
+      "Paraná",
+      "Amazone",
+      "Orénoque",
+      "São Francisco"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il donne son nom à la plus vaste forêt tropicale de la planète.",
+    "explanation": "L'Amazone représente à lui seul environ un cinquième de toute l'eau douce déversée dans les océans par les fleuves terrestres.",
+    "source": "National Geographic",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GEO035",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "easy",
+    "question": "Quel est le plus haut sommet de la Terre au-dessus du niveau de la mer ?",
+    "options": [
+      "K2",
+      "Kilimandjaro",
+      "Mont Everest",
+      "Mont Blanc"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il culmine à 8 848,86 mètres dans la chaîne de l'Himalaya.",
+    "explanation": "Situé à la frontière entre le Népal et le Tibet (Chine), le mont Everest est le point culminant du globe.",
+    "source": "National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "GEO036",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "easy",
+    "question": "Quelle chaîne de montagnes forme une frontière naturelle entre la France et l'Espagne ?",
+    "options": [
+      "Les Alpes",
+      "Les Carpates",
+      "Les Apennins",
+      "Les Pyrénées"
+    ],
+    "correctAnswer": 3,
+    "hint": "La principauté d'Andorre est nichée au cœur de ce massif.",
+    "explanation": "Les Pyrénées s'étendent sur environ 430 km entre l'océan Atlantique et la mer Méditerranée, séparant la France de l'Espagne.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GEO037",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand désert chaud du monde ?",
+    "options": [
+      "Le Sahara",
+      "Le désert de Gobi",
+      "Le Kalahari",
+      "Le désert d'Atacama"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il s'étend sur une grande partie de l'Afrique du Nord, de l'Atlantique à la mer Rouge.",
+    "explanation": "Avec une superficie d'environ 9,2 millions de km², le Sahara est le plus vaste désert chaud de la planète.",
+    "source": "National Geographic",
+    "language": "fr"
+  },
+  {
+    "id": "GEO038",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "easy",
+    "question": "Quel vaste désert semi-aride s'étend au Botswana, en Namibie et en Afrique du Sud ?",
+    "options": [
+      "Le désert de Mojave",
+      "Le Kalahari",
+      "Le désert de Karakoum",
+      "Le désert de Sonora"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il se trouve en Afrique australe.",
+    "explanation": "Le désert du Kalahari couvre environ 900 000 km² en Afrique australe, principalement au Botswana.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO039",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "easy",
+    "question": "Dans quelle ville américaine se dresse la statue de la Liberté ?",
+    "options": [
+      "Washington",
+      "Chicago",
+      "New York",
+      "Boston"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est surnommée « The Big Apple ».",
+    "explanation": "Offerte par la France en 1886, la statue de la Liberté se trouve sur Liberty Island, dans la baie de New York.",
+    "source": "National Park Service",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO040",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "easy",
+    "question": "Quelle grande métropole turque s'étend à cheval sur l'Europe et l'Asie ?",
+    "options": [
+      "Ankara",
+      "Izmir",
+      "Antalya",
+      "Istanbul"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle est traversée par le détroit du Bosphore.",
+    "explanation": "Anciennement Byzance puis Constantinople, Istanbul est la plus grande ville de Turquie et relie les continents européen et asiatique.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO041",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays possède ce drapeau rouge de forme carrée orné d'une croix blanche ?",
+    "options": [
+      "Suisse",
+      "Danemark",
+      "Autriche",
+      "Suède"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est l'un des deux seuls drapeaux nationaux carrés au monde, avec celui du Vatican.",
+    "explanation": "Le drapeau de la Suisse arbore une croix blanche alésée sur fond rouge et a inspiré l'emblème de la Croix-Rouge.",
+    "source": "Confédération suisse",
+    "language": "fr",
+    "flagCode": "CH",
+    "countryTag": "CH"
+  },
+  {
+    "id": "GEO042",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays d'Asie de l'Est est représenté par ce drapeau blanc au cercle rouge et bleu entouré de quatre trigrammes ?",
+    "options": [
+      "Japon",
+      "Corée du Sud",
+      "Thaïlande",
+      "Viêt Nam"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son drapeau s'appelle le Taegeukgi et sa capitale est Séoul.",
+    "explanation": "Le drapeau sud-coréen (Taegeukgi) symbolise l'harmonie cosmique (yin et yang) entourée des trigrammes du ciel, de la terre, de l'eau et du feu.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "KR",
+    "countryTag": "KR"
+  },
+  {
+    "id": "GEO043",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "À quel pays africain appartient ce drapeau à six couleurs présentant une forme en Y horizontale ?",
+    "options": [
+      "Kenya",
+      "Nigeria",
+      "Afrique du Sud",
+      "Ghana"
+    ],
+    "correctAnswer": 2,
+    "hint": "Adopté en 1994, il symbolise la réconciliation nationale après l'apartheid.",
+    "explanation": "Le drapeau de l'Afrique du Sud réunit six couleurs (vert, jaune, noir, blanc, rouge et bleu) avec un Y vert illustrant la convergence des peuples.",
+    "source": "Gouvernement d'Afrique du Sud",
+    "language": "fr",
+    "flagCode": "ZA",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO044",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays est représenté par ce drapeau vert, blanc et rouge orné d'un aigle tenant un serpent ?",
+    "options": [
+      "Italie",
+      "Colombie",
+      "Pérou",
+      "Mexique"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ses armoiries rappellent la légende aztèque de la fondation de Tenochtitlan.",
+    "explanation": "Le drapeau du Mexique porte au centre un aigle royal perché sur un figuier de Barbarie dévorant un serpent, symbole hérité des Aztèques.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "MX",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GEO045",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "À quel pays appartient ce drapeau rouge orné d'un croissant et d'une étoile blancs ?",
+    "options": [
+      "Turquie",
+      "Tunisie",
+      "Pakistan",
+      "Algérie"
+    ],
+    "correctAnswer": 0,
+    "hint": "Contrairement au drapeau tunisien, son croissant et son étoile ne sont pas dans un disque blanc.",
+    "explanation": "Le drapeau de la Turquie (Ay Yıldız) reprend le croissant et l'étoile blancs directement sur un fond rouge.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "TR",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO046",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays méditerranéen possède ce drapeau composé de neuf bandes bleues et blanches et d'une croix blanche ?",
+    "options": [
+      "Finlande",
+      "Grèce",
+      "Uruguay",
+      "Argentine"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses neuf bandes évoquent les neuf syllabes de sa devise d'indépendance.",
+    "explanation": "Le drapeau de la Grèce associe le bleu de la mer Égée et le blanc de son écume à une croix blanche dans le canton supérieur.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "GR",
+    "countryTag": "GR"
+  },
+  {
+    "id": "GEO047",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays scandinave est représenté par ce drapeau bleu frappé d'une croix nordique jaune ?",
+    "options": [
+      "Norvège",
+      "Finlande",
+      "Suède",
+      "Danemark"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa capitale est Stockholm.",
+    "explanation": "Le drapeau de la Suède associe une croix nordique jaune d'or sur fond bleu azur, inspirée des armoiries royales suédoises.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "SE",
+    "countryTag": "SE"
+  },
+  {
+    "id": "GEO048",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "À quel pays d'Amérique du Sud appartient ce drapeau bleu ciel et blanc orné du « Soleil de Mai » ?",
+    "options": [
+      "Uruguay",
+      "Chili",
+      "Colombie",
+      "Argentine"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa capitale est Buenos Aires.",
+    "explanation": "Le drapeau de l'Argentine présente trois bandes horizontales bleu ciel, blanche et bleu ciel avec le Soleil de Mai doré au centre.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "AR",
+    "countryTag": "AR"
+  },
+  {
+    "id": "GEO049",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays est représenté par ce drapeau safran, blanc et vert centré sur la roue d'Ashoka ?",
+    "options": [
+      "Inde",
+      "Pakistan",
+      "Bangladesh",
+      "Indonésie"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa roue bleu marine compte 24 rayons.",
+    "explanation": "Le drapeau de l'Inde (Tiranga) arbore trois bandes horizontales safran, blanche et verte, avec l'Ashoka Chakra à 24 rayons au centre.",
+    "source": "Gouvernement de l'Inde",
+    "language": "fr",
+    "flagCode": "IN",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GEO050",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "medium",
+    "question": "Quel pays possède ce drapeau bleu avec l'Union Jack, une grande étoile à sept branches et la Croix du Sud ?",
+    "options": [
+      "Nouvelle-Zélande",
+      "Australie",
+      "Royaume-Uni",
+      "Canada"
+    ],
+    "correctAnswer": 1,
+    "hint": "Contrairement au drapeau néo-zélandais, ses étoiles sont blanches et incluent l'étoile du Commonwealth.",
+    "explanation": "Le drapeau de l'Australie associe l'Union Jack, l'étoile du Commonwealth à sept pointes et les cinq étoiles blanches de la Croix du Sud.",
+    "source": "Gouvernement australien",
+    "language": "fr",
+    "flagCode": "AU",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO051",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale de l'Australie ?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a été créée de toutes pièces au XXe siècle pour départager Sydney et Melbourne.",
+    "explanation": "Canberra a été choisie en 1908 comme compromis entre les deux grandes métropoles rivales, Sydney et Melbourne.",
+    "source": "Gouvernement australien",
+    "language": "fr",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO052",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale du Canada ?",
+    "options": [
+      "Toronto",
+      "Montréal",
+      "Vancouver",
+      "Ottawa"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle se situe en Ontario, juste en face du Québec, au bord de la rivière des Outaouais.",
+    "explanation": "Choisie par la reine Victoria en 1857, Ottawa est la capitale fédérale du Canada.",
+    "source": "Gouvernement du Canada",
+    "language": "fr",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO053",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale de la Turquie ?",
+    "options": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Bursa"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a remplacé Istanbul comme capitale lors de la proclamation de la République en 1923.",
+    "explanation": "Située en Anatolie centrale, Ankara est devenue la capitale de la République de Turquie le 13 octobre 1923.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GEO054",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale du Kenya ?",
+    "options": [
+      "Mombasa",
+      "Nairobi",
+      "Kampala",
+      "Dodoma"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette métropole d'Afrique de l'Est possède un parc national directement à ses portes.",
+    "explanation": "Nairobi est la capitale du Kenya et abrite le siège du Programme des Nations Unies pour l'environnement (PNUE).",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "KE"
+  },
+  {
+    "id": "GEO055",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale du Pérou ?",
+    "options": [
+      "Cusco",
+      "Quito",
+      "Lima",
+      "La Paz"
+    ],
+    "correctAnswer": 2,
+    "hint": "Fondée en 1535 sur la côte pacifique, elle fut la capitale de la vice-royauté du Pérou.",
+    "explanation": "Lima est la capitale et la plus grande ville du Pérou ; son centre historique est classé au patrimoine mondial de l'UNESCO.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "PE"
+  },
+  {
+    "id": "GEO056",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "medium",
+    "question": "Quelle est la capitale de la Thaïlande ?",
+    "options": [
+      "Chiang Mai",
+      "Phuket",
+      "Hanoï",
+      "Bangkok"
+    ],
+    "correctAnswer": 3,
+    "hint": "En thaï, elle est appelée Krung Thep et traversée par le fleuve Chao Phraya.",
+    "explanation": "Bangkok (Krung Thep) est la capitale de la Thaïlande depuis 1782 et l'une des grandes métropoles d'Asie du Sud-Est.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "TH"
+  },
+  {
+    "id": "GEO057",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Quel fleuve européen traverse ou borde dix pays, dont l'Autriche, la Hongrie et la Roumanie ?",
+    "options": [
+      "Le Danube",
+      "Le Rhin",
+      "L'Elbe",
+      "La Vistule"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il baigne quatre capitales européennes : Vienne, Bratislava, Budapest et Belgrade.",
+    "explanation": "Prenant sa source en Allemagne pour se jeter dans la mer Noire, le Danube est le fleuve qui traverse le plus grand nombre de pays au monde (10).",
+    "source": "Commission internationale pour la protection du Danube",
+    "language": "fr",
+    "countryTag": "AT"
+  },
+  {
+    "id": "GEO058",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Sur quel fleuve africain se trouvent les célèbres chutes Victoria ?",
+    "options": [
+      "Le Congo",
+      "Le Zambèze",
+      "Le Limpopo",
+      "Le Niger"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ces chutes marquent la frontière entre la Zambie et le Zimbabwe.",
+    "explanation": "Les chutes Victoria (Mosi-oa-Tunya, « la fumée qui gronde ») se situent sur le fleuve Zambèze, entre la Zambie et le Zimbabwe.",
+    "source": "UNESCO",
+    "language": "fr"
+  },
+  {
+    "id": "GEO059",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Quel grand fleuve d'Asie du Sud-Est se jette dans la mer de Chine méridionale par un vaste delta au sud du Viêt Nam ?",
+    "options": [
+      "Le Gange",
+      "L'Indus",
+      "Le Mékong",
+      "Le Fleuve Jaune"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il traverse notamment la Chine, le Laos, le Cambodge et le Viêt Nam.",
+    "explanation": "Long d'environ 4 350 km, le Mékong est une artère vitale pour l'agriculture et la pêche de toute la péninsule indochinoise.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO060",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "medium",
+    "question": "Quels deux fleuves célèbres encadrent la région historique de la Mésopotamie ?",
+    "options": [
+      "Le Nil et le Jourdain",
+      "Le Gange et le Brahmapoutre",
+      "L'Amou-Daria et le Syr-Daria",
+      "Le Tigre et l'Euphrate"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le mot « Mésopotamie » signifie littéralement « entre les fleuves » en grec ancien.",
+    "explanation": "Le Tigre et l'Euphrate prennent leur source en Turquie et se rejoignent en Irak pour former le Chatt-el-Arab.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO061",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "Quel est le point culminant du continent africain ?",
+    "options": [
+      "Le Kilimandjaro",
+      "Le mont Kenya",
+      "Le djebel Toubkal",
+      "Le mont Stanley"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce volcan recouvert de neiges éternelles se dresse en Tanzanie.",
+    "explanation": "Le Kilimandjaro culmine à 5 895 mètres en Tanzanie et constitue la plus haute montagne isolée (non rattachée à une chaîne) du monde.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "TZ"
+  },
+  {
+    "id": "GEO062",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "Quel est le plus haut sommet des Amériques, situé dans les Andes argentines ?",
+    "options": [
+      "Le Chimborazo",
+      "L'Aconcagua",
+      "Le Huascarán",
+      "Le Cotopaxi"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il culmine à 6 961 mètres près de la frontière chilienne.",
+    "explanation": "Situé dans la province de Mendoza en Argentine, l'Aconcagua est le plus haut sommet hors d'Asie.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "AR"
+  },
+  {
+    "id": "GEO063",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "Quel est le point culminant de la chaîne des Alpes ?",
+    "options": [
+      "Le Cervin",
+      "La Jungfrau",
+      "Le mont Blanc",
+      "Le mont Rose"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il s'élève à environ 4 806 mètres entre la France et l'Italie.",
+    "explanation": "Le mont Blanc est le sommet le plus élevé d'Europe occidentale et de la chaîne alpine.",
+    "source": "IGN France",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GEO064",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "medium",
+    "question": "Quel volcan conique de 3 776 mètres est le plus haut sommet du Japon ?",
+    "options": [
+      "Le mont Aso",
+      "Le mont Kita",
+      "Le mont Ontake",
+      "Le mont Fuji"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a été immortalisé par les estampes de Hokusai.",
+    "explanation": "Le mont Fuji (Fuji-san) est un stratovolcan emblématique situé au sud-ouest de Tokyo, inscrit au patrimoine mondial de l'UNESCO.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO065",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Quel désert du nord du Chili est considéré comme le désert non polaire le plus aride de la Terre ?",
+    "options": [
+      "Le désert d'Atacama",
+      "Le désert de Patagonie",
+      "Le désert de Sechura",
+      "Le désert de Sonora"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son ciel extrêmement sec et pur abrite certains des plus grands télescopes du monde.",
+    "explanation": "L'effet conjugué du courant froid de Humboldt et de la cordillère des Andes rend l'Atacama d'une aridité extrême.",
+    "source": "National Geographic",
+    "language": "fr",
+    "countryTag": "CL"
+  },
+  {
+    "id": "GEO066",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Quel grand désert froid s'étend entre le nord de la Chine et le sud de la Mongolie ?",
+    "options": [
+      "Le désert du Thar",
+      "Le désert de Gobi",
+      "Le désert du Kavir",
+      "Le désert du Néguev"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il était traversé par d'importantes branches de la route de la soie.",
+    "explanation": "Le désert de Gobi couvre environ 1,3 million de km² en Asie orientale et connaît des hivers glaciaux.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO067",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "medium",
+    "question": "Quel immense désert de sable, dont le nom signifie « le Quart Vide », couvre le sud de la péninsule Arabique ?",
+    "options": [
+      "Le désert du Nefoud",
+      "Le désert de Syrie",
+      "Le Rub al-Khali",
+      "Le désert du Sinaï"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il s'étend principalement en Arabie saoudite, ainsi qu'à Oman, au Yémen et aux Émirats arabes unis.",
+    "explanation": "Le Rub al-Khali est la plus vaste étendue continue de dunes de sable (erg) au monde, couvrant environ 650 000 km².",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "SA"
+  },
+  {
+    "id": "GEO068",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Entre quels deux pays s'étend la plus longue frontière terrestre internationale du monde ?",
+    "options": [
+      "Russie et Kazakhstan",
+      "Argentine et Chili",
+      "Chine et Mongolie",
+      "Canada et États-Unis"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle mesure près de 8 891 kilomètres en incluant la frontière avec l'Alaska.",
+    "explanation": "La frontière entre le Canada et les États-Unis s'étend sur environ 8 891 km, ce qui en fait la plus longue frontière internationale terrestre.",
+    "source": "International Boundary Commission",
+    "language": "fr",
+    "countryTag": "CA"
+  },
+  {
+    "id": "GEO069",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Quel détroit d'environ 14 kilomètres de large sépare le Maroc de l'Espagne ?",
+    "options": [
+      "Le détroit de Gibraltar",
+      "Le détroit de Messine",
+      "Le détroit d'Ormuz",
+      "Le détroit du Bosphore"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il relie la mer Méditerranée à l'océan Atlantique.",
+    "explanation": "Le détroit de Gibraltar sépare l'Afrique de l'Europe et doit son nom au chef berbère Tariq ibn Ziyad (Jabal Tariq).",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GEO070",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "medium",
+    "question": "Quel est l'unique pays avec lequel le Portugal partage une frontière terrestre ?",
+    "options": [
+      "France",
+      "Espagne",
+      "Maroc",
+      "Andorre"
+    ],
+    "correctAnswer": 1,
+    "hint": "Les deux pays occupent ensemble la quasi-totalité de la péninsule Ibérique.",
+    "explanation": "Bordé par l'Atlantique à l'ouest et au sud, le Portugal ne partage une frontière terrestre qu'avec l'Espagne (environ 1 214 km).",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "GEO071",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "Dans quelle ville des Émirats arabes unis se dresse le Burj Khalifa, plus haute tour du monde ?",
+    "options": [
+      "Abou Dabi",
+      "Charjah",
+      "Dubaï",
+      "Doha"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est la ville la plus peuplée des Émirats, célèbre pour ses îles artificielles en forme de palmier.",
+    "explanation": "Inauguré en 2010 à Dubaï, le Burj Khalifa culmine à 828 mètres de hauteur.",
+    "source": "Council on Tall Buildings and Urban Habitat",
+    "language": "fr",
+    "countryTag": "AE"
+  },
+  {
+    "id": "GEO072",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "Quelle ville japonaise fut la capitale impériale du pays pendant plus de mille ans avant 1868 ?",
+    "options": [
+      "Osaka",
+      "Nagasaki",
+      "Sapporo",
+      "Kyoto"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle est célèbre pour ses milliers de temples bouddhistes et sanctuaires shinto.",
+    "explanation": "Fondée en 794 sous le nom de Heian-kyō, Kyoto a servi de capitale impériale du Japon jusqu'au transfert de la cour à Tokyo en 1868.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GEO073",
+    "category": "geography",
+    "subcategory": "cities",
+    "difficulty": "medium",
+    "question": "Dans quelle ville australienne se trouve le célèbre Opéra aux toits en forme de voiles ?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Adélaïde"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est la ville la plus peuplée d'Australie, située en Nouvelle-Galles du Sud.",
+    "explanation": "Conçu par l'architecte danois Jørn Utzon et inauguré en 1973, l'Opéra de Sydney est un chef-d'œuvre de l'architecture moderne.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "AU"
+  },
+  {
+    "id": "GEO074",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "medium",
+    "question": "Quel pays d'Asie du Sud-Est est le plus grand État archipélagique du monde, comptant plus de 17 000 îles ?",
+    "options": [
+      "Philippines",
+      "Indonésie",
+      "Japon",
+      "Malaisie"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses principales îles incluent Java, Sumatra, Bali et une grande partie de Bornéo.",
+    "explanation": "L'Indonésie s'étend entre l'océan Indien et l'océan Pacifique sur plus de 17 000 îles et est aussi le pays comptant la plus grande population musulmane.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "ID"
+  },
+  {
+    "id": "GEO075",
+    "category": "geography",
+    "subcategory": "countries",
+    "difficulty": "medium",
+    "question": "Lequel de ces pays d'Amérique du Sud est totalement enclavé (sans aucun accès à la mer) ?",
+    "options": [
+      "Uruguay",
+      "Équateur",
+      "Paraguay",
+      "Colombie"
+    ],
+    "correctAnswer": 2,
+    "hint": "Avec la Bolivie, c'est l'un des deux seuls pays enclavés du continent sud-américain.",
+    "explanation": "Le Paraguay et la Bolivie sont les deux seuls pays d'Amérique du Sud dépourvus de littoral maritime.",
+    "source": "CIA World Factbook",
+    "language": "fr"
+  },
+  {
+    "id": "GEO076",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays des Caraïbes possède ce drapeau vert, noir et jaune — l'unique drapeau national au monde sans rouge, blanc ni bleu ?",
+    "options": [
+      "Cuba",
+      "Panama",
+      "Brésil",
+      "Jamaïque"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa capitale est Kingston et c'est le berceau du reggae.",
+    "explanation": "Adopté en 1962, le drapeau de la Jamaïque (sautoir doré sur triangles verts et noirs) est le seul drapeau national actuel dépourvu de rouge, blanc et bleu.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "JM",
+    "countryTag": "JM"
+  },
+  {
+    "id": "GEO077",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "À quel pays d'Amérique centrale appartient ce drapeau divisé en quatre quadrants blancs, bleu et rouge ornés de deux étoiles ?",
+    "options": [
+      "Panama",
+      "Cuba",
+      "Chili",
+      "Uruguay"
+    ],
+    "correctAnswer": 0,
+    "hint": "Un célèbre canal interocéanique traverse son territoire.",
+    "explanation": "Le drapeau du Panama, adopté en 1903, comporte quatre rectangles (deux blancs avec une étoile bleue et une rouge, un bleu et un rouge).",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "PA",
+    "countryTag": "PA"
+  },
+  {
+    "id": "GEO078",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays d'Amérique du Sud possède ce drapeau à neuf bandes blanches et bleues avec un soleil doré dans le canton ?",
+    "options": [
+      "Argentine",
+      "Uruguay",
+      "Grèce",
+      "Chili"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa capitale est Montevideo, au bord du Río de la Plata.",
+    "explanation": "Le drapeau de l'Uruguay comporte neuf bandes représentant les neuf départements d'origine et le Soleil de Mai dans le canton supérieur gauche.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "UY",
+    "countryTag": "UY"
+  },
+  {
+    "id": "GEO079",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "À quel pays d'Asie du Sud appartient ce drapeau vert foncé frappé d'un disque rouge légèrement décentré ?",
+    "options": [
+      "Pakistan",
+      "Japon",
+      "Bangladesh",
+      "Indonésie"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa capitale est Dacca et le pays se trouve dans le delta du Gange et du Brahmapoutre.",
+    "explanation": "Le drapeau du Bangladesh associe le vert de sa végétation luxuriante à un disque rouge décalé vers la hampe afin qu'il paraisse centré lorsqu'il flotte au vent.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "BD",
+    "countryTag": "BD"
+  },
+  {
+    "id": "GEO080",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays du Golfe possède ce drapeau bordeaux et blanc séparé par une ligne dentelée à neuf pointes ?",
+    "options": [
+      "Émirats arabes unis",
+      "Arabie saoudite",
+      "Jordanie",
+      "Qatar"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa capitale est Doha et c'est le drapeau national aux proportions les plus allongées au monde.",
+    "explanation": "Le drapeau du Qatar est reconnaissable à sa couleur marron-bordeaux (Al-Adaam), sa bordure blanche à neuf pointes et son ratio exceptionnel de 11:28.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "QA",
+    "countryTag": "QA"
+  },
+  {
+    "id": "GEO081",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays d'Afrique de l'Ouest arbore ce drapeau rouge, jaune et vert frappé d'une étoile noire en son centre ?",
+    "options": [
+      "Ghana",
+      "Sénégal",
+      "Cameroun",
+      "Mali"
+    ],
+    "correctAnswer": 0,
+    "hint": "Premier pays d'Afrique subsaharienne à accéder à l'indépendance en 1957, sa capitale est Accra.",
+    "explanation": "Adopté en 1957, le drapeau du Ghana fut le premier après celui de l'Éthiopie à utiliser les couleurs panafricaines, avec l'étoile noire de la liberté africaine.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "flagCode": "GH",
+    "countryTag": "GH"
+  },
+  {
+    "id": "GEO082",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays d'Afrique de l'Est est représenté par ce drapeau traversé en diagonale d'une bande noire bordée de jaune entre un triangle vert et un triangle bleu ?",
+    "options": [
+      "Kenya",
+      "Tanzanie",
+      "Afrique du Sud",
+      "Nigeria"
+    ],
+    "correctAnswer": 1,
+    "hint": "Né de l'union du Tanganyika et de Zanzibar en 1964, il abrite le Kilimandjaro.",
+    "explanation": "Le drapeau de la Tanzanie combine le vert et le noir du Tanganyika avec le bleu de l'archipel de Zanzibar.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "TZ",
+    "countryTag": "TZ"
+  },
+  {
+    "id": "GEO083",
+    "category": "geography",
+    "subcategory": "flags",
+    "difficulty": "hard",
+    "question": "Quel pays d'Asie du Sud-Est possède ce drapeau rouge frappé d'une grande étoile jaune à cinq branches au centre ?",
+    "options": [
+      "Chine",
+      "Thaïlande",
+      "Viêt Nam",
+      "Indonésie"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa capitale est Hanoï et sa plus grande métropole est Hô Chi Minh-Ville.",
+    "explanation": "Le drapeau du Viêt Nam présente une grande étoile dorée à cinq branches sur fond rouge, symbolisant l'unité nationale.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "flagCode": "VN",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO084",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "Quelle est la capitale de la Nouvelle-Zélande, également la capitale souveraine la plus australe du monde ?",
+    "options": [
+      "Auckland",
+      "Christchurch",
+      "Queenstown",
+      "Wellington"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle se situe à l'extrême sud de l'île du Nord, sur le détroit de Cook.",
+    "explanation": "Située à 41° 17' de latitude sud, Wellington est la capitale nationale la plus proche du pôle Sud.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "NZ"
+  },
+  {
+    "id": "GEO085",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "Quelle est la capitale du Viêt Nam ?",
+    "options": [
+      "Hanoï",
+      "Hô Chi Minh-Ville",
+      "Hué",
+      "Da Nang"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle se trouve dans le nord du pays, dans le delta du fleuve Rouge.",
+    "explanation": "Hanoï est la capitale politique du Viêt Nam depuis la réunification du pays en 1976, tandis que Hô Chi Minh-Ville en est le poumon économique.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GEO086",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "Quelle est la capitale de la Colombie, perchée à plus de 2 600 mètres d'altitude dans les Andes ?",
+    "options": [
+      "Medellín",
+      "Bogota",
+      "Cali",
+      "Carthagène"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle abrite le célèbre musée de l'Or (Museo del Oro).",
+    "explanation": "Située sur un haut plateau andin à 2 640 mètres d'altitude, Bogota est l'une des capitales les plus élevées du monde.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "CO"
+  },
+  {
+    "id": "GEO087",
+    "category": "geography",
+    "subcategory": "capitals",
+    "difficulty": "hard",
+    "question": "Quelle ville planifiée dans les années 1960 est la capitale du Pakistan ?",
+    "options": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Peshawar"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a remplacé Karachi comme capitale fédérale.",
+    "explanation": "Construite dans les années 1960 au pied des collines de Margalla, Islamabad est devenue officiellement la capitale du Pakistan en 1967.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "PK"
+  },
+  {
+    "id": "GEO088",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Dans quel océan se trouve la fosse des Mariannes, qui abrite le point le plus profond connu de la planète (Challenger Deep) ?",
+    "options": [
+      "Océan Atlantique",
+      "Océan Indien",
+      "Océan Austral",
+      "Océan Pacifique"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle se situe à l'est des Philippines et près de l'île de Guam.",
+    "explanation": "La fosse des Mariannes, dans l'ouest de l'océan Pacifique, descend à près de 10 935 mètres de profondeur au niveau de Challenger Deep.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO089",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Quelle mer de l'océan Atlantique Nord est la seule mer au monde dépourvue de côtes terrestres, délimitée uniquement par des courants marins ?",
+    "options": [
+      "La mer des Sargasses",
+      "La mer de Béring",
+      "La mer de Tasman",
+      "La mer d'Andaman"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle doit son nom aux grandes algues flottantes brunes qui s'y accumulent.",
+    "explanation": "La mer des Sargasses est entièrement cernée par quatre courants océaniques formant le gyre subtropical de l'Atlantique Nord.",
+    "source": "NOAA",
+    "language": "fr"
+  },
+  {
+    "id": "GEO090",
+    "category": "geography",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Quel passage maritime particulièrement agité sépare la pointe sud de l'Amérique du Sud (cap Horn) de la péninsule Antarctique ?",
+    "options": [
+      "Le détroit de Magellan",
+      "Le passage de Drake",
+      "Le détroit de Bass",
+      "Le détroit de Béring"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il porte le nom d'un célèbre navigateur anglais du XVIe siècle.",
+    "explanation": "Large d'environ 800 km, le passage de Drake relie l'océan Atlantique à l'océan Pacifique entre le cap Horn et les îles Shetland du Sud.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO091",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Quel royaume souverain d'Afrique australe est entièrement enclavé à l'intérieur du territoire de l'Afrique du Sud ?",
+    "options": [
+      "Eswatini",
+      "Botswana",
+      "Lesotho",
+      "Malawi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Surnommé le « royaume dans le ciel », sa capitale est Maseru.",
+    "explanation": "Le Lesotho est l'un des trois seuls États souverains au monde (avec Saint-Marin et le Vatican) entièrement enclavés dans un seul autre pays.",
+    "source": "CIA World Factbook",
+    "language": "fr",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "GEO092",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Quel canal artificiel inauguré en 1869 relie directement la mer Méditerranée à la mer Rouge ?",
+    "options": [
+      "Le canal de Panama",
+      "Le canal de Corinthe",
+      "Le canal de Kiel",
+      "Le canal de Suez"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il traverse l'isthme séparant l'Afrique de la péninsule du Sinaï en Égypte.",
+    "explanation": "Long de 193 km, le canal de Suez permet aux navires de passer d'Europe en Asie sans contourner l'Afrique par le cap de Bonne-Espérance.",
+    "source": "Suez Canal Authority",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "GEO093",
+    "category": "geography",
+    "subcategory": "borders",
+    "difficulty": "hard",
+    "question": "Quel détroit d'environ 85 kilomètres sépare la Russie (Asie) de l'Alaska (Amérique du Nord) ?",
+    "options": [
+      "Le détroit de Béring",
+      "Le détroit de Davis",
+      "Le détroit de Malacca",
+      "Le détroit de Torres"
+    ],
+    "correctAnswer": 0,
+    "hint": "La ligne internationale de changement de date passe en son milieu, entre les îles Diomède.",
+    "explanation": "Le détroit de Béring relie l'océan Pacifique à l'océan Arctique et sépare la Sibérie orientale de l'Alaska.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO094",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Quel est le plus long fleuve d'Asie, coulant entièrement en Chine jusqu'à Shanghai ?",
+    "options": [
+      "Le Fleuve Jaune",
+      "Le Yangtsé",
+      "Le Mékong",
+      "L'Ob"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le barrage des Trois-Gorges a été construit sur son cours.",
+    "explanation": "Long d'environ 6 300 km, le Yangtsé (Chang Jiang) est le plus long fleuve d'Asie et le troisième plus long fleuve du monde.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO095",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Quel est le plus long fleuve d'Europe, qui se jette dans la mer Caspienne ?",
+    "options": [
+      "Le Danube",
+      "Le Dniepr",
+      "La Volga",
+      "Le Don"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il coule entièrement dans la partie européenne de la Russie.",
+    "explanation": "Longue de 3 531 km, la Volga est le plus long fleuve d'Europe et alimente la mer Caspienne, plus grand lac salé du monde.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO096",
+    "category": "geography",
+    "subcategory": "rivers",
+    "difficulty": "hard",
+    "question": "Quel grand fleuve d'Afrique de l'Ouest dessine une vaste boucle vers le Sahel (Mali) avant de se jeter dans le golfe de Guinée au Nigeria ?",
+    "options": [
+      "Le Sénégal",
+      "La Volta",
+      "Le Congo",
+      "Le Niger"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il baigne Bamako, Tombouctou et Niamey.",
+    "explanation": "Long d'environ 4 180 km, le fleuve Niger traverse la Guinée, le Mali, le Niger, le Bénin et le Nigeria.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "NG"
+  },
+  {
+    "id": "GEO097",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "hard",
+    "question": "Quel est le plus haut sommet d'Amérique du Nord, situé en Alaska ?",
+    "options": [
+      "Le Denali",
+      "Le mont Logan",
+      "Le mont Rainier",
+      "Le pic d'Orizaba"
+    ],
+    "correctAnswer": 0,
+    "hint": "Autrefois appelé mont McKinley, il culmine à 6 190 mètres.",
+    "explanation": "Le Denali (nom koyukon signifiant « le Grand ») culmine à 6 190 mètres dans la chaîne d'Alaska.",
+    "source": "U.S. Geological Survey",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "GEO098",
+    "category": "geography",
+    "subcategory": "mountains",
+    "difficulty": "hard",
+    "question": "Quelle chaîne de montagnes russe marque traditionnellement la limite géographique entre l'Europe et l'Asie ?",
+    "options": [
+      "Le Caucase",
+      "L'Oural",
+      "L'Altaï",
+      "Les monts Saïan"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle s'étend du nord au sud sur environ 2 500 kilomètres, de l'océan Arctique aux steppes kazakhes.",
+    "explanation": "Les monts Oural forment la frontière physiographique classique entre la Russie européenne et la Sibérie asiatique.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "GEO099",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "hard",
+    "question": "Quel vaste désert de dunes mobiles occupe le bassin du Tarim, dans le nord-ouest de la Chine (Xinjiang) ?",
+    "options": [
+      "Le désert du Kyzylkoum",
+      "Le désert de Lut",
+      "Le désert du Taklamakan",
+      "Le désert du Thar"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les caravanes de la route de la soie contournaient ses bords nord et sud plutôt que de le traverser.",
+    "explanation": "Encadré par les monts Tian Shan et Kunlun, le Taklamakan est l'un des plus grands déserts de sable mobiles du monde.",
+    "source": "Encyclopædia Britannica",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GEO100",
+    "category": "geography",
+    "subcategory": "deserts",
+    "difficulty": "hard",
+    "question": "Quel désert côtier d'Afrique australe, bordé par l'océan Atlantique, est considéré comme le plus ancien désert du monde ?",
+    "options": [
+      "Le Kalahari",
+      "Le désert du Karoo",
+      "Le désert de Danakil",
+      "Le désert du Namib"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ses immenses dunes rouges de Sossusvlei ont donné leur nom à un pays.",
+    "explanation": "Le désert du Namib connaît des conditions arides depuis au moins 55 millions d'années et longe la côte atlantique de la Namibie.",
+    "source": "UNESCO",
+    "language": "fr"
+  }
+]

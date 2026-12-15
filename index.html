@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="theme_midnight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ATLAS QUIZ — World Knowledge Challenge | HICHAM JEUX</title>
+  <meta name="description" content="ATLAS QUIZ — World Knowledge Challenge. Explorez le monde, testez votre culture générale à travers 10 catégories, 6 modes de jeu et une carte interactive." />
+  <meta name="theme-color" content="#070f20" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ATLAS QUIZ" />
+
+  <!-- Icons & PWA Manifest (Relative paths for standalone & HICHAM JEUX subdirectory hosting) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/icon-180.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <!-- Non-blocking progressive typography enhancement (falls back cleanly offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="./css/design-system.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <!-- Short Intro Animation Splash -->
+  <div id="splash-screen" class="splash-screen" role="status" aria-live="polite">
+    <div class="splash-emblem-wrap">
+      <img src="./assets/logos/emblem.svg" alt="Atlas Quiz Globe Emblem" width="96" height="96" />
+    </div>
+    <div class="splash-title">ATLAS <span>QUIZ</span></div>
+    <div class="splash-subtitle">WORLD KNOWLEDGE CHALLENGE</div>
+    <div class="splash-signature">EXPLORE. THINK. DISCOVER.</div>
+  </div>
+
+  <!-- Main Application Shell -->
+  <div id="app-shell" class="app-shell">
+    <header id="app-header" class="app-header" role="banner"></header>
+
+    <main id="app-main" class="app-main" role="main" tabindex="-1">
+      <noscript>
+        <p style="padding: 2rem; text-align: center;">JavaScript est requis pour lancer ATLAS QUIZ — World Knowledge Challenge.</p>
+      </noscript>
+    </main>
+
+    <nav id="bottom-nav" class="bottom-nav" role="navigation" aria-label="Navigation principale"></nav>
+  </div>
+
+  <!-- Accessible Modal Dialog Root -->
+  <div id="modal-root" class="modal-overlay" role="dialog" aria-modal="true" hidden></div>
+
+  <!-- Non-blocking Toast Notifications -->
+  <div id="toast-root" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular ES6 Application Entry -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

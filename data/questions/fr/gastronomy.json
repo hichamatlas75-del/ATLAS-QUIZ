@@ -1,0 +1,1881 @@
+[
+  {
+    "id": "GAS001",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quel plat emblématique du Maghreb, inscrit au patrimoine culturel immatériel de l'UNESCO en 2020, est préparé à base de semoule de blé cuite à la vapeur ?",
+    "options": [
+      "Le couscous",
+      "La pastilla",
+      "La harira",
+      "La tangia"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est traditionnellement servi le vendredi en famille.",
+    "explanation": "Le couscous, préparé à partir de semoule de blé dur roulée et cuite à la vapeur dans un couscoussier, a été inscrit à l'UNESCO en décembre 2020.",
+    "source": "UNESCO — Patrimoine immatériel 2020",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS002",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "De quelle ville italienne la pizza Margherita est-elle originaire ?",
+    "options": [
+      "Rome",
+      "Naples",
+      "Milan",
+      "Venise"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle a été nommée en l'honneur de la reine Marguerite de Savoie en 1889.",
+    "explanation": "La pizza Margherita est née à Naples ; ses garnitures (tomate, mozzarella et basilic) reprennent les trois couleurs du drapeau italien.",
+    "source": "UNESCO — Art du pizzaiolo napolitain",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS003",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel ingrédient indispensable caractérise le sushi japonais traditionnel ?",
+    "options": [
+      "Le poisson cru uniquement",
+      "Les nouilles de blé",
+      "Le riz vinaigré",
+      "La sauce soja sucrée"
+    ],
+    "correctAnswer": 2,
+    "hint": "Le mot « sushi » désigne à l'origine la préparation de ce riz assaisonné.",
+    "explanation": "En japonais, le sushi se définit avant tout par le « shari », du riz cuit assaisonné au vinaigre de riz, garni de poisson, légumes ou œuf.",
+    "source": "Encyclopédie culinaire japonaise",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS004",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel fruit est l'ingrédient principal du guacamole mexicain ?",
+    "options": [
+      "La mangue",
+      "La tomate verte",
+      "La papaye",
+      "L'avocat"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa chair verte et onctueuse est écrasée avec du citron vert et de la coriandre.",
+    "explanation": "Le guacamole, dont le nom vient du nahuatl « āhuacamolli » (sauce d'avocat), est préparé principalement avec de l'avocat mûr écrasé.",
+    "source": "UNESCO — Cuisine traditionnelle mexicaine",
+    "language": "fr",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS005",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quel ustensile marocain en terre cuite doté d'un couvercle conique donne son nom au plat mijoté qu'il permet de cuisiner ?",
+    "options": [
+      "Le tajine",
+      "Le couscoussier",
+      "La qadra",
+      "Le kanoun"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son couvercle en cône favorise la condensation de la vapeur.",
+    "explanation": "Le tajine désigne à la fois le plat en terre cuite à couvercle conique et le ragoût parfumé qui y mijote lentement avec peu d'eau.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS006",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Quelle épice, récoltée à partir des stigmates de la fleur Crocus sativus, est la plus chère au monde au poids ?",
+    "options": [
+      "La vanille",
+      "Le safran",
+      "La cardamome",
+      "Le curcuma"
+    ],
+    "correctAnswer": 1,
+    "hint": "Au Maroc, la région de Taliouine en est célèbre productrice.",
+    "explanation": "Le safran provient des trois stigmates rouges de Crocus sativus, cueillis à la main ; il faut environ 150 000 fleurs pour obtenir un kilo d'épice sèche.",
+    "source": "FAO — Cultures d'épices",
+    "language": "fr"
+  },
+  {
+    "id": "GAS007",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "De quelle région d'Espagne la paella traditionnelle est-elle originaire ?",
+    "options": [
+      "Catalogne",
+      "Andalousie",
+      "Valence",
+      "Galice"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est préparée dans une large poêle peu profonde à deux poignées.",
+    "explanation": "La paella est née dans la région de Valence, autour de la lagune de l'Albufera, où le riz est cultivé depuis le Moyen Âge.",
+    "source": "Patrimoine gastronomique espagnol",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS008",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Quelle viennoiserie française en forme de lune est réalisée à partir d'une pâte levée feuilletée au beurre ?",
+    "options": [
+      "La brioche",
+      "L'éclair",
+      "Le macaron",
+      "Le croissant"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il accompagne classiquement le petit-déjeuner français.",
+    "explanation": "Le croissant est une viennoiserie élaborée en laminant une pâte levée avec du beurre pour créer de fines couches croustillantes.",
+    "source": "Larousse Gastronomique",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS009",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle soupe marocaine traditionnelle, riche en tomates, lentilles et pois chiches, est incontournable lors de la rupture du jeûne du Ramadan ?",
+    "options": [
+      "La harira",
+      "La bissara",
+      "La chorba frik",
+      "La lablabi"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle est souvent servie avec des dattes et des chebakia.",
+    "explanation": "La harira est la soupe emblématique du Maroc, préparée avec des tomates, pois chiches, lentilles, coriandre, céleri et parfois de la viande.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS010",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Quel fromage italien frais à pâte filée, traditionnellement issu du lait de bufflonne, garnit la salade Caprese ?",
+    "options": [
+      "Le parmesan",
+      "La mozzarella",
+      "Le gorgonzola",
+      "Le pecorino"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom vient du verbe italien « mozzare » (couper).",
+    "explanation": "La mozzarella (notamment la Mozzarella di Bufala Campana) est un fromage frais à pâte filée, associé à la tomate et au basilic dans la salade Caprese.",
+    "source": "Consorzio Mozzarella di Bufala",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS011",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle légumineuse est la base du houmous, purée emblématique de la cuisine levantine ?",
+    "options": [
+      "La lentille corail",
+      "La fève",
+      "Le pois chiche",
+      "Le haricot blanc"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est mixée avec du tahini (crème de sésame), du citron et de l'ail.",
+    "explanation": "Le houmous (« ḥummuṣ » signifie pois chiche en arabe) est une purée de pois chiches cuits, mélangée à de la crème de sésame (tahini), du jus de citron et de l'huile d'olive.",
+    "source": "Cuisine levantine traditionnelle",
+    "language": "fr",
+    "countryTag": "LB"
+  },
+  {
+    "id": "GAS012",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Quel dessert italien en couches, dont le nom signifie « remonte-moi le moral », associe biscuits imbibés de café, mascarpone et cacao ?",
+    "options": [
+      "La panna cotta",
+      "Le cannolo",
+      "Le zabaglione",
+      "Le tiramisu"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est originaire de la région de Vénétie.",
+    "explanation": "Le tiramisu (de l'italien « tirami sù ») marie des biscuits à la cuillère trempés dans l'espresso avec une crème au mascarpone saupoudrée de cacao.",
+    "source": "Accademia Italiana della Cucina",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS013",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Quelle épice d'un jaune doré intense, issue d'un rhizome de la famille du gingembre, colore le curry ?",
+    "options": [
+      "Le curcuma",
+      "Le paprika",
+      "La cannelle",
+      "La muscade"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son pigment naturel s'appelle la curcumine.",
+    "explanation": "Le curcuma (Curcuma longa) est un rhizome séché et moulu qui donne aux mélanges de curry leur teinte jaune vif.",
+    "source": "Encyclopédie des épices",
+    "language": "fr"
+  },
+  {
+    "id": "GAS014",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "En cuisine, que signifie l'action de « blanchir » un légume ?",
+    "options": [
+      "Le recouvrir de crème fraîche",
+      "Le plonger brièvement dans l'eau bouillante puis le refroidir",
+      "Le faire griller à feu vif sans huile",
+      "Le réduire en purée très fine"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette technique fixe la couleur verte des haricots ou brocolis.",
+    "explanation": "Blanchir consiste à immerger brièvement un aliment dans l'eau bouillante puis à le rafraîchir dans l'eau glacée pour préserver couleur et texture ou faciliter l'épluchage.",
+    "source": "Larousse Gastronomique",
+    "language": "fr"
+  },
+  {
+    "id": "GAS015",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle boisson chaude marocaine, symbole d'hospitalité, est infusée avec du thé vert, de la menthe fraîche et du sucre ?",
+    "options": [
+      "Le café aux épices",
+      "Le qahwa arabiya",
+      "L'atay (thé à la menthe)",
+      "Le karkadé"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est servi de haut dans des verres pour former une mousse légère.",
+    "explanation": "Le thé à la menthe marocain (« atay ») associe thé vert gunpowder, menthe fraîche et sucre, servi en versant de haut pour aérer l'infusion.",
+    "source": "Patrimoine culturel du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS016",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel plat national vietnamien est une soupe aromatique de nouilles de riz dans un bouillon longuement mijoté, servie avec des herbes fraîches ?",
+    "options": [
+      "Le ramen",
+      "Le pad thaï",
+      "Le bibimbap",
+      "Le phở"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom se prononce à peu près « feu ».",
+    "explanation": "Le phở est une soupe vietnamienne composée d'un bouillon parfumé (badiane, cannelle, gingembre), de nouilles de riz (bánh phở) et généralement de bœuf ou de poulet.",
+    "source": "Patrimoine culinaire du Vietnam",
+    "language": "fr",
+    "countryTag": "VN"
+  },
+  {
+    "id": "GAS017",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "À partir de quelle plante produit-on le chocolat ?",
+    "options": [
+      "Le cacaoyer",
+      "Le caféier",
+      "Le caroubier",
+      "Le vanillier"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ses cabosses renferment des fèves fermentées puis torréfiées.",
+    "explanation": "Le chocolat est élaboré à partir des fèves du cacaoyer (Theobroma cacao), arbre tropical originaire d'Amérique centrale et du Sud.",
+    "source": "Organisation internationale du cacao (ICCO)",
+    "language": "fr"
+  },
+  {
+    "id": "GAS018",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "easy",
+    "question": "Quel plat traditionnel français de Bourgogne est un ragoût de bœuf mijoté dans du vin rouge avec des carottes, oignons et champignons ?",
+    "options": [
+      "La blanquette de veau",
+      "Le bœuf bourguignon",
+      "Le cassoulet",
+      "La bouillabaisse"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom fait référence à sa région d'origine.",
+    "explanation": "Le bœuf bourguignon est un grand classique de la cuisine bourguignonne, mijoté longuement au vin rouge de Bourgogne.",
+    "source": "Larousse Gastronomique",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS019",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "De quelle partie de l'arbre provient la cannelle ?",
+    "options": [
+      "Des graines",
+      "Des racines",
+      "De l'écorce interne",
+      "Des feuilles"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle sèche en s'enroulant sous forme de bâtonnets.",
+    "explanation": "La cannelle est récoltée à partir de l'écorce interne des jeunes rameaux du cannelier (Cinnamomum), qui s'enroule naturellement en séchant.",
+    "source": "FAO — Botanique des épices",
+    "language": "fr"
+  },
+  {
+    "id": "GAS020",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel fromage grec traditionnel, conservé en saumure, est l'ingrédient clé de la salade grecque (horiatiki) ?",
+    "options": [
+      "L'halloumi",
+      "La ricotta",
+      "Le kasseri",
+      "La feta"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il bénéficie d'une AOP européenne en Grèce.",
+    "explanation": "La feta est un fromage grec en saumure élaboré à base de lait de brebis (et jusqu'à 30 % de lait de chèvre), emblématique de la salade grecque.",
+    "source": "Commission européenne — AOP Feta",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "GAS021",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Comment s'appelle la crêpe marocaine feuilletée de forme carrée, cuite à la poêle et servie au petit-déjeuner ou au goûter ?",
+    "options": [
+      "Le msemen",
+      "Le baghrir",
+      "Le harcha",
+      "Le sfinge"
+    ],
+    "correctAnswer": 0,
+    "hint": "La pâte est pliée en carré pour obtenir un feuilletage tendre.",
+    "explanation": "Le msemen (ou rghaif) est une crêpe feuilletée marocaine à base de farine, semoule fine, huile et beurre, repliée en carré avant cuisson.",
+    "source": "Cuisine marocaine traditionnelle",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS022",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle crêpe marocaine à la semoule est surnommée la « crêpe aux mille trous » ?",
+    "options": [
+      "Le msemen",
+      "Le baghrir",
+      "La batbout",
+      "La meloui"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle n'est cuite que d'un seul côté et s'imbibe facilement de miel et beurre fondu.",
+    "explanation": "Le baghrir est une crêpe légère à base de semoule et de levure ; ses innombrables petits trous apparaissent à la cuisson sur une seule face.",
+    "source": "Cuisine marocaine traditionnelle",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS023",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel plat thaïlandais emblématique associe nouilles de riz sautées, tamarin, œuf, germes de soja et cacahuètes concassées ?",
+    "options": [
+      "Le curry vert",
+      "Le tom yum",
+      "Le pad thaï",
+      "Le satay"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom signifie littéralement « sauté thaï ».",
+    "explanation": "Le pad thaï est l'un des plats de rue les plus célèbres de Thaïlande, équilibrant les saveurs sucrée, acide, salée et umami.",
+    "source": "Office du tourisme et gastronomie de Thaïlande",
+    "language": "fr",
+    "countryTag": "TH"
+  },
+  {
+    "id": "GAS024",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Quelle pâtisserie feuilletée d'origine ottomane, garnie de pistaches ou de noix et arrosée de sirop ou de miel, est célèbre de la Turquie aux Balkans ?",
+    "options": [
+      "Le loukoum",
+      "Le halva",
+      "Le künefe",
+      "Le baklava"
+    ],
+    "correctAnswer": 3,
+    "hint": "La ville turque de Gaziantep est réputée pour sa version à la pistache.",
+    "explanation": "Le baklava est composé de très fines feuilles de pâte filo beurrées, garnies de fruits secs concassés et imbibées de sirop parfumé.",
+    "source": "Commission européenne — IGP Antep Baklavası",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GAS025",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Quel ingrédient vivant permet à la pâte à pain traditionnelle de lever en produisant du dioxyde de carbone ?",
+    "options": [
+      "La levure (ou le levain)",
+      "Le sel fin",
+      "L'huile d'olive",
+      "Le sucre glace"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce micro-organisme fermente les sucres présents dans la farine.",
+    "explanation": "La levure de boulanger (Saccharomyces cerevisiae) ou le levain naturel fermente les glucides de la farine et libère du CO₂ qui fait gonfler la pâte.",
+    "source": "Institut national de la boulangerie-pâtisserie",
+    "language": "fr"
+  },
+  {
+    "id": "GAS026",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Dans la cuisine indienne, quel pain plat levé est traditionnellement cuit sur les parois brûlantes d'un four en argile appelé tandoor ?",
+    "options": [
+      "La tortilla",
+      "Le naan",
+      "La focaccia",
+      "Le lavash"
+    ],
+    "correctAnswer": 1,
+    "hint": "On le sert souvent nature, au beurre ou à l'ail pour accompagner les currys.",
+    "explanation": "Le naan est un pain plat au levain typique du sous-continent indien et d'Asie centrale, plaqué contre la paroi intérieure d'un four tandoor.",
+    "source": "Encyclopédie culinaire indienne",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GAS027",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "Quelle méthode de cuisson consiste à cuire un aliment sans qu'il touche l'eau bouillante, uniquement grâce à la chaleur de la vapeur qui s'en dégage ?",
+    "options": [
+      "Le braisage",
+      "Le rôtissage",
+      "La cuisson à la vapeur",
+      "Le pochage"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est ainsi que l'on cuit la semoule de couscous et de nombreux dim sum.",
+    "explanation": "La cuisson à la vapeur préserve les vitamines, la couleur et la texture des aliments sans ajout de matière grasse.",
+    "source": "Larousse Gastronomique",
+    "language": "fr"
+  },
+  {
+    "id": "GAS028",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "easy",
+    "question": "Quel plat convivial suisse consiste à tremper des morceaux de pain dans un caquelon de fromage fondu au vin blanc ?",
+    "options": [
+      "La raclette",
+      "La tartiflette",
+      "L'aligot",
+      "La fondue au fromage"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le gruyère et le vacherin fribourgeois sont utilisés dans la version « moitié-moitié ».",
+    "explanation": "La fondue suisse au fromage est préparée dans un caquelon frotté à l'ail, dans lequel on fait fondre des fromages alpins avec du vin blanc.",
+    "source": "Patrimoine culinaire suisse",
+    "language": "fr",
+    "countryTag": "CH"
+  },
+  {
+    "id": "GAS029",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel condiment coréen traditionnel à base de chou napa fermenté et pimenté est inscrit au patrimoine immatériel de l'UNESCO ?",
+    "options": [
+      "Le kimchi",
+      "Le miso",
+      "Le natto",
+      "La choucroute"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il accompagne quasiment tous les repas en Corée.",
+    "explanation": "Le kimchi (et la tradition du kimjang, sa préparation collective) est un pilier de la gastronomie coréenne, riche en probiotiques issus de la lacto-fermentation.",
+    "source": "UNESCO — Kimjang (2013)",
+    "language": "fr",
+    "countryTag": "KR"
+  },
+  {
+    "id": "GAS030",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle huile alimentaire précieuse, pressée à partir des amandons d'un arbre endémique du sud-ouest marocain, parfume l'amlou ?",
+    "options": [
+      "L'huile de sésame",
+      "L'huile d'argan",
+      "L'huile de figue de Barbarie",
+      "L'huile de noix"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle est produite notamment dans la région d'Essaouira, Agadir et Taroudant.",
+    "explanation": "L'huile d'argan alimentaire, issue de l'arganier (Argania spinosa) endémique du Maroc, a un goût de noisette grillée et sert à préparer l'amlou avec des amandes et du miel.",
+    "source": "UNESCO — Savoir-faire liés à l'arganier",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS031",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "easy",
+    "question": "Quel mélange d'épices marocain porte un nom arabe signifiant littéralement « la tête de l'épicerie » (le meilleur de la boutique) ?",
+    "options": [
+      "Le garam masala",
+      "Le zaatar",
+      "Le ras el hanout",
+      "Le baharat"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il peut réunir entre 10 et plus de 30 épices différentes.",
+    "explanation": "Le ras el hanout (« رأس الحانوت ») est l'assemblage phare des épiciers marocains, combinant notamment cumin, coriandre, gingembre, cannelle, cardamome et clou de girofle.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr"
+  },
+  {
+    "id": "GAS032",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quel plat emblématique du Pérou est composé de poisson cru mariné dans du jus de citron vert, avec oignon rouge et piment ?",
+    "options": [
+      "L'empanada",
+      "La feijoada",
+      "Le churrasco",
+      "Le ceviche"
+    ],
+    "correctAnswer": 3,
+    "hint": "L'acidité du citron vert « cuit » la chair du poisson à froid.",
+    "explanation": "Le ceviche péruvien, inscrit au patrimoine immatériel de l'UNESCO en 2023, marie poisson frais, jus de citron vert (leche de tigre), oignon rouge, piment ají, maïs et patate douce.",
+    "source": "UNESCO — Ceviche péruvien (2023)",
+    "language": "fr",
+    "countryTag": "PE"
+  },
+  {
+    "id": "GAS033",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Quelle céréale est la matière première du saké japonais et du risotto italien ?",
+    "options": [
+      "Le riz",
+      "L'orge",
+      "Le maïs",
+      "Le seigle"
+    ],
+    "correctAnswer": 0,
+    "hint": "Les variétés utilisées diffèrent, comme l'arborio ou le carnaroli en Italie.",
+    "explanation": "Le riz est cultivé en des milliers de variétés : riz riches en amidon (arborio, carnaroli) pour le risotto crémeux, et variétés spécifiques (yamada nishiki) pour le saké.",
+    "source": "Encyclopédie gastronomique",
+    "language": "fr"
+  },
+  {
+    "id": "GAS034",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "easy",
+    "question": "Quelle pâtisserie marocaine en forme de croissant est fourrée à la pâte d'amande parfumée à la fleur d'oranger et à la cannelle ?",
+    "options": [
+      "La chebakia",
+      "La corne de gazelle (kaab el ghazal)",
+      "La ghriba",
+      "La briouate"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom évoque un élégant animal du désert.",
+    "explanation": "La corne de gazelle (kaab el ghazal) est l'une des pâtisseries les plus raffinées du Maroc, combinant pâte très fine et farce aux amandes et eau de fleur d'oranger.",
+    "source": "Patrimoine pâtissier du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS035",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "easy",
+    "question": "Quel plat belge très populaire associe un mollusque bivalve cuit au vin blanc ou aux aromates avec un accompagnement de pommes de terre frites ?",
+    "options": [
+      "La carbonnade flamande",
+      "Le waterzooi",
+      "Les moules-frites",
+      "Le stoemp"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est un grand classique des brasseries de Bruxelles et du littoral.",
+    "explanation": "Les moules-frites (souvent préparées « marinières » avec échalotes, céleri et beurre) sont considérées comme l'un des plats emblématiques de Belgique.",
+    "source": "Patrimoine culinaire belge",
+    "language": "fr",
+    "countryTag": "BE"
+  },
+  {
+    "id": "GAS036",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Quelle soupe japonaise populaire se compose de nouilles de blé dans un bouillon riche (shoyu, miso ou tonkotsu), garnie de nori, œuf mollet et ciboule ?",
+    "options": [
+      "L'udon",
+      "Le soba",
+      "Le sukiyaki",
+      "Le ramen"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son bouillon mijote parfois plus de dix heures.",
+    "explanation": "Le ramen est un plat japonais très populaire associant nouilles de blé alcalines, bouillon parfumé et garnitures variées (œuf ajitama, algue nori, pousses de bambou).",
+    "source": "Encyclopédie culinaire japonaise",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS037",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "easy",
+    "question": "De quelle ville impériale marocaine la « tangia » (viande longuement mijotée dans une jarre en terre cuite sous la cendre) est-elle la spécialité emblématique ?",
+    "options": [
+      "Marrakech",
+      "Fès",
+      "Tanger",
+      "Agadir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Les artisans la déposaient traditionnellement dans les braises du four du hammam.",
+    "explanation": "La tangia marrakchia est le plat signature de Marrakech : jarret de bœuf ou d'agneau, citron confit, safran, cumin, ail et smen cuits lentement dans les cendres du farnatchi.",
+    "source": "Patrimoine culinaire de Marrakech",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS038",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "easy",
+    "question": "En cuisine française, que désigne la cuisson « au bain-marie » ?",
+    "options": [
+      "Cuire à la braise dans un foyer ouvert",
+      "Chauffer doucement un récipient placé dans un autre contenant de l'eau chaude",
+      "Faire frire dans un grand bain d'huile",
+      "Flamber un dessert à l'alcool"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette technique évite de brûler le chocolat fondu ou les crèmes aux œufs.",
+    "explanation": "Le bain-marie utilise la chaleur indirecte et douce de l'eau chaude pour faire fondre du chocolat ou cuire des préparations délicates (sabayon, flans) sans dépasser 100 °C.",
+    "source": "Larousse Gastronomique",
+    "language": "fr"
+  },
+  {
+    "id": "GAS039",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "easy",
+    "question": "Quelle plante aromatique verte est l'ingrédient principal du pesto alla genovese traditionnel ?",
+    "options": [
+      "Le persil plat",
+      "La menthe poivrée",
+      "Le basilic",
+      "L'estragon"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est broyé avec des pignons de pin, de l'ail, du parmesan et de l'huile d'olive.",
+    "explanation": "Le pesto alla genovese (de Gênes, en Ligurie) est traditionnellement préparé au mortier avec du basilic frais, pignons, ail, huile d'olive, parmesan et pecorino.",
+    "source": "Consorzio del Pesto Genovese",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS040",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on les petites bouchées cantonaises (raviolis, brioches vapeur) servies traditionnellement dans des paniers en bambou avec du thé ?",
+    "options": [
+      "Les tapas",
+      "Les mezze",
+      "Les antipasti",
+      "Les dim sum"
+    ],
+    "correctAnswer": 3,
+    "hint": "L'expression cantonaise signifie littéralement « toucher le cœur ».",
+    "explanation": "Les dim sum sont un ensemble de petites bouchées (har gow, siu mai, char siu bao) servies lors du « yum cha » (boire le thé) dans la tradition cantonaise.",
+    "source": "Patrimoine culinaire cantonais",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GAS041",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle spécialité marocaine sucrée-salée, traditionnellement de Fès, renferme une farce de volaille, d'œufs et d'amandes grillées dans de fines feuilles de ouarka saupoudrées de cannelle et sucre glace ?",
+    "options": [
+      "La pastilla (bastilla)",
+      "La rfissa",
+      "La mrouzia",
+      "La seffa"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa version moderne existe aussi aux fruits de mer.",
+    "explanation": "La pastilla (ou bastilla) est un fleuron de la haute cuisine fassie, associant feuilles de ouarka croustillantes, volaille épicée, amandes grillées, sucre glace et cannelle.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS042",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Quel plat festif marocain, traditionnellement offert aux jeunes mamans, associe des lanières de msemen (trid) arrosées d'un bouillon de poulet fermier aux lentilles et au fenugrec (helba) ?",
+    "options": [
+      "La tangia",
+      "La rfissa",
+      "La mrouzia",
+      "La bissara"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est parfumé au ras el hanout et au safran.",
+    "explanation": "La rfissa est un plat convivial et réconfortant composé de trid (crêpes feuilletées émiettées), poulet, lentilles, oignons, ail, ras el hanout et graines de fenugrec.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS043",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle cinquième saveur fondamentale, identifiée en 1908 par le chimiste japonais Kikunae Ikeda dans le bouillon dashi, signifie « goût savoureux » ?",
+    "options": [
+      "L'acidulé",
+      "L'astringent",
+      "L'umami",
+      "Le piquant"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est naturellement présente dans les algues kombu, le parmesan et la sauce soja.",
+    "explanation": "Découvert en 1908 par Kikunae Ikeda en étudiant le glutamate de l'algue kombu, l'umami est reconnu comme la cinquième saveur de base avec le sucré, le salé, l'acide et l'amer.",
+    "source": "Umami Information Center",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS044",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "À quelle famille botanique appartient la plante qui produit les gousses de vanille ?",
+    "options": [
+      "Les légumineuses",
+      "Les lauracées",
+      "Les rosiers",
+      "Les orchidées"
+    ],
+    "correctAnswer": 3,
+    "hint": "Madagascar est le premier producteur mondial de vanille Bourbon.",
+    "explanation": "Le vanillier (Vanilla planifolia) est une liane de la famille des orchidées — la seule orchidée largement cultivée à des fins alimentaires.",
+    "source": "FAO / Botanique agricole",
+    "language": "fr",
+    "countryTag": "MG"
+  },
+  {
+    "id": "GAS045",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "Quelle réaction chimique non enzymatique, décrite par un chimiste français en 1912, donne leur croûte dorée et leurs arômes grillés au pain et aux viandes saisies ?",
+    "options": [
+      "La réaction de Maillard",
+      "La fermentation alcoolique",
+      "L'émulsification",
+      "La gélatinisation"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle se produit entre les sucres réducteurs et les acides aminés sous l'effet de la chaleur.",
+    "explanation": "Décrite par Louis-Camille Maillard en 1912, la réaction de Maillard associe acides aminés et sucres à haute température pour créer des centaines de composés aromatiques et une coloration brune.",
+    "source": "Science des aliments — Harold McGee",
+    "language": "fr"
+  },
+  {
+    "id": "GAS046",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Quelle pâte française très légère, cuite deux fois (d'abord sur le feu puis au four), sert à réaliser les éclairs, les profiteroles et les religieuses ?",
+    "options": [
+      "La pâte sablée",
+      "La pâte à choux",
+      "La pâte feuilletée",
+      "La pâte brisée"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle gonfle sous l'effet de la vapeur d'eau sans utiliser de levure.",
+    "explanation": "La pâte à choux (eau ou lait, beurre, farine et œufs) est desséchée à la casserole avant cuisson au four, formant une coque creuse idéale à garnir de crème.",
+    "source": "Larousse Gastronomique",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS047",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quel pain traditionnel géorgien en forme de barque est garni de fromage fondu (sulguni), de beurre et d'un jaune d'œuf coulant dans sa variante d'Adjarie ?",
+    "options": [
+      "Le lavash",
+      "Le pide",
+      "Le khatchapouri (adjarouli)",
+      "La focaccia"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il vient d'un pays du Caucase célèbre aussi pour son vin en qvevri.",
+    "explanation": "Le khatchapouri adjarouli est une spécialité emblématique de Géorgie : on mélange le jaune d'œuf et le beurre dans le fromage chaud avant d'y tremper la croûte.",
+    "source": "Patrimoine culinaire de Géorgie",
+    "language": "fr",
+    "countryTag": "GE"
+  },
+  {
+    "id": "GAS048",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle salade marocaine cuite, servie chaude ou froide en entrée, associe des aubergines et des tomates mijotées à l'ail, au cumin et au paprika ?",
+    "options": [
+      "La taktouka",
+      "La chakchouka",
+      "Le taboulé",
+      "Le zaalouk"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle s'accompagne traditionnellement de pain marocain (khobz) pour saucer.",
+    "explanation": "Le zaalouk est un caviar d'aubergines et de tomates parfumé à l'huile d'olive, ail, cumin, paprika et coriandre, incontournable des entrées marocaines.",
+    "source": "Cuisine marocaine traditionnelle",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS049",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "Dans la fabrication du chocolat, que représente le pourcentage (par exemple « 70 % ») indiqué sur une tablette de chocolat noir ?",
+    "options": [
+      "La proportion totale de cacao (pâte de cacao + beurre de cacao)",
+      "Le pourcentage de sucre ajouté",
+      "Le taux de lait concentré",
+      "Le degré de torréfaction des fèves"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le reste (30 % dans cet exemple) est principalement composé de sucre.",
+    "explanation": "Le pourcentage affiché sur un chocolat noir indique la part totale d'ingrédients issus de la fève de cacao (masse de cacao et beurre de cacao).",
+    "source": "Codex Alimentarius — Norme chocolat",
+    "language": "fr"
+  },
+  {
+    "id": "GAS050",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "De quelle ville du sud de la France la bouillabaisse, soupe de poissons de roche accompagnée de rouille et de croûtons, est-elle originaire ?",
+    "options": [
+      "Nice",
+      "Marseille",
+      "Toulouse",
+      "Bordeaux"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle doit son nom au fait que l'on « bout » puis « baisse » le feu.",
+    "explanation": "La bouillabaisse est le plat emblématique de Marseille, préparé avec des poissons de roche méditerranéens (rascasse, grondin, vive), du safran, du fenouil et servi avec de la rouille.",
+    "source": "Charte de la Bouillabaisse marseillaise",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS051",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle spécialité marocaine sucrée-salée, traditionnellement préparée lors de l'Aïd al-Adha, fait confire de l'agneau avec du ras el hanout, du miel, des raisins secs et des amandes ?",
+    "options": [
+      "La pastilla",
+      "La tangia",
+      "La mrouzia",
+      "Le méchoui"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est un tajine festif très parfumé qui se conserve plusieurs jours.",
+    "explanation": "La mrouzia est un plat royal marocain préparé après l'Aïd al-Adha, où le collier ou le gigot d'agneau confit doucement dans un mélange de ras el hanout, miel, beurre rance (smen) et raisins secs.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS052",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quel est le plat national du Brésil, un ragoût mijoté de haricots noirs et de différentes viandes, servi avec du riz et de la farofa ?",
+    "options": [
+      "L'asado",
+      "La moqueca",
+      "Le locro",
+      "La feijoada"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom vient du mot portugais « feijão » (haricot).",
+    "explanation": "La feijoada est le plat emblématique du Brésil, traditionnellement dégusté le samedi avec du riz blanc, du chou vert émincé, des tranches d'orange et de la farofa (farine de manioc grillée).",
+    "source": "Patrimoine culinaire du Brésil",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "GAS053",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Quelle épice est en réalité le bouton floral séché d'un arbre originaire des îles Moluques (Indonésie) ?",
+    "options": [
+      "Le clou de girofle",
+      "La badiane",
+      "Le poivre noir",
+      "La coriandre"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa forme rappelle un petit clou brun foncé très aromatique.",
+    "explanation": "Le clou de girofle est le bouton floral récolté avant éclosion et séché du giroflier (Syzygium aromaticum), originaire des Moluques.",
+    "source": "Botanique des épices — FAO",
+    "language": "fr"
+  },
+  {
+    "id": "GAS054",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "En gastronomie, quel terme français désigne la préparation de tous les ingrédients (pesés, lavés, taillés) avant de commencer la cuisson ?",
+    "options": [
+      "Le déglaçage",
+      "La mise en place",
+      "Le montage",
+      "Le flambage"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'est la règle d'or d'organisation dans toute brigade de cuisine.",
+    "explanation": "La « mise en place » consiste à rassembler, peser, découper et disposer tous les ingrédients et ustensiles avant de lancer le service ou la cuisson.",
+    "source": "Guide culinaire d'Auguste Escoffier",
+    "language": "fr"
+  },
+  {
+    "id": "GAS055",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Quelle pâtisserie marocaine en forme de fleur tressée, parfumée à l'anis, au sésame et à la fleur d'oranger, est frite puis plongée dans le miel pendant le Ramadan ?",
+    "options": [
+      "La ghriba",
+      "Le fekkas",
+      "La chebakia (mkharka)",
+      "Le sellou"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle accompagne presque systématiquement le bol de harira.",
+    "explanation": "La chebakia (ou mkharka) est une pâtisserie tressée à la main, frite, trempée dans le miel parfumé à la fleur d'oranger et parsemée de graines de sésame grillées.",
+    "source": "Patrimoine pâtissier du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS056",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quel pain plat spongieux et légèrement acidulé, préparé à partir de farine de teff fermentée, sert à la fois d'assiette et de couvert dans la cuisine éthiopienne ?",
+    "options": [
+      "Le chapati",
+      "Le pita",
+      "Le kisra",
+      "L'injera"
+    ],
+    "correctAnswer": 3,
+    "hint": "On déchire des morceaux de cette galette pour saisir les ragoûts (wats).",
+    "explanation": "L'injera est une grande crêpe fermentée à base de teff (céréale sans gluten originaire de la Corne de l'Afrique), pilier de la gastronomie éthiopienne et érythréenne.",
+    "source": "Patrimoine culinaire d'Éthiopie",
+    "language": "fr",
+    "countryTag": "ET"
+  },
+  {
+    "id": "GAS057",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "Quel vinaigre italien vieilli en fûts de bois, protégé par une AOP, est produit traditionnellement à Modène et Reggio d'Émilie à partir de moût de raisin cuit ?",
+    "options": [
+      "Le vinaigre balsamique traditionnel",
+      "Le vinaigre de Xérès",
+      "Le vinaigre de cidre",
+      "Le vinaigre de riz noir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son vieillissement peut durer 12 ans, voire plus de 25 ans pour l'« extravecchio ».",
+    "explanation": "L'Aceto Balsamico Tradizionale di Modena DOP est élaboré uniquement à partir de moût de raisin cuit, vieilli lentement dans une batterie de tonneaux de bois différents.",
+    "source": "Consorzio Aceto Balsamico Tradizionale",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS058",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "medium",
+    "question": "Quel plat du sud-ouest de la France (Castelnaudary, Carcassonne, Toulouse) fait mijoter des haricots blancs avec du confit de canard et de la saucisse ?",
+    "options": [
+      "La choucroute garnie",
+      "Le cassoulet",
+      "La potée auvergnate",
+      "La garbure"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il doit son nom à la « cassole », plat en terre cuite dans lequel il gratine.",
+    "explanation": "Le cassoulet est un plat emblématique du Languedoc, cuit lentement dans une cassole en terre cuite jusqu'à former une croûte dorée que l'on enfonce plusieurs fois.",
+    "source": "Académie universelle du cassoulet",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS059",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Comment s'appelle le beurre clarifié fermenté et salé, très aromatique, utilisé comme exhausteur de goût dans le couscous, la harira et la tangia ?",
+    "options": [
+      "Le ghee",
+      "Le lben",
+      "Le smen",
+      "Le jben"
+    ],
+    "correctAnswer": 2,
+    "hint": "Plus il est affiné longtemps, plus son arôme rappelle un fromage puissant.",
+    "explanation": "Le smen est un beurre traditionnel marocain salé et parfumé au thym ou à l'origan, puis maturé en jarre ; une petite touche suffit à sublimer tajines et couscous.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS060",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle sauce mexicaine complexe d'Oaxaca et de Puebla associe piments séchés, épices, graines grillées et une touche de chocolat noir ?",
+    "options": [
+      "La salsa verde",
+      "Le chimichurri",
+      "Le pico de gallo",
+      "Le mole poblano"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle accompagne traditionnellement la volaille lors des grandes fêtes.",
+    "explanation": "Le mole poblano est l'une des sauces les plus élaborées du Mexique, combinant parfois plus de vingt ingrédients dont piments, amandes, sésame, cannelle et chocolat.",
+    "source": "UNESCO — Cuisine mexicaine",
+    "language": "fr",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS061",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "De quelle capitale européenne la Sachertorte, gâteau au chocolat garni d'une fine couche de confiture d'abricot et recouvert d'un glaçage au chocolat noir, est-elle originaire ?",
+    "options": [
+      "Vienne",
+      "Budapest",
+      "Prague",
+      "Zurich"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a été créée en 1832 par Franz Sacher pour le prince de Metternich.",
+    "explanation": "La Sachertorte est le gâteau emblématique de Vienne, créé en 1832 par le jeune apprenti Franz Sacher et encore servi au célèbre Hôtel Sacher.",
+    "source": "Patrimoine culinaire autrichien",
+    "language": "fr",
+    "countryTag": "AT"
+  },
+  {
+    "id": "GAS062",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Quelle épice est obtenue à partir de la membrane rouge (arille) qui entoure la noix de muscade ?",
+    "options": [
+      "La cardamome noire",
+      "Le macis",
+      "Le sumac",
+      "Le fenugrec"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle a un parfum proche de la muscade, mais plus fin et délicat.",
+    "explanation": "Le macis est l'arille charnu rouge vif entourant le noyau de la muscade (Myristica fragrans), séché pour devenir une épice ambrée très recherchée.",
+    "source": "Encyclopédie des épices",
+    "language": "fr"
+  },
+  {
+    "id": "GAS063",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "Que signifie « déglacer » une poêle après y avoir saisi une viande ?",
+    "options": [
+      "La passer sous l'eau froide immédiatement",
+      "Ajouter de la glace pilée dans la sauce",
+      "Verser un liquide (bouillon, vin, eau) pour dissoudre les sucs caramélisés",
+      "Retirer toute la graisse à l'aide d'un papier absorbant"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les sucs dissous forment la base d'une sauce très savoureuse.",
+    "explanation": "Déglacer consiste à verser un liquide dans un récipient chaud afin de décoller et dissoudre les sucs caramélisés au fond pour confectionner un jus ou une sauce.",
+    "source": "Larousse Gastronomique",
+    "language": "fr"
+  },
+  {
+    "id": "GAS064",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Qu'est-ce que le « khlii » dans la gastronomie traditionnelle marocaine ?",
+    "options": [
+      "Un fromage frais de chèvre",
+      "Un sirop de dattes concentré",
+      "Un pain cuit sur des galets",
+      "De la viande séchée et confite dans sa graisse et l'huile d'olive"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est souvent dégusté avec des œufs au plat au petit-déjeuner.",
+    "explanation": "Le khlii est une méthode ancestrale marocaine de conservation de la viande (bœuf ou agneau) marinée aux épices, séchée au soleil puis confite dans l'huile et la graisse.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS065",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle soupe froide d'été originaire d'Andalousie est mixée à base de tomates mûres, concombre, poivron, ail, pain rassis et huile d'olive ?",
+    "options": [
+      "Le gaspacho",
+      "La vichyssoise",
+      "Le tarator",
+      "Le bortsch"
+    ],
+    "correctAnswer": 0,
+    "hint": "On la sert très fraîche dans un bol ou même un verre.",
+    "explanation": "Le gaspacho andalou est une soupe crue rafraîchissante qui met à l'honneur les légumes d'été et l'huile d'olive vierge extra.",
+    "source": "Patrimoine gastronomique d'Andalousie",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS066",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "Quelle célèbre pâtisserie portugaise née au monastère des Hiéronymites à Belém (Lisbonne) est une tartelette feuilletée garnie de crème aux œufs caramélisée ?",
+    "options": [
+      "La tarte Tropézienne",
+      "Le pastel de nata",
+      "Le cannolo sicilien",
+      "La crema catalana"
+    ],
+    "correctAnswer": 1,
+    "hint": "On la saupoudre souvent de cannelle et de sucre glace.",
+    "explanation": "Les pastéis de nata (ou pastéis de Belém) ont été créés par des moines catholiques au XVIIIe siècle à Lisbonne, utilisant les jaunes d'œufs restants après l'amidonnage des habits.",
+    "source": "Patrimoine gastronomique du Portugal",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "GAS067",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "medium",
+    "question": "À partir de quel ingrédient principal la pâte de miso japonaise est-elle fermentée ?",
+    "options": [
+      "Les pois cassés",
+      "Le blé noir",
+      "Les graines de soja",
+      "Les haricots azuki"
+    ],
+    "correctAnswer": 2,
+    "hint": "On utilise un ferment appelé koji (Aspergillus oryzae).",
+    "explanation": "Le miso est une pâte fermentée japonaise à base de soja, de sel et de koji (souvent sur riz ou orge), utilisée dans la soupe miso et de nombreuses marinades.",
+    "source": "Japanese Culinary Academy",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS068",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quel légume-racine donne au bortsch traditionnel d'Europe de l'Est sa couleur rouge rubis caractéristique ?",
+    "options": [
+      "La carotte violette",
+      "Le radis noir",
+      "Le navet",
+      "La betterave"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est souvent servi avec une cuillerée de crème aigre (smetana).",
+    "explanation": "Le bortsch, dont la culture culinaire ukrainienne a été inscrite par l'UNESCO en 2022, tire sa teinte pourpre profonde de la betterave rouge.",
+    "source": "UNESCO — Culture du bortsch (2022)",
+    "language": "fr",
+    "countryTag": "UA"
+  },
+  {
+    "id": "GAS069",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "medium",
+    "question": "Quelle spécialité énergétique marocaine, préparée sans cuisson au four à partir de farine grillée, d'amandes, de sésame, d'anis et de miel, est consommée pendant le Ramadan ?",
+    "options": [
+      "Le sellou (sfouf / zammita)",
+      "La ghriba bahla",
+      "Le fekkas",
+      "La briouate aux amandes"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle se présente sous forme d'une poudre ou pâte sablée riche et parfumée.",
+    "explanation": "Le sellou (appelé aussi sfouf ou zammita selon les régions) est un mélange nutritif de farine dorée, amandes, sésame, anis, fenouil, cannelle, beurre et miel.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS070",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "medium",
+    "question": "En cuisine, qu'est-ce qu'une « émulsion », comme la mayonnaise ou la vinaigrette ?",
+    "options": [
+      "La cuisson lente d'un bouillon clarifié",
+      "Le mélange stable ou semi-stable de deux liquides non miscibles comme l'huile et l'eau",
+      "La réduction d'un jus jusqu'à consistance sirupeuse",
+      "La congélation rapide d'un sorbet"
+    ],
+    "correctAnswer": 1,
+    "hint": "Dans la mayonnaise, le jaune d'œuf sert d'agent émulsifiant grâce à sa lécithine.",
+    "explanation": "Une émulsion disperse de fines gouttelettes d'huile dans une phase aqueuse (vinaigre, citron) ; la lécithine du jaune d'œuf stabilise durablement la mayonnaise.",
+    "source": "Science culinaire — Hervé This",
+    "language": "fr"
+  },
+  {
+    "id": "GAS071",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "medium",
+    "question": "Quel jambon cru italien affiné au sel marin et à l'air sec des collines d'Émilie-Romagne est protégé par une AOP mondiale ?",
+    "options": [
+      "La bresaola",
+      "La mortadelle",
+      "Le prosciutto di Parma",
+      "Le speck"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il porte le nom d'une ville célèbre aussi pour son fromage Parmigiano Reggiano.",
+    "explanation": "Le Prosciutto di Parma DOP est élaboré uniquement avec des cuisses de porc italien et du sel marin, affinées au minimum 12 à 14 mois dans la province de Parme.",
+    "source": "Consorzio del Prosciutto di Parma",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS072",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "medium",
+    "question": "Quelle baie séchée au goût citronné et acidulé, réduite en poudre rouge pourpre, est incontournable dans la cuisine levantine (notamment le fattoush et le zaatar) ?",
+    "options": [
+      "Le paprika fumé",
+      "Le poivre rose",
+      "L'annatto (roucou)",
+      "Le sumac"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il apporte une acidité fruitée sans ajouter de liquide.",
+    "explanation": "Le sumac (Rhus coriaria) est une épice phare du Levant et de Turquie, utilisée pour sa couleur rubis et sa fraîcheur acidulée rappelant le citron.",
+    "source": "Encyclopédie des épices du Moyen-Orient",
+    "language": "fr"
+  },
+  {
+    "id": "GAS073",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "medium",
+    "question": "Quelle célèbre tarte française aux pommes caramélisées est cuite à l'envers (la pâte sur les fruits) avant d'être retournée au démoulage ?",
+    "options": [
+      "La tarte Tatin",
+      "La tarte Bourdaloue",
+      "La tarte Normande",
+      "La galette des rois"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle doit son nom à deux sœurs hôtelières de Sologne.",
+    "explanation": "La tarte Tatin, popularisée par les sœurs Stéphanie et Caroline Tatin à Lamotte-Beuvron à la fin du XIXe siècle, cuit les pommes au beurre et au sucre sous la pâte.",
+    "source": "Confrérie des Lichonneux de Tarte Tatin",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS074",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "medium",
+    "question": "Quel condiment marocain, préparé en laissant macérer des citrons entiers incisés dans du gros sel et leur propre jus, est indispensable au tajine de poulet aux olives ?",
+    "options": [
+      "Le citron confit au sucre",
+      "Le citron confit au sel (l'hamd mrakad)",
+      "Le yuzu kosho",
+      "L'achar de mangue"
+    ],
+    "correctAnswer": 1,
+    "hint": "On utilise surtout l'écorce parfumée, devenue tendre après plusieurs semaines.",
+    "explanation": "Le citron confit au sel (l'hamd mrakad) est un pilier de la cuisine marocaine ; sa fermentation lactique adoucit l'acidité et concentre les huiles essentielles de l'écorce.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS075",
+    "category": "gastronomy",
+    "subcategory": "traditional_dishes",
+    "difficulty": "medium",
+    "question": "Quelle spécialité turque consiste en de fines tranches de viande marinée empilées sur une broche verticale qui tourne devant un foyer ?",
+    "options": [
+      "Le şiş kebab",
+      "L'iskender",
+      "Le döner kebab",
+      "Le köfte"
+    ],
+    "correctAnswer": 2,
+    "hint": "Le mot turc « döner » signifie littéralement « qui tourne ».",
+    "explanation": "Le döner kebab (né dans l'Empire ottoman au XIXe siècle, notamment à Bursa) est l'ancêtre direct du shawarma levantin et du gyros grec.",
+    "source": "Histoire culinaire ottomane",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "GAS076",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "Dans la classification codifiée par Auguste Escoffier au début du XXe siècle, quelles sont les cinq « sauces mères » de la cuisine classique française ?",
+    "options": [
+      "Béchamel, velouté, espagnole, hollandaise et tomate",
+      "Mayonnaise, béarnaise, pesto, rouille et bordelaise",
+      "Béchamel, mornay, gribiche, ravigote et tartare",
+      "Velouté, allemande, suprême, choron et aïoli"
+    ],
+    "correctAnswer": 0,
+    "hint": "Quatre d'entre elles reposent sur un roux (ou liaison), et la hollandaise sur une émulsion au beurre.",
+    "explanation": "Dans Le Guide culinaire (1903), Auguste Escoffier a codifié cinq sauces mères : béchamel, velouté, espagnole, sauce tomate et hollandaise, d'où dérivent des dizaines de sauces classiques.",
+    "source": "Auguste Escoffier — Le Guide culinaire (1903)",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS077",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Sur quelle échelle, inventée par un pharmacien américain en 1912, mesure-t-on la force piquante (teneur en capsaïcine) des piments ?",
+    "options": [
+      "L'échelle de Brix",
+      "L'échelle de Scoville",
+      "L'échelle de Mohs",
+      "L'échelle de Baumé"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le poivron doux y est noté 0, tandis que le piment habanero dépasse 100 000 unités.",
+    "explanation": "Wilbur Scoville a conçu en 1912 l'échelle de Scoville (SHU) pour mesurer la concentration en capsaïcine, molécule responsable de la sensation de brûlure des piments.",
+    "source": "Journal of the American Pharmaceutical Association (1912)",
+    "language": "fr",
+    "countryTag": "MX"
+  },
+  {
+    "id": "GAS078",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Quels deux ingrédients constituent la base du bouillon japonais traditionnel « ichiban dashi » ?",
+    "options": [
+      "Sauce soja et saké",
+      "Pâte miso et tofu",
+      "Algue kombu et bonite séchée (katsuobushi)",
+      "Gingembre et huile de sésame"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il fournit la base d'umami à la soupe miso et à de nombreux plats japonais.",
+    "explanation": "L'ichiban dashi (« premier bouillon ») est infusé brièvement avec de l'algue kombu (riche en glutamate) et des copeaux de bonite séchée katsuobushi (riches en inosinate).",
+    "source": "Japanese Culinary Academy",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS079",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Qu'est-ce que la « ouarka » (ou warka), indispensable à la pastilla et aux briouates marocaines ?",
+    "options": [
+      "Une épice rare de l'Atlas",
+      "Une marinade au citron confit",
+      "Une farine de pois chiches grillés",
+      "Une feuille de pâte extrêmement fine cuite sur une plaque chaude par tamponnage"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa fabrication artisanale demande un geste rapide de la main sur un plateau en cuivre chauffé.",
+    "explanation": "La ouarka (littéralement « feuille » en arabe) est une feuille de pâte translucide préparée en tamponnant une boule de pâte élastique sur une plaque chaude.",
+    "source": "Patrimoine artisanal et culinaire du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS080",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "En quelle année le « repas gastronomique des Français » a-t-il été inscrit sur la liste du patrimoine culturel immatériel de l'humanité par l'UNESCO ?",
+    "options": [
+      "2010",
+      "2005",
+      "2015",
+      "2018"
+    ],
+    "correctAnswer": 0,
+    "hint": "La cuisine traditionnelle mexicaine a également été inscrite cette même année.",
+    "explanation": "Le 16 novembre 2010, l'UNESCO a inscrit le repas gastronomique des Français au patrimoine culturel immatériel, en même temps que la cuisine traditionnelle mexicaine.",
+    "source": "UNESCO — Patrimoine immatériel 2010",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS081",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "Dans la découpe classique des légumes en cuisine française, quelles sont approximativement les dimensions d'une « brunoise » ?",
+    "options": [
+      "Des bâtonnets de 5 cm de long",
+      "De tout petits dés réguliers d'environ 1 à 2 mm de côté",
+      "De fines rondelles de 5 mm d'épaisseur",
+      "Des cubes grossiers de 2 cm de côté"
+    ],
+    "correctAnswer": 1,
+    "hint": "On l'obtient en coupant d'abord les légumes en julienne, puis en petits dés.",
+    "explanation": "La brunoise est l'une des tailles les plus fines en cuisine classique : des dés minuscules de 1 à 2 mm utilisés pour les garnitures délicates et les consommés.",
+    "source": "École de cuisine française — Tailles classiques",
+    "language": "fr"
+  },
+  {
+    "id": "GAS082",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "hard",
+    "question": "Quelle différence fondamentale distingue la meringue italienne de la meringue française ?",
+    "options": [
+      "Elle ne contient pas de blanc d'œuf",
+      "Elle est cuite au four à 250 °C",
+      "On verse un sirop de sucre cuit (environ 118 °C) sur les blancs montés",
+      "Elle utilise uniquement de la cassonade"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est très stable et utilisée pour les macarons, mousses et tartes au citron meringuées.",
+    "explanation": "Contrairement à la meringue française (sucre serré à froid dans les blancs), la meringue italienne incorpore un sirop de sucre bouillant à 118–121 °C qui cuit et stabilise les blancs.",
+    "source": "Institut national de la boulangerie-pâtisserie",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS083",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "En Inde, quel terme désigne le beurre clarifié longuement mijoté jusqu'à caramélisation légère des résidus de lait, lui donnant un arôme de noisette ?",
+    "options": [
+      "Le paneer",
+      "Le raita",
+      "Le lassi",
+      "Le ghee"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son point de fumée élevé (environ 250 °C) le rend idéal pour la cuisson à feu vif.",
+    "explanation": "Le ghee est un beurre clarifié traditionnel indien dont l'eau est évaporée et les protéines lactées légèrement dorées puis filtrées, assurant longue conservation et goût de noisette.",
+    "source": "Encyclopédie culinaire indienne",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "GAS084",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Quelle truffe noire très prisée, récoltée en hiver notamment dans le Périgord et le Vaucluse, porte le nom scientifique Tuber melanosporum ?",
+    "options": [
+      "La truffe noire du Périgord",
+      "La truffe blanche d'Alba",
+      "La truffe d'été (Tuber aestivum)",
+      "La morille noire"
+    ],
+    "correctAnswer": 0,
+    "hint": "La truffe blanche d'Alba correspond, elle, à Tuber magnatum.",
+    "explanation": "Tuber melanosporum est la célèbre truffe noire du Périgord, champignon souterrain mycorhizien récolté entre novembre et mars au pied des chênes truffiers.",
+    "source": "Fédération française des trufficulteurs",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS085",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Quelle spécialité marocaine de fête, souvent servie en fin de repas ou entre deux plats, est une pyramide de vermicelles (ou de couscous) cuits à la vapeur et garnis de sucre glace, cannelle et amandes grillées ?",
+    "options": [
+      "La rfissa",
+      "La seffa",
+      "La mrouzia",
+      "La bissara"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa version « medfouna » cache une volaille épicée au cœur de la pyramide.",
+    "explanation": "La seffa est un grand classique des réceptions marocaines, préparée avec des vermicelles (chaariya) ou du couscous fin cuit plusieurs fois à la vapeur, beurré et décoré de cannelle, sucre glace et amandes.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS086",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "En quelle année le Guide Michelin a-t-il attribué ses premières étoiles (une seule étoile à l'époque) à des restaurants ?",
+    "options": [
+      "1900",
+      "1914",
+      "1926",
+      "1936"
+    ],
+    "correctAnswer": 2,
+    "hint": "La hiérarchie à une, deux et trois étoiles a ensuite été instaurée entre 1931 et 1933.",
+    "explanation": "Créé en 1900 pour les automobilistes, le Guide Michelin a introduit sa première étoile gastronomique en 1926, avant d'étendre le système à 1, 2 et 3 étoiles en 1931–1933.",
+    "source": "Guide Michelin — Histoire",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS087",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Quelle épice asiatique, bien qu'appelée « poivre », appartient en réalité à la famille des agrumes (Rutacées) et provoque une sensation d'engourdissement pétillant sur la langue ?",
+    "options": [
+      "Le poivre de Kampot",
+      "Le poivre long",
+      "Le poivre de Tasmanie",
+      "Le poivre du Sichuan (Zanthoxylum)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cette sensation caractéristique s'appelle « má » (麻) en chinois.",
+    "explanation": "Le poivre du Sichuan provient de l'enveloppe des baies d'arbres du genre Zanthoxylum (famille des agrumes) ; sa molécule, le sanshool, produit un picotement engourdissant unique.",
+    "source": "Botanique culinaire — Harold McGee",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "GAS088",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "Dans la cuisson sous vide à basse température, quel est le principal avantage technique de sceller l'aliment dans un sac hermétique plongé dans un bain d'eau thermostaté ?",
+    "options": [
+      "Un contrôle précis au degré près garantissant une cuisson uniforme sans dessèchement",
+      "Une croûte grillée immédiate sans poêle",
+      "Une réduction du temps de cuisson à quelques secondes",
+      "L'élimination totale du besoin d'assaisonnement"
+    ],
+    "correctAnswer": 0,
+    "hint": "Un thermoplongeur maintient l'eau à la température exacte souhaitée à cœur.",
+    "explanation": "Développée en France dans les années 1970 (notamment par Georges Pralus), la cuisson sous vide maintient l'aliment à sa température cible exacte, préservant jus et tendreté.",
+    "source": "Cuisine moderne — Bruno Goussault / Georges Pralus",
+    "language": "fr"
+  },
+  {
+    "id": "GAS089",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "Quel chef catalan est célèbre pour avoir dirigé le restaurant avant-gardiste elBulli (fermé en 2011) et popularisé la cuisine moléculaire avec les mousses au siphon et la sphérification ?",
+    "options": [
+      "Martín Berasategui",
+      "Ferran Adrià",
+      "Joan Roca",
+      "José Andrés"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son restaurant se trouvait à Roses, sur la Costa Brava.",
+    "explanation": "Ferran Adrià a révolutionné la haute gastronomie mondiale à elBulli (3 étoiles Michelin), introduisant des techniques comme la sphérification et les écumes (espumas).",
+    "source": "elBullifoundation",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "GAS090",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Quel fromage italien à pâte dure et granuleuse, affiné au moins 12 mois, est produit exclusivement dans une zone délimitée autour de Parme, Reggio d'Émilie, Modène, Bologne et Mantoue ?",
+    "options": [
+      "Le Grana Padano",
+      "Le Pecorino Romano",
+      "Le Parmigiano Reggiano",
+      "L'Asiago"
+    ],
+    "correctAnswer": 2,
+    "hint": "On l'appelle le « roi des fromages » et sa croûte porte son nom gravé en pointillés.",
+    "explanation": "Le Parmigiano Reggiano DOP est fabriqué au lait cru de vache sans additifs dans cinq provinces d'Émilie-Romagne et de Lombardie, avec un affinage minimum de 12 mois.",
+    "source": "Consorzio del Formaggio Parmigiano Reggiano",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS091",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Quel dessert ou pain traditionnel du sud marocain (notamment du Tafilalet) est une galette farcie de viande hachée épicée, d'oignons, d'amandes et d'herbes, cuite au four en terre ?",
+    "options": [
+      "La harcha",
+      "La krachel",
+      "La rghaif",
+      "La medfouna (pizza berbère)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom signifie littéralement « enfouie » ou « enterrée » en arabe.",
+    "explanation": "La medfouna (souvent surnommée « pizza berbère ») est la spécialité emblématique de Rissani et du Tafilalet, garnie d'une farce généreuse enfermée entre deux abaisses de pâte.",
+    "source": "Patrimoine culinaire du Tafilalet",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS092",
+    "category": "gastronomy",
+    "subcategory": "pastry",
+    "difficulty": "hard",
+    "question": "Quel célèbre pâtissier français du début du XIXe siècle, surnommé le « roi des chefs et le chef des rois », est considéré comme le père des pièces montées et du vol-au-vent ?",
+    "options": [
+      "Marie-Antoine Carême",
+      "Pierre Hermé",
+      "Gaston Lenôtre",
+      "François Vatel"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a travaillé pour Talleyrand, le tsar Alexandre Ier et le futur roi George IV.",
+    "explanation": "Marie-Antoine Carême (1784–1833) a codifié la haute cuisine et la pâtisserie architecturale française, popularisant la toque blanche et les spectaculaires pièces montées.",
+    "source": "Histoire de la gastronomie française",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS093",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "Quel pain allemand dense, noir et légèrement sucré de Westphalie, à base de farine de seigle complète, est cuit à la vapeur très lentement pendant 16 à 24 heures ?",
+    "options": [
+      "Le bretzel",
+      "Le pumpernickel",
+      "Le stollen",
+      "Le kugelhopf"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa couleur sombre provient de la réaction de Maillard prolongée, sans colorant.",
+    "explanation": "Le Pumpernickel westphalien (IGP) doit sa teinte brun-noir et son goût doux-malté à une cuisson très longue à basse température dans des moules fermés.",
+    "source": "Commission européenne — IGP Westfälischer Pumpernickel",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "GAS094",
+    "category": "gastronomy",
+    "subcategory": "spices",
+    "difficulty": "hard",
+    "question": "Quel pays d'Amérique centrale est devenu, devant l'Inde, le premier producteur et exportateur mondial de cardamome verte ?",
+    "options": [
+      "Le Costa Rica",
+      "Le Honduras",
+      "Le Guatemala",
+      "Le Mexique"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette épice y a été introduite au début du XXe siècle par un planteur allemand.",
+    "explanation": "Introduit au début du XXe siècle dans les hauts plateaux d'Alta Verapaz, le Guatemala est aujourd'hui le premier producteur mondial de cardamome verte.",
+    "source": "FAOSTAT — Production de cardamome",
+    "language": "fr",
+    "countryTag": "GT"
+  },
+  {
+    "id": "GAS095",
+    "category": "gastronomy",
+    "subcategory": "techniques",
+    "difficulty": "hard",
+    "question": "Dans la préparation du chocolat de couverture, à quoi sert l'opération appelée « tempérage » ?",
+    "options": [
+      "À augmenter la teneur en eau du chocolat",
+      "À éliminer complètement le beurre de cacao",
+      "À caraméliser le sucre à 180 °C",
+      "À cristalliser le beurre de cacao sous forme stable pour obtenir brillance et cassant net"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle suit une courbe précise de températures (fonte, refroidissement, puis légère remontée).",
+    "explanation": "Le tempérage guide la cristallisation du beurre de cacao vers la forme polymorphe V (bêta), conférant au chocolat son aspect brillant, son « snap » net et évitant le blanchiment gras.",
+    "source": "Science de la chocolaterie",
+    "language": "fr"
+  },
+  {
+    "id": "GAS096",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "Quel plat de poisson japonais hautement réglementé est préparé à partir d'un poisson-globe contenant une neurotoxine mortelle, la tétrodotoxine ?",
+    "options": [
+      "Le fugu",
+      "L'unagi",
+      "Le sashimi de thon rouge",
+      "Le tataki de bonite"
+    ],
+    "correctAnswer": 0,
+    "hint": "Au Japon, seuls les chefs titulaires d'une licence spécifique ont le droit de le préparer.",
+    "explanation": "Le fugu (poisson-globe) renferme de la tétrodotoxine dans certains organes (foie, ovaires) ; sa préparation au Japon exige une formation et une licence d'État strictes.",
+    "source": "Ministère japonais de la Santé",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "GAS097",
+    "category": "gastronomy",
+    "subcategory": "ingredients",
+    "difficulty": "hard",
+    "question": "Quel cépage noir unique est légalement autorisé pour produire les grands vins rouges de Bourgogne (hors Beaujolais) ?",
+    "options": [
+      "Le cabernet sauvignon",
+      "Le pinot noir",
+      "La syrah",
+      "Le merlot"
+    ],
+    "correctAnswer": 1,
+    "hint": "Pour les grands vins blancs de Bourgogne, le cépage roi est le chardonnay.",
+    "explanation": "Les vins rouges d'appellation Bourgogne (Gevrey-Chambertin, Vosne-Romanée, Pommard...) sont élaborés à partir du pinot noir.",
+    "source": "Bureau interprofessionnel des vins de Bourgogne (BIVB)",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "GAS098",
+    "category": "gastronomy",
+    "subcategory": "moroccan_cuisine",
+    "difficulty": "hard",
+    "question": "Quelle ancienne variété de blé ou d'orge grillé et moulu est à la base du « belboula », couscous rustique apprécié dans les campagnes marocaines avec du lait fermenté (lben) ?",
+    "options": [
+      "Le blé tendre raffiné",
+      "Le maïs doux",
+      "L'orge concassée",
+      "Le sarrasin"
+    ],
+    "correctAnswer": 2,
+    "hint": "On l'appelle « saikouk » lorsqu'on sert cette semoule d'orge froide avec du lben.",
+    "explanation": "La belboula est une semoule d'orge concassée très digeste et riche en fibres, préparée en couscous (notamment le saikouk au lben) ou en soupe chaude au thym.",
+    "source": "Patrimoine gastronomique du Maroc",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "GAS099",
+    "category": "gastronomy",
+    "subcategory": "regional_specialties",
+    "difficulty": "hard",
+    "question": "Dans la cuisine romaine traditionnelle, quels sont les quatre ingrédients clés de la véritable sauce des pâtes « alla carbonara » (hors pâtes et sel) ?",
+    "options": [
+      "Crème fraîche, lardons fumés, oignon et emmental",
+      "Beurre, ail, persil et mozzarella",
+      "Sauce tomate, pancetta, basilic et ricotta",
+      "Guanciale, œufs, pecorino romano et poivre noir"
+    ],
+    "correctAnswer": 3,
+    "hint": "La recette romaine authentique n'utilise jamais de crème fraîche.",
+    "explanation": "La carbonara romaine traditionnelle associe exclusivement du guanciale (joue de porc affinée), des œufs (surtout les jaunes), du pecorino romano et du poivre noir fraîchement moulu.",
+    "source": "Accademia Italiana della Cucina",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "GAS100",
+    "category": "gastronomy",
+    "subcategory": "world_cuisine",
+    "difficulty": "hard",
+    "question": "Comment s'appelle la haute cuisine traditionnelle japonaise composée de multiples petits plats saisonniers servis dans un ordre rituel précis, née à Kyoto ?",
+    "options": [
+      "Le kaiseki",
+      "Le teppanyaki",
+      "L'izakaya",
+      "Le bentō"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle est historiquement liée à la cérémonie du thé (chanoyu).",
+    "explanation": "Le kaiseki-ryōri est le sommet de la gastronomie traditionnelle japonaise, célébrant les produits de saison, l'équilibre des saveurs et l'esthétique des dressages à Kyoto.",
+    "source": "UNESCO — Washoku (Cuisine japonaise, 2013)",
+    "language": "fr",
+    "countryTag": "JP"
+  }
+]

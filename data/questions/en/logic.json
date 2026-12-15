@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "LOG001",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number completes the sequence: 2, 4, 6, 8, 10, ...?",
+    "options": [
+      "12",
+      "11",
+      "14",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "hint": "The same even number is added at each step.",
+    "explanation": "This is an arithmetic sequence with a common difference of +2: 10 + 2 = 12.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG002",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 17 + 28?",
+    "options": [
+      "43",
+      "45",
+      "47",
+      "55"
+    ],
+    "correctAnswer": 1,
+    "hint": "Add 17 + 20 first, then add 8.",
+    "explanation": "17 + 20 = 37, and 37 + 8 = 45.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG003",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "What gets wetter the more it dries?",
+    "options": [
+      "A dry sponge",
+      "The sun",
+      "A towel",
+      "Sand"
+    ],
+    "correctAnswer": 2,
+    "hint": "You use it right after taking a shower.",
+    "explanation": "A towel absorbs water as it dries a person or surface, so it gets wetter while drying.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG004",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "All cats are mammals. Mia is a cat. What can be concluded with certainty?",
+    "options": [
+      "All mammals are cats",
+      "Mia is a bird",
+      "No mammals are cats",
+      "Mia is a mammal"
+    ],
+    "correctAnswer": 3,
+    "hint": "If A belongs to B and all B are C, then A belongs to C.",
+    "explanation": "By deductive syllogism, since every cat is a mammal and Mia is a cat, Mia must be a mammal.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG005",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number comes next in the sequence: 3, 6, 12, 24, ...?",
+    "options": [
+      "48",
+      "36",
+      "42",
+      "54"
+    ],
+    "correctAnswer": 0,
+    "hint": "Each term is double the previous one.",
+    "explanation": "This is a geometric sequence with ratio 2: 24 × 2 = 48.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG006",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "One notebook costs 3 dollars. How much do 5 identical notebooks cost?",
+    "options": [
+      "8 dollars",
+      "15 dollars",
+      "12 dollars",
+      "18 dollars"
+    ],
+    "correctAnswer": 1,
+    "hint": "Multiply the unit price by the number of notebooks.",
+    "explanation": "5 × 3 = 15 dollars.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG007",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "How many faces does a cube have?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "hint": "Think of a standard six-sided die.",
+    "explanation": "A cube has 6 square faces (numbered 1 to 6 on a standard die), 8 vertices, and 12 edges.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG008",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "Which one is the odd one out: Apple, Banana, Carrot, Orange?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Orange",
+      "Carrot"
+    ],
+    "correctAnswer": 3,
+    "hint": "Three of these are fruits.",
+    "explanation": "Apple, banana, and orange are fruits, whereas a carrot is a root vegetable.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG009",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 9 × 8?",
+    "options": [
+      "72",
+      "64",
+      "81",
+      "68"
+    ],
+    "correctAnswer": 0,
+    "hint": "Compute 10 × 8 and subtract 8.",
+    "explanation": "10 × 8 = 80, and 80 − 8 = 72.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG010",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "In a race, you overtake the person in 2nd place. What position are you in now?",
+    "options": [
+      "1st place",
+      "2nd place",
+      "3rd place",
+      "4th place"
+    ],
+    "correctAnswer": 1,
+    "hint": "You take the exact position of the runner you just passed.",
+    "explanation": "By passing the runner in 2nd place, you move into 2nd place while the 1st-place runner remains ahead.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG011",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number completes the sequence: 5, 10, 15, 20, 25, ...?",
+    "options": [
+      "28",
+      "35",
+      "30",
+      "40"
+    ],
+    "correctAnswer": 2,
+    "hint": "These are consecutive multiples of 5.",
+    "explanation": "Adding 5 at each step gives 25 + 5 = 30.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG012",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 100 − 37?",
+    "options": [
+      "67",
+      "73",
+      "53",
+      "63"
+    ],
+    "correctAnswer": 3,
+    "hint": "Subtract 30 from 100, then subtract 7.",
+    "explanation": "100 − 30 = 70, and 70 − 7 = 63.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG013",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "What is half of 84?",
+    "options": [
+      "42",
+      "44",
+      "38",
+      "48"
+    ],
+    "correctAnswer": 0,
+    "hint": "Divide 80 by 2 and 4 by 2, then add the results.",
+    "explanation": "84 ÷ 2 = (80 ÷ 2) + (4 ÷ 2) = 40 + 2 = 42.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG014",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "Ali is taller than Sara. Sara is taller than Omar. Who is the tallest of the three?",
+    "options": [
+      "Sara",
+      "Ali",
+      "Omar",
+      "Cannot be determined"
+    ],
+    "correctAnswer": 1,
+    "hint": "Order them from tallest to shortest: Ali > Sara > Omar.",
+    "explanation": "By transitivity, Ali > Sara > Omar, so Ali is definitely the tallest.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG015",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "What is the sum of the three interior angles of a triangle in Euclidean geometry?",
+    "options": [
+      "90°",
+      "270°",
+      "180°",
+      "360°"
+    ],
+    "correctAnswer": 2,
+    "hint": "It equals a straight angle.",
+    "explanation": "In Euclidean geometry, the interior angles of any triangle always sum to exactly 180°.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG016",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number completes the sequence: 1, 4, 9, 16, 25, ...?",
+    "options": [
+      "30",
+      "32",
+      "49",
+      "36"
+    ],
+    "correctAnswer": 3,
+    "hint": "These are the squares of consecutive positive integers: 1², 2², 3²...",
+    "explanation": "The terms are 1², 2², 3², 4², 5², so the next term is 6² = 36.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG017",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "What has hands and a face, yet cannot hold anything or smile?",
+    "options": [
+      "A clock",
+      "A statue",
+      "A mirror",
+      "A glove"
+    ],
+    "correctAnswer": 0,
+    "hint": "It tells you the hours and minutes.",
+    "explanation": "A clock has a face (dial) and hands (hour and minute hands) to show the time.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG018",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "How many distinct letters (without counting repeats) are in the word 'RADAR'?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "hint": "List each unique letter only once: R, A, D.",
+    "explanation": "The word 'RADAR' has 5 letters in total, but only 3 distinct letters: R, A, and D.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG019",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 144 ÷ 12?",
+    "options": [
+      "11",
+      "14",
+      "12",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "hint": "Which number multiplied by itself equals 144?",
+    "explanation": "12 × 12 = 144, so 144 ÷ 12 = 12.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG020",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "What is the perimeter of a square with a side length of 7 cm?",
+    "options": [
+      "14 cm",
+      "49 cm",
+      "21 cm",
+      "28 cm"
+    ],
+    "correctAnswer": 3,
+    "hint": "A square has 4 equal sides.",
+    "explanation": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG021",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number completes the decreasing sequence: 100, 90, 80, 70, ...?",
+    "options": [
+      "60",
+      "65",
+      "50",
+      "55"
+    ],
+    "correctAnswer": 0,
+    "hint": "Subtract 10 at each step.",
+    "explanation": "This arithmetic sequence decreases by 10 each step: 70 − 10 = 60.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG022",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "How many months in a year have at least 28 days?",
+    "options": [
+      "1",
+      "12",
+      "6",
+      "11"
+    ],
+    "correctAnswer": 1,
+    "hint": "Read carefully: 'at least 28 days'.",
+    "explanation": "Every one of the 12 months has 28, 29, 30, or 31 days, so all 12 months have at least 28 days.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG023",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "'If it rains, the ground is wet.' Today it is raining. What can we deduce?",
+    "options": [
+      "It is not raining",
+      "The ground is dry",
+      "The ground is wet",
+      "It is snowing"
+    ],
+    "correctAnswer": 2,
+    "hint": "Apply 'If P then Q' directly given that P is true.",
+    "explanation": "By modus ponens (P ⇒ Q and P is true), Q must be true: the ground is wet.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG024",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 25 × 4?",
+    "options": [
+      "80",
+      "120",
+      "90",
+      "100"
+    ],
+    "correctAnswer": 3,
+    "hint": "Double 25 to get 50, then double again.",
+    "explanation": "25 × 2 = 50, and 50 × 2 = 100.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG025",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "Which is heavier: 1 kg of feathers or 1 kg of iron?",
+    "options": [
+      "They weigh exactly the same",
+      "1 kg of iron",
+      "1 kg of feathers",
+      "It depends on temperature"
+    ],
+    "correctAnswer": 0,
+    "hint": "Check the stated mass of both.",
+    "explanation": "Both have the exact same mass of 1 kilogram; only their volume differs.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG026",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number comes next in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, ...?",
+    "options": [
+      "11",
+      "13",
+      "12",
+      "15"
+    ],
+    "correctAnswer": 1,
+    "hint": "Each term is the sum of the two preceding terms.",
+    "explanation": "In the Fibonacci sequence, each term equals the sum of the previous two: 5 + 8 = 13.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG027",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "How many right angles does a rectangle have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "hint": "Every corner of a rectangle measures 90°.",
+    "explanation": "By definition, a rectangle is a quadrilateral with 4 right angles (90° each).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG028",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "Which letter completes the alphabetical sequence: A, C, E, G, ...?",
+    "options": [
+      "H",
+      "J",
+      "K",
+      "I"
+    ],
+    "correctAnswer": 3,
+    "hint": "Skip one letter each time in the alphabet.",
+    "explanation": "Moving forward by 2 letters each step: A → C → E → G → I.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG029",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "How many minutes are in 3 hours and 20 minutes?",
+    "options": [
+      "200 minutes",
+      "180 minutes",
+      "220 minutes",
+      "160 minutes"
+    ],
+    "correctAnswer": 0,
+    "hint": "One hour equals 60 minutes.",
+    "explanation": "3 × 60 = 180 minutes, plus 20 minutes equals 200 minutes.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG030",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "Three friends (Lina, Karim, Nadia) each choose a different drink: tea, coffee, or juice. Lina drinks neither tea nor coffee. What does Lina drink?",
+    "options": [
+      "Tea",
+      "Juice",
+      "Coffee",
+      "Cannot be determined"
+    ],
+    "correctAnswer": 1,
+    "hint": "Eliminate the two drinks Lina does not have.",
+    "explanation": "Out of tea, coffee, and juice, eliminating tea and coffee leaves only juice for Lina.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG031",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "easy",
+    "question": "What is 15% of 200?",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "45"
+    ],
+    "correctAnswer": 2,
+    "hint": "15% of 100 is 15; double it for 200.",
+    "explanation": "15% of 200 = (15 / 100) × 200 = 30.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG032",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "What is always in front of you but can never be seen?",
+    "options": [
+      "A mirror",
+      "Your shadow",
+      "The horizon",
+      "The future"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is a concept related to time that has not happened yet.",
+    "explanation": "The future is always ahead of us in time, yet it cannot be seen.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG033",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "question": "What number completes the sequence: 2, 5, 8, 11, 14, ...?",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "hint": "Find the constant difference between consecutive terms.",
+    "explanation": "Each term increases by 3, so 14 + 3 = 17.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG034",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",
+    "options": [
+      "100 minutes",
+      "5 minutes",
+      "20 minutes",
+      "1 minute"
+    ],
+    "correctAnswer": 1,
+    "hint": "How long does ONE machine take to make ONE widget?",
+    "explanation": "Each machine makes 1 widget in 5 minutes. Running in parallel, 100 machines make 100 widgets in 5 minutes.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG035",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "easy",
+    "question": "How many times does the digit 9 appear when writing all integers from 1 to 20?",
+    "options": [
+      "1 time",
+      "3 times",
+      "2 times",
+      "4 times"
+    ],
+    "correctAnswer": 2,
+    "hint": "List the integers between 1 and 20 that contain the digit 9.",
+    "explanation": "Only 9 and 19 contain the digit 9 between 1 and 20, so it appears 2 times.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG036",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "easy",
+    "question": "What is the area of a rectangle that is 9 m long and 4 m wide?",
+    "options": [
+      "26 m²",
+      "13 m²",
+      "40 m²",
+      "36 m²"
+    ],
+    "correctAnswer": 3,
+    "hint": "Multiply length by width.",
+    "explanation": "Area = length × width = 9 × 4 = 36 m².",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG037",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "easy",
+    "question": "On a standard die, opposite faces always add up to 7. Which number is opposite to 2?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "hint": "Calculate 7 − 2.",
+    "explanation": "Since opposite faces sum to 7, the face opposite 2 is 7 − 2 = 5.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG038",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "question": "If you add any two even integers together, the result is always:",
+    "options": [
+      "An odd number",
+      "An even number",
+      "A prime number",
+      "A multiple of 4"
+    ],
+    "correctAnswer": 1,
+    "hint": "Write two even integers as 2a and 2b.",
+    "explanation": "2a + 2b = 2(a + b), which is always divisible by 2 and therefore always even (not necessarily a multiple of 4, e.g., 2 + 4 = 6).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG039",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "easy",
+    "question": "What has many keys but cannot open a single lock?",
+    "options": [
+      "A keyring",
+      "A safe",
+      "A piano",
+      "A padlock"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is used to play music.",
+    "explanation": "A piano has 88 keys for playing musical notes, none of which open locks.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG040",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "easy",
+    "question": "A father and son are in an accident. At the hospital, the surgeon looks at the boy and says, 'I cannot operate on him; he is my son!' How is this possible?",
+    "options": [
+      "The boy has a twin brother",
+      "The surgeon went to the wrong room",
+      "It is logically impossible",
+      "The surgeon is the boy's mother"
+    ],
+    "correctAnswer": 3,
+    "hint": "A surgeon can be a man or a woman.",
+    "explanation": "The surgeon is the boy's mother—a classic lateral-thinking puzzle illustrating unconscious bias.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG041",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the sequence: 2, 6, 12, 20, 30, ...?",
+    "options": [
+      "42",
+      "40",
+      "44",
+      "38"
+    ],
+    "correctAnswer": 0,
+    "hint": "Look at the differences between consecutive terms: +4, +6, +8, +10...",
+    "explanation": "The differences increase by 2 each step (+4, +6, +8, +10, +12), so 30 + 12 = 42 (also 6 × 7).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG042",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "What is 13 × 13?",
+    "options": [
+      "156",
+      "169",
+      "179",
+      "163"
+    ],
+    "correctAnswer": 1,
+    "hint": "Use (10 + 3)² = 100 + 60 + 9.",
+    "explanation": "13 × 13 = (10 + 3)² = 100 + 60 + 9 = 169.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG043",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "options": [
+      "$0.10",
+      "$0.15",
+      "$0.05",
+      "$0.20"
+    ],
+    "correctAnswer": 2,
+    "hint": "If the ball cost $0.10, the bat would cost $1.10 and the total would be $1.20.",
+    "explanation": "Let x be the ball's price: x + (x + 1.00) = 1.10 ⇒ 2x = 0.10 ⇒ x = $0.05 (bat = $1.05).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG044",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the sequence: 3, 5, 9, 17, 33, ...?",
+    "options": [
+      "64",
+      "66",
+      "61",
+      "65"
+    ],
+    "correctAnswer": 3,
+    "hint": "The differences double at each step: +2, +4, +8, +16...",
+    "explanation": "Each step adds double the previous difference (+2, +4, +8, +16, +32): 33 + 32 = 65.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG045",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "Given 'All squares are rectangles' is true, which statement must also be true?",
+    "options": [
+      "If a shape is not a rectangle, it is not a square",
+      "All rectangles are squares",
+      "Some squares are not rectangles",
+      "No shape is both a square and a rectangle"
+    ],
+    "correctAnswer": 0,
+    "hint": "Use the contrapositive: 'If P then Q' is logically equivalent to 'If not Q then not P'.",
+    "explanation": "The contrapositive of 'square ⇒ rectangle' is 'not rectangle ⇒ not square', which is always logically equivalent.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG046",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "How many edges does a cube have?",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "16"
+    ],
+    "correctAnswer": 1,
+    "hint": "Count 4 edges on top, 4 on the bottom, and 4 vertical edges.",
+    "explanation": "A cube has 4 top edges, 4 bottom edges, and 4 vertical edges, totaling 12 edges.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG047",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "A patch of lily pads doubles in size every day. If it covers the entire lake on day 48, on which day did it cover half the lake?",
+    "options": [
+      "Day 24",
+      "Day 36",
+      "Day 47",
+      "Day 46"
+    ],
+    "correctAnswer": 2,
+    "hint": "Since the area doubles daily, work one day backward from day 48.",
+    "explanation": "Because the patch doubles every day, it covered half the lake exactly one day before day 48—on day 47.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG048",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "What is three-quarters (3/4) of 120?",
+    "options": [
+      "80",
+      "96",
+      "75",
+      "90"
+    ],
+    "correctAnswer": 3,
+    "hint": "Find one-quarter of 120 first, then multiply by 3.",
+    "explanation": "120 ÷ 4 = 30, and 30 × 3 = 90.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG049",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "What is the smallest palindrome number strictly greater than 121?",
+    "options": [
+      "131",
+      "122",
+      "141",
+      "212"
+    ],
+    "correctAnswer": 0,
+    "hint": "A palindrome reads the same forward and backward.",
+    "explanation": "Keeping the outer digits as 1 and incrementing the middle digit from 2 to 3 yields 131.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG050",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "A train travels at a constant speed of 90 km/h for 2 hours and 30 minutes. How far does it travel?",
+    "options": [
+      "210 km",
+      "225 km",
+      "240 km",
+      "180 km"
+    ],
+    "correctAnswer": 1,
+    "hint": "2 hours and 30 minutes equals 2.5 hours.",
+    "explanation": "Distance = speed × time = 90 × 2.5 = 180 + 45 = 225 km.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG051",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the sequence: 1, 8, 27, 64, ...?",
+    "options": [
+      "100",
+      "128",
+      "125",
+      "81"
+    ],
+    "correctAnswer": 2,
+    "hint": "These are the cubes of consecutive integers: 1³, 2³, 3³...",
+    "explanation": "1³ = 1, 2³ = 8, 3³ = 27, 4³ = 64, so the next term is 5³ = 125.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG052",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "I am a woman. Teresa's daughter is my daughter's mother. What am I to Teresa?",
+    "options": [
+      "Her mother",
+      "Her grandmother",
+      "Her sister",
+      "Her daughter"
+    ],
+    "correctAnswer": 3,
+    "hint": "If you are a woman, who is 'my daughter's mother'?",
+    "explanation": "Since the speaker is a woman, 'my daughter's mother' is the speaker herself. Therefore, the speaker is Teresa's daughter.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG053",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "Four people A, B, C, and D stand in a line. A is immediately in front of B, C is behind B, and D is in front of A. Who is 2nd from the front?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctAnswer": 0,
+    "hint": "Reconstruct the full order from front to back.",
+    "explanation": "D is ahead of A, A is right ahead of B, and B is ahead of C. The unique front-to-back order is D, A, B, C, placing A in 2nd position.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG054",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "What is 7 × 14?",
+    "options": [
+      "94",
+      "98",
+      "104",
+      "88"
+    ],
+    "correctAnswer": 1,
+    "hint": "Split 14 into 10 + 4.",
+    "explanation": "7 × 14 = (7 × 10) + (7 × 4) = 70 + 28 = 98.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG055",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number continues the sequence of prime numbers: 2, 3, 5, 7, 11, 13, ...?",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "correctAnswer": 2,
+    "hint": "A prime number is divisible only by 1 and itself.",
+    "explanation": "14, 15, and 16 are composite; the next prime number after 13 is 17.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG056",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "What is the arithmetic mean (average) of 12, 18, 24, and 26?",
+    "options": [
+      "19",
+      "21",
+      "22",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "hint": "Add all four numbers together and divide by 4.",
+    "explanation": "Sum = 12 + 18 + 24 + 26 = 80; average = 80 ÷ 4 = 20.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG057",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "What angle do the hour and minute hands of a clock form at exactly 3:00?",
+    "options": [
+      "90°",
+      "60°",
+      "120°",
+      "45°"
+    ],
+    "correctAnswer": 0,
+    "hint": "The 360° dial is divided into 12 hours, so each hour mark is 30°.",
+    "explanation": "At 3:00, the minute hand points at 12 and the hour hand points at 3: 3 × 30° = 90°.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG058",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "Both diagonals are drawn inside a square. How many distinct triangles in total appear in the figure?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswer": 1,
+    "hint": "Don't forget the larger triangles formed by combining two adjacent small triangles.",
+    "explanation": "There are 4 small triangles plus 4 larger right triangles (each half the square), giving 4 + 4 = 8 triangles in total.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG059",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "A drawer contains 10 black socks and 10 white socks mixed together. In complete darkness, what is the minimum number of socks you must pull out to guarantee a matching pair?",
+    "options": [
+      "2",
+      "11",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "hint": "Apply the pigeonhole principle with 2 colors.",
+    "explanation": "The first 2 socks could be one black and one white. The 3rd sock must match one of the two colors, guaranteeing a pair.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG060",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "What is 2 to the power of 6 (2⁶)?",
+    "options": [
+      "32",
+      "128",
+      "48",
+      "64"
+    ],
+    "correctAnswer": 3,
+    "hint": "Double 2 five times: 2, 4, 8, 16, 32...",
+    "explanation": "2⁶ = 2 × 2 × 2 × 2 × 2 × 2 = 64.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG061",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the geometric sequence: 81, 27, 9, 3, ...?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "1/3"
+    ],
+    "correctAnswer": 0,
+    "hint": "Divide each term by 3.",
+    "explanation": "81 ÷ 3 = 27, 27 ÷ 3 = 9, 9 ÷ 3 = 3, and 3 ÷ 3 = 1.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG062",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "An item priced at $150 gets a 20% discount. What is the sale price?",
+    "options": [
+      "$130",
+      "$120",
+      "$125",
+      "$115"
+    ],
+    "correctAnswer": 1,
+    "hint": "Calculate 20% of 150 and subtract it from 150.",
+    "explanation": "20% of 150 is 30, so the discounted price is 150 − 30 = $120.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG063",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "The more you take away from it, the bigger it becomes. What is it?",
+    "options": [
+      "A bank account",
+      "A mountain",
+      "A hole",
+      "A water tank"
+    ],
+    "correctAnswer": 2,
+    "hint": "Think about digging in the ground.",
+    "explanation": "The more dirt you remove from a hole, the larger the hole becomes.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG064",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "Each of A and B either always tells the truth or always lies. A says: 'B is lying.' B says: 'Both of us are lying.' Who is telling the truth?",
+    "options": [
+      "B tells the truth and A lies",
+      "Both tell the truth",
+      "Both are lying",
+      "A tells the truth and B lies"
+    ],
+    "correctAnswer": 3,
+    "hint": "Can someone who always tells the truth ever say 'both of us are lying'?",
+    "explanation": "B cannot be a truth-teller (saying 'both of us are lying' would contradict itself). Thus B lies, which makes A's statement ('B is lying') true.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG065",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "What comes next in the pattern: 1A, 2C, 3E, 4G, ...?",
+    "options": [
+      "5I",
+      "5H",
+      "6I",
+      "5J"
+    ],
+    "correctAnswer": 0,
+    "hint": "Numbers increase by 1 while letters advance by 2.",
+    "explanation": "4 + 1 = 5, and moving 2 letters after G gives I, so the next term is 5I.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG066",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "If 3 cats catch 3 mice in 3 minutes, how many minutes does it take 6 cats to catch 6 mice at the same rate?",
+    "options": [
+      "6 minutes",
+      "3 minutes",
+      "1.5 minutes",
+      "9 minutes"
+    ],
+    "correctAnswer": 1,
+    "hint": "How long does 1 cat take to catch 1 mouse?",
+    "explanation": "Each cat catches 1 mouse in 3 minutes, so 6 cats working simultaneously catch 6 mice in 3 minutes.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG067",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the sequence: 4, 7, 13, 25, 49, ...?",
+    "options": [
+      "96",
+      "98",
+      "97",
+      "95"
+    ],
+    "correctAnswer": 2,
+    "hint": "Try doubling each term and subtracting 1.",
+    "explanation": "Each term follows a(n) = 2×a(n−1) − 1 (differences +3, +6, +12, +24, +48): 2 × 49 − 1 = 97.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG068",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "medium",
+    "question": "What is 35 × 12?",
+    "options": [
+      "410",
+      "430",
+      "390",
+      "420"
+    ],
+    "correctAnswer": 3,
+    "hint": "Trick: double 35 and halve 12 to get 70 × 6.",
+    "explanation": "35 × 12 = (35 × 2) × (12 ÷ 2) = 70 × 6 = 420.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG069",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "medium",
+    "question": "What is the sum of all integers from 1 to 10 inclusive?",
+    "options": [
+      "55",
+      "45",
+      "50",
+      "65"
+    ],
+    "correctAnswer": 0,
+    "hint": "Use Gauss's formula: n(n + 1) / 2.",
+    "explanation": "1 + 2 + ... + 10 = 10 × 11 ÷ 2 = 55.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG070",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "medium",
+    "question": "How many 1 cm × 1 cm × 1 cm cubes are needed to build a solid 3 cm × 3 cm × 3 cm cube?",
+    "options": [
+      "9",
+      "27",
+      "18",
+      "36"
+    ],
+    "correctAnswer": 1,
+    "hint": "Compute the volume: length × width × height.",
+    "explanation": "A 3 × 3 × 3 cube contains 3³ = 27 unit cubes.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG071",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "medium",
+    "question": "What is so fragile that merely saying its name breaks it?",
+    "options": [
+      "Glass",
+      "A promise",
+      "Silence",
+      "A secret"
+    ],
+    "correctAnswer": 2,
+    "hint": "The moment you speak aloud, it is gone.",
+    "explanation": "Silence is broken the instant you say its name out loud.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG072",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "medium",
+    "question": "How many times does the digit 0 appear when writing all integers from 1 to 100?",
+    "options": [
+      "10 times",
+      "9 times",
+      "12 times",
+      "11 times"
+    ],
+    "correctAnswer": 3,
+    "hint": "Count the multiples of 10, and remember that 100 has two zeros!",
+    "explanation": "10, 20, 30, 40, 50, 60, 70, 80, 90 contribute 9 zeros, and 100 contributes 2 zeros: 9 + 2 = 11.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG073",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "question": "Only one of three boxes contains gold, and EXACTLY ONE label is true. Box 1: 'Gold is here.' Box 2: 'Gold is not here.' Box 3: 'Gold is not in Box 1.' Where is the gold?",
+    "options": [
+      "In Box 2",
+      "In Box 1",
+      "In Box 3",
+      "Cannot be determined"
+    ],
+    "correctAnswer": 0,
+    "hint": "Test each of the 3 possible locations and count how many labels would be true.",
+    "explanation": "If gold is in Box 1, labels 1 & 2 are true (2). If in Box 3, labels 2 & 3 are true (2). If in Box 2, only label 3 is true (1). Thus the gold is in Box 2.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG074",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "medium",
+    "question": "What number completes the sequence: 10, 12, 16, 22, 30, ...?",
+    "options": [
+      "38",
+      "40",
+      "42",
+      "36"
+    ],
+    "correctAnswer": 1,
+    "hint": "Check the successive differences: +2, +4, +6, +8...",
+    "explanation": "The differences grow by 2 each time (+2, +4, +6, +8, +10), so 30 + 10 = 40.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG075",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "medium",
+    "question": "It takes 12 minutes to saw a log into 4 equal pieces. How many minutes will it take to saw an identical log into 6 pieces?",
+    "options": [
+      "18 minutes",
+      "24 minutes",
+      "20 minutes",
+      "15 minutes"
+    ],
+    "correctAnswer": 2,
+    "hint": "How many cuts are needed to make 4 pieces?",
+    "explanation": "Making 4 pieces requires 3 cuts (12 ÷ 3 = 4 minutes per cut). Making 6 pieces requires 5 cuts: 5 × 4 = 20 minutes.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG076",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "What number completes the sequence: 1, 2, 6, 24, 120, ...?",
+    "options": [
+      "600",
+      "480",
+      "840",
+      "720"
+    ],
+    "correctAnswer": 3,
+    "hint": "Multiply successively by 2, 3, 4, 5...",
+    "explanation": "These are factorials: 1!, 2!, 3!, 4!, 5!, so the next term is 6! = 120 × 6 = 720.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG077",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "In a room of 8 people, everyone shakes hands with everyone else exactly once. How many handshakes occur in total?",
+    "options": [
+      "28",
+      "56",
+      "32",
+      "64"
+    ],
+    "correctAnswer": 0,
+    "hint": "Use the combination formula C(8, 2) = n(n − 1) / 2.",
+    "explanation": "Each of the 8 people shakes 7 hands, and each handshake involves 2 people: (8 × 7) ÷ 2 = 28.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG078",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "The outside of a 3 × 3 × 3 cube is painted, then it is cut into 27 unit cubes. How many small cubes have ZERO painted faces?",
+    "options": [
+      "0",
+      "1",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "hint": "Only cubes strictly in the interior never touch the outer surface.",
+    "explanation": "An n × n × n cube has (n − 2)³ completely interior cubes. For n = 3, (3 − 2)³ = 1 cube at the very center.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG079",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "What number completes the sequence: 2, 5, 11, 23, 47, ...?",
+    "options": [
+      "94",
+      "96",
+      "95",
+      "93"
+    ],
+    "correctAnswer": 2,
+    "hint": "Double each term and add 1.",
+    "explanation": "Following a(n) = 2×a(n−1) + 1: 2×47 + 1 = 95.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG080",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "What is 99 × 99?",
+    "options": [
+      "9,901",
+      "9,701",
+      "9,899",
+      "9,801"
+    ],
+    "correctAnswer": 3,
+    "hint": "Use the algebraic identity (100 − 1)².",
+    "explanation": "(100 − 1)² = 10,000 − 200 + 1 = 9,801.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG081",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "You have 8 identical-looking coins, one of which is slightly heavier. Using a two-pan balance scale, what is the minimum number of weighings guaranteed to find it?",
+    "options": [
+      "2 weighings",
+      "3 weighings",
+      "4 weighings",
+      "1 weighing"
+    ],
+    "correctAnswer": 0,
+    "hint": "A balance scale has 3 possible outcomes: left heavy, right heavy, or balanced.",
+    "explanation": "Split into groups of 3, 3, and 2, and weigh 3 vs. 3. Whichever group contains the heavy coin has at most 3 coins, which requires only 1 more weighing (1 vs. 1). Total: 2 weighings (3² = 9 ≥ 8).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG082",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "A car drives to a town at 60 km/h and returns along the same route at 40 km/h. What is its average speed for the entire round trip?",
+    "options": [
+      "50 km/h",
+      "48 km/h",
+      "45 km/h",
+      "52 km/h"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is NOT 50 km/h because the return trip takes more time.",
+    "explanation": "Take a 120 km distance: going takes 2 h, returning takes 3 h. Total = 240 km in 5 h = 48 km/h (harmonic mean: 2×60×40/(60+40)).",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG083",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "In the Monty Hall problem (3 doors, 1 car, 2 goats), after you pick a door, the host opens another door revealing a goat. What is your probability of winning if you switch?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "3/4"
+    ],
+    "correctAnswer": 2,
+    "hint": "There is a 2/3 chance your initial pick was a goat.",
+    "explanation": "Your initial door has a 1/3 chance of hiding the car and a 2/3 chance of hiding a goat. Switching wins whenever your first pick was a goat, giving probability 2/3.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG084",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "What is the smaller angle between the hour and minute hands of a clock at 3:30?",
+    "options": [
+      "90°",
+      "60°",
+      "85°",
+      "75°"
+    ],
+    "correctAnswer": 3,
+    "hint": "At 3:30, the hour hand has moved halfway between 3 and 4.",
+    "explanation": "Minute hand = 30 × 6° = 180°. Hour hand = 3 × 30° + 30 × 0.5° = 105°. Angle = 180° − 105° = 75°.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG085",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "What number completes the sequence of triangular numbers: 1, 3, 6, 10, 15, 21, ...?",
+    "options": [
+      "28",
+      "27",
+      "26",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "hint": "Successive differences are +2, +3, +4, +5, +6...",
+    "explanation": "Triangular numbers follow T(n) = n(n+1)/2. The 7th term is 21 + 7 = 28.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG086",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "A snail climbs a 10 m well. Each day it climbs up 3 m, and each night it slips down 2 m. On which day does it reach the top?",
+    "options": [
+      "Day 10",
+      "Day 8",
+      "Day 9",
+      "Day 7"
+    ],
+    "correctAnswer": 1,
+    "hint": "Once it reaches the top during the day, it does not slip back.",
+    "explanation": "After 7 full days and nights, the snail is at 7 m. On Day 8 it climbs 3 m to reach 10 m and exits.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG087",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "Two doors lead to freedom and a trap. One guard always tells the truth; the other always lies. Which single question guarantees finding the freedom door?",
+    "options": [
+      "'Are you the truth-teller?'",
+      "'Which door leads to freedom?'",
+      "'Which door would the other guard say leads to freedom?' then pick the opposite door",
+      "'Is the other guard a liar?'"
+    ],
+    "correctAnswer": 2,
+    "hint": "Nesting one guard inside the other guarantees exactly one lie in the chain.",
+    "explanation": "The truth-teller faithfully reports the liar's false answer (trap door), while the liar lies about the truth-teller's true answer (trap door). Both point to the trap, so pick the other door.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG088",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "What is 125 × 8?",
+    "options": [
+      "900",
+      "1,200",
+      "800",
+      "1,000"
+    ],
+    "correctAnswer": 3,
+    "hint": "Notice 125 = 5³ and 8 = 2³, so 125 × 8 = 10³.",
+    "explanation": "125 × 8 = 5³ × 2³ = (5 × 2)³ = 1,000.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG089",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "hard",
+    "question": "In a 4 × 4 grid of unit squares, how many distinct 2 × 2 squares can be formed?",
+    "options": [
+      "9",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "hint": "Count the valid positions for the top-left corner of a 2 × 2 square.",
+    "explanation": "The top-left corner can be placed in 3 rows × 3 columns = 9 distinct 2 × 2 squares.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG090",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "What number completes the sequence: 1, 2, 4, 7, 11, 16, ...?",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "correctAnswer": 1,
+    "hint": "Check the successive differences: +1, +2, +3, +4, +5...",
+    "explanation": "Adding consecutive integers (+1, +2, +3, +4, +5, +6) gives 16 + 6 = 22.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG091",
+    "category": "logic",
+    "subcategory": "riddles",
+    "difficulty": "hard",
+    "question": "I speak without a mouth and hear without ears. I have no body, yet I come alive with sound in a valley. What am I?",
+    "options": [
+      "Thunder",
+      "A radio",
+      "An echo",
+      "A cloud"
+    ],
+    "correctAnswer": 2,
+    "hint": "Shout in a canyon and it answers back.",
+    "explanation": "An echo is the reflection of sound waves off surfaces such as canyon walls, repeating voices without a body.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG092",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "Two fair six-sided dice are rolled. What is the probability that their sum equals 7?",
+    "options": [
+      "1/12",
+      "1/9",
+      "5/36",
+      "1/6"
+    ],
+    "correctAnswer": 3,
+    "hint": "Count the ordered pairs (a, b) out of 36 that sum to 7.",
+    "explanation": "There are 6 favorable outcomes: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) out of 36 total, giving 6/36 = 1/6.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG093",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "What is the minimum number of straight cuts needed to divide a cylindrical cake into 8 equal pieces?",
+    "options": [
+      "3 cuts",
+      "4 cuts",
+      "7 cuts",
+      "6 cuts"
+    ],
+    "correctAnswer": 0,
+    "hint": "Remember you can make a horizontal cut as well as vertical ones!",
+    "explanation": "Two perpendicular vertical cuts make 4 quarters, and one horizontal cut through the middle doubles them to 8 equal pieces in just 3 cuts.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG094",
+    "category": "logic",
+    "subcategory": "spatial_logic",
+    "difficulty": "hard",
+    "question": "What is the sum of the interior angles of a hexagon (a 6-sided polygon)?",
+    "options": [
+      "540°",
+      "720°",
+      "360°",
+      "900°"
+    ],
+    "correctAnswer": 1,
+    "hint": "Use the formula (n − 2) × 180° for an n-sided polygon.",
+    "explanation": "A hexagon can be partitioned into 6 − 2 = 4 triangles, so its interior angles sum to 4 × 180° = 720°.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG095",
+    "category": "logic",
+    "subcategory": "sequences",
+    "difficulty": "hard",
+    "question": "What number completes the sequence: 2, 12, 36, 80, 150, ...?",
+    "options": [
+      "240",
+      "216",
+      "252",
+      "260"
+    ],
+    "correctAnswer": 2,
+    "hint": "Check the formula n³ + n² for n = 1, 2, 3, 4, 5...",
+    "explanation": "Each term equals n³ + n²: 1+1=2, 8+4=12, 27+9=36, 64+16=80, 125+25=150, so for n = 6: 216 + 36 = 252.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG096",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "question": "Samir, Tariq, and Youssef finish 1st, 2nd, and 3rd in a race. Samir is not 1st, Tariq is not 3rd, and Youssef finishes immediately ahead of Samir. Who won 1st place?",
+    "options": [
+      "Youssef",
+      "Samir",
+      "Cannot be determined",
+      "Tariq"
+    ],
+    "correctAnswer": 3,
+    "hint": "Youssef and Samir form an adjacent pair (Youssef, Samir) in positions (1,2) or (2,3).",
+    "explanation": "If (Youssef, Samir) were 1st and 2nd, Tariq would be 3rd, which is forbidden. Thus they are 2nd and 3rd, and Tariq is 1st.",
+    "source": "Formal logic",
+    "language": "en"
+  },
+  {
+    "id": "LOG097",
+    "category": "logic",
+    "subcategory": "mental_math",
+    "difficulty": "hard",
+    "question": "What is 17 × 23?",
+    "options": [
+      "391",
+      "381",
+      "401",
+      "397"
+    ],
+    "correctAnswer": 0,
+    "hint": "Notice that 17 = 20 − 3 and 23 = 20 + 3.",
+    "explanation": "Using (a − b)(a + b) = a² − b²: (20 − 3)(20 + 3) = 400 − 9 = 391.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG098",
+    "category": "logic",
+    "subcategory": "observation",
+    "difficulty": "hard",
+    "question": "What number comes next in Conway's famous 'look-and-say' sequence: 1, 11, 21, 1211, 111221, ...?",
+    "options": [
+      "13112221",
+      "312211",
+      "311221",
+      "212211"
+    ],
+    "correctAnswer": 1,
+    "hint": "Read '111221' aloud by counting consecutive identical digits.",
+    "explanation": "'111221' is read as: three 1s (31), two 2s (22), one 1 (11) → 312211.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG099",
+    "category": "logic",
+    "subcategory": "math_problems",
+    "difficulty": "hard",
+    "question": "Pipe A fills a tank in 3 hours and Pipe B fills it in 6 hours. How long does it take both pipes working together to fill the tank?",
+    "options": [
+      "4.5 hours",
+      "3 hours",
+      "2 hours",
+      "1.5 hours"
+    ],
+    "correctAnswer": 2,
+    "hint": "Add their hourly rates: 1/3 + 1/6.",
+    "explanation": "Together they fill 1/3 + 1/6 = 1/2 of the tank per hour, so the full tank takes 2 hours.",
+    "source": "Mathematical verification",
+    "language": "en"
+  },
+  {
+    "id": "LOG100",
+    "category": "logic",
+    "subcategory": "reasoning",
+    "difficulty": "hard",
+    "question": "You have 25 horses and a 5-lane track with no stopwatch. What is the minimum number of races needed to guarantee finding the fastest 3 horses?",
+    "options": [
+      "6 races",
+      "8 races",
+      "9 races",
+      "7 races"
+    ],
+    "correctAnswer": 3,
+    "hint": "Run 5 heats of 5 horses, then a 6th race among the 5 heat winners.",
+    "explanation": "5 heats + 1 winners' race (which identifies #1 overall) leave exactly 5 candidates for 2nd and 3rd place (2nd & 3rd from #1's heat, 1st & 2nd from #2's heat, and #3's heat winner), resolved in a 7th race.",
+    "source": "Mathematical verification",
+    "language": "en"
+  }
+]

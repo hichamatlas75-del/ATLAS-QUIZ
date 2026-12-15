@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "SCI001",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Quelle est la planète la plus proche du Soleil ?",
+    "options": [
+      "Mars",
+      "Vénus",
+      "Mercure",
+      "Terre"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est aussi la plus petite planète du Système solaire.",
+    "explanation": "Mercure orbite à environ 58 millions de kilomètres du Soleil, ce qui en fait la planète la plus proche de notre étoile.",
+    "source": "NASA Solar System Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "SCI002",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Quelle planète est surnommée la « planète rouge » ?",
+    "options": [
+      "Saturne",
+      "Jupiter",
+      "Vénus",
+      "Mars"
+    ],
+    "correctAnswer": 3,
+    "hint": "Sa couleur provient de l'oxyde de fer présent à sa surface.",
+    "explanation": "Mars doit son aspect rougeâtre à la forte présence d'oxyde de fer (rouille) dans les poussières qui recouvrent sa surface.",
+    "source": "NASA Mars Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "SCI003",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Quelle est la plus grande planète du Système solaire ?",
+    "options": [
+      "Uranus",
+      "Jupiter",
+      "Saturne",
+      "Neptune"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle possède une célèbre Grande Tache rouge.",
+    "explanation": "Jupiter est une géante gazeuse dont le diamètre équatorial mesure environ 143 000 km, soit plus de 11 fois celui de la Terre.",
+    "source": "NASA Solar System Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "SCI004",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Combien de planètes majeures compte le Système solaire selon l'Union astronomique internationale ?",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "hint": "Pluton a été reclassée en planète naine en 2006.",
+    "explanation": "Depuis 2006, l'UAI reconnaît 8 planètes : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus et Neptune.",
+    "source": "Union astronomique internationale (UAI)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI005",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Quel est le nom de la galaxie dans laquelle se trouve le Système solaire ?",
+    "options": [
+      "La galaxie du Sombrero",
+      "La Voie lactée",
+      "Andromède",
+      "La galaxie du Triangle"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom évoque une bande blanchâtre visible dans le ciel nocturne.",
+    "explanation": "Le Système solaire se situe dans un bras spiral de la Voie lactée, une galaxie spirale barrée comptant des centaines de milliards d'étoiles.",
+    "source": "ESA / NASA",
+    "language": "fr"
+  },
+  {
+    "id": "SCI006",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Quel est l'unique satellite naturel de la Terre ?",
+    "options": [
+      "La Lune",
+      "Europe",
+      "Phobos",
+      "Titan"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle influence directement les marées terrestres.",
+    "explanation": "La Lune orbite autour de la Terre en environ 27,3 jours et exerce une attraction gravitationnelle responsable des marées.",
+    "source": "NASA Earth & Moon Fact Sheet",
+    "language": "fr"
+  },
+  {
+    "id": "SCI007",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Quelle force maintient les planètes en orbite autour du Soleil ?",
+    "options": [
+      "La poussée d'Archimède",
+      "Le magnétisme",
+      "La gravitation",
+      "La friction"
+    ],
+    "correctAnswer": 2,
+    "hint": "Isaac Newton en a formulé la loi universelle.",
+    "explanation": "La gravitation est la force d'attraction universelle exercée entre deux corps possédant une masse, maintenant les planètes sur leur orbite.",
+    "source": "Principia Mathematica — Isaac Newton",
+    "language": "fr"
+  },
+  {
+    "id": "SCI008",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "À quelle température l'eau pure bout-elle au niveau de la mer (pression atmosphérique normale) ?",
+    "options": [
+      "120 °C",
+      "100 °C",
+      "80 °C",
+      "90 °C"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'est le point supérieur de référence de l'échelle Celsius.",
+    "explanation": "Sous une pression atmosphérique standard de 1013,25 hPa, l'eau pure passe de l'état liquide à l'état gazeux à 100 °C.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI009",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Quelle est l'unité du Système international pour mesurer la force ?",
+    "options": [
+      "Le pascal",
+      "Le newton",
+      "Le watt",
+      "Le joule"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle porte le nom d'un célèbre physicien anglais du XVIIe siècle.",
+    "explanation": "Le newton (symbole N) est l'unité SI de force : 1 N correspond à la force nécessaire pour accélérer 1 kg de 1 m/s².",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI010",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Lequel de ces phénomènes se déplace le plus vite dans le vide ?",
+    "options": [
+      "Le son",
+      "La lumière",
+      "Le vent",
+      "Les ondes sismiques"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sa vitesse atteint environ 300 000 km par seconde.",
+    "explanation": "La lumière se propage dans le vide à exactement 299 792 458 m/s, alors que le son ne peut même pas se propager dans le vide.",
+    "source": "CODATA / BIPM",
+    "language": "fr"
+  },
+  {
+    "id": "SCI011",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Quel état de la matière possède à la fois un volume propre et une forme propre ?",
+    "options": [
+      "Le plasma",
+      "L'état gazeux",
+      "L'état solide",
+      "L'état liquide"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ses particules sont fortement liées entre elles.",
+    "explanation": "Dans un solide, les atomes ou molécules occupent des positions fixes, ce qui confère à l'objet une forme et un volume définis.",
+    "source": "Encyclopædia Britannica — States of Matter",
+    "language": "fr"
+  },
+  {
+    "id": "SCI012",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Quelle est la formule chimique de l'eau ?",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle contient deux atomes d'hydrogène et un atome d'oxygène.",
+    "explanation": "Une molécule d'eau est composée de deux atomes d'hydrogène (H) liés à un atome d'oxygène (O), d'où la formule H2O.",
+    "source": "IUPAC",
+    "language": "fr"
+  },
+  {
+    "id": "SCI013",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Quel est le symbole chimique de l'or dans le tableau périodique ?",
+    "options": [
+      "Or",
+      "Ag",
+      "Fe",
+      "Au"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il provient du mot latin « aurum ».",
+    "explanation": "Le symbole chimique de l'or est Au (numéro atomique 79), dérivé du latin « aurum » signifiant « aurore brillante ».",
+    "source": "Tableau périodique IUPAC",
+    "language": "fr"
+  },
+  {
+    "id": "SCI014",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Quel gaz représente environ 78 % de l'atmosphère terrestre ?",
+    "options": [
+      "Le dioxygène",
+      "L'argon",
+      "Le dioxyde de carbone",
+      "Le diazote (azote)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est encore plus abondant que l'oxygène que nous respirons.",
+    "explanation": "L'air sec de l'atmosphère terrestre est composé d'environ 78 % de diazote (N2), 21 % de dioxygène (O2) et 1 % d'autres gaz.",
+    "source": "NOAA / NASA Earth Fact Sheet",
+    "language": "fr"
+  },
+  {
+    "id": "SCI015",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Quel est le numéro atomique de l'hydrogène, premier élément du tableau périodique ?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son noyau le plus courant ne contient qu'un seul proton.",
+    "explanation": "L'hydrogène possède un seul proton dans son noyau, ce qui lui donne le numéro atomique 1.",
+    "source": "Tableau périodique IUPAC",
+    "language": "fr"
+  },
+  {
+    "id": "SCI016",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Quelle est la formule chimique du sel de table courant ?",
+    "options": [
+      "KCl",
+      "NaCl",
+      "CaCO3",
+      "HCl"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il s'agit de chlorure de sodium.",
+    "explanation": "Le sel de table est principalement constitué de chlorure de sodium (NaCl), composé d'ions sodium (Na+) et chlorure (Cl-).",
+    "source": "Encyclopædia Britannica — Sodium Chloride",
+    "language": "fr"
+  },
+  {
+    "id": "SCI017",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Par quel processus les plantes vertes fabriquent-elles leur nourriture grâce à la lumière du Soleil ?",
+    "options": [
+      "La photosynthèse",
+      "La mitose",
+      "La fermentation",
+      "La germination"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce mot combine « lumière » et « assemblage » en grec.",
+    "explanation": "La photosynthèse permet aux plantes de convertir l'énergie lumineuse, l'eau et le CO2 en glucose et en dioxygène.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "SCI018",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Quelle est l'unité structurale et fonctionnelle de base de tous les êtres vivants ?",
+    "options": [
+      "La molécule",
+      "L'organe",
+      "Le tissu",
+      "La cellule"
+    ],
+    "correctAnswer": 3,
+    "hint": "Certains organismes, comme les bactéries, n'en possèdent qu'une seule.",
+    "explanation": "La théorie cellulaire établit que tout organisme vivant est constitué d'une ou de plusieurs cellules, unités fondamentales de la vie.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "SCI019",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Quel pigment donne aux feuilles leur couleur verte ?",
+    "options": [
+      "L'hémoglobine",
+      "Le carotène",
+      "La chlorophylle",
+      "La mélanine"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il capte l'énergie lumineuse nécessaire à la photosynthèse.",
+    "explanation": "La chlorophylle absorbe surtout la lumière rouge et bleue et réfléchit la lumière verte, ce qui donne aux plantes leur couleur.",
+    "source": "Encyclopædia Britannica — Chlorophyll",
+    "language": "fr"
+  },
+  {
+    "id": "SCI020",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Quelle molécule porte l'information génétique chez la plupart des êtres vivants ?",
+    "options": [
+      "Le collagène",
+      "L'ATP",
+      "Le glucose",
+      "L'ADN"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle a la forme d'une double hélice.",
+    "explanation": "L'acide désoxyribonucléique (ADN) stocke les instructions génétiques nécessaires au développement et au fonctionnement des organismes.",
+    "source": "National Human Genome Research Institute",
+    "language": "fr"
+  },
+  {
+    "id": "SCI021",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on un animal qui se nourrit uniquement de végétaux ?",
+    "options": [
+      "Un herbivore",
+      "Un charognard",
+      "Un carnivore",
+      "Un omnivore"
+    ],
+    "correctAnswer": 0,
+    "hint": "La vache et le lapin en sont des exemples.",
+    "explanation": "Les herbivores consomment exclusivement des plantes ou des parties de plantes pour subvenir à leurs besoins énergétiques.",
+    "source": "Encyclopædia Britannica — Herbivore",
+    "language": "fr"
+  },
+  {
+    "id": "SCI022",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Quel organe pompe le sang dans tout le corps humain ?",
+    "options": [
+      "Le foie",
+      "Les poumons",
+      "Les reins",
+      "Le cœur"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est un muscle creux situé dans la poitrine.",
+    "explanation": "Le cœur se contracte environ 60 à 100 fois par minute au repos pour faire circuler le sang oxygéné dans tout l'organisme.",
+    "source": "OMS / Gray's Anatomy",
+    "language": "fr"
+  },
+  {
+    "id": "SCI023",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Combien d'os compte approximativement le squelette d'un être humain adulte ?",
+    "options": [
+      "256",
+      "150",
+      "206",
+      "306"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les nouveau-nés en ont davantage, mais plusieurs fusionnent avec la croissance.",
+    "explanation": "Le squelette humain adulte compte 206 os, alors qu'un bébé naît avec environ 270 os dont certains se soudent au fil de l'enfance.",
+    "source": "Gray's Anatomy",
+    "language": "fr"
+  },
+  {
+    "id": "SCI024",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Quel est le plus grand organe du corps humain en surface et en masse ?",
+    "options": [
+      "La peau",
+      "L'intestin grêle",
+      "Le foie",
+      "Le cerveau"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle recouvre l'intégralité de notre corps.",
+    "explanation": "La peau représente environ 1,5 à 2 m² de surface chez l'adulte et constitue la première barrière de protection de l'organisme.",
+    "source": "National Institutes of Health (NIH)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI025",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Quels organes permettent principalement les échanges gazeux (oxygène et CO2) lors de la respiration ?",
+    "options": [
+      "La rate",
+      "Les poumons",
+      "Les reins",
+      "L'estomac"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ils sont au nombre de deux dans la cage thoracique.",
+    "explanation": "Dans les alvéoles des poumons, le dioxygène de l'air passe dans le sang tandis que le dioxyde de carbone est évacué.",
+    "source": "NIH — National Heart, Lung, and Blood Institute",
+    "language": "fr"
+  },
+  {
+    "id": "SCI026",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Quelles cellules sanguines transportent l'oxygène dans le corps ?",
+    "options": [
+      "Les neurones",
+      "Les plaquettes",
+      "Les globules blancs",
+      "Les globules rouges"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elles contiennent de l'hémoglobine.",
+    "explanation": "Les globules rouges (érythrocytes) contiennent de l'hémoglobine, une protéine riche en fer qui fixe et transporte l'oxygène.",
+    "source": "American Society of Hematology",
+    "language": "fr"
+  },
+  {
+    "id": "SCI027",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "Quelle est la somme des angles intérieurs d'un triangle dans la géométrie euclidienne ?",
+    "options": [
+      "270°",
+      "180°",
+      "360°",
+      "90°"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle équivaut à un angle plat.",
+    "explanation": "Dans un plan euclidien, la somme des trois angles intérieurs de n'importe quel triangle vaut toujours exactement 180 degrés.",
+    "source": "Éléments d'Euclide, Livre I",
+    "language": "fr"
+  },
+  {
+    "id": "SCI028",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "Quel est le seul nombre premier pair ?",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "0"
+    ],
+    "correctAnswer": 2,
+    "hint": "Tous les autres nombres pairs sont divisibles par lui.",
+    "explanation": "Un nombre premier n'a que deux diviseurs positifs : 1 et lui-même. 2 est premier, tandis que tout autre nombre pair supérieur est divisible par 2.",
+    "source": "Encyclopædia Britannica — Prime Number",
+    "language": "fr"
+  },
+  {
+    "id": "SCI029",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "Quelle est la valeur approximative du nombre pi (π) arrondie au centième ?",
+    "options": [
+      "3,14",
+      "3,12",
+      "3,18",
+      "3,41"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est le rapport entre la circonférence d'un cercle et son diamètre.",
+    "explanation": "Pi (π ≈ 3,14159...) est une constante mathématique égale au rapport de la circonférence d'un cercle à son diamètre.",
+    "source": "Wolfram MathWorld — Pi",
+    "language": "fr"
+  },
+  {
+    "id": "SCI030",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "Quelle est la racine carrée de 144 ?",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correctAnswer": 3,
+    "hint": "Multipliez ce nombre par lui-même pour obtenir 144.",
+    "explanation": "12 × 12 = 144, donc la racine carrée positive de 144 est 12.",
+    "source": "Arithmétique élémentaire",
+    "language": "fr"
+  },
+  {
+    "id": "SCI031",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "Combien de côtés possède un hexagone ?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "hint": "Les alvéoles des ruches d'abeilles ont cette forme.",
+    "explanation": "Du grec « hexa » (six), un hexagone est un polygone comportant exactement 6 côtés et 6 sommets.",
+    "source": "Encyclopædia Britannica — Hexagon",
+    "language": "fr"
+  },
+  {
+    "id": "SCI032",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Quelle unité mesure la tension électrique ?",
+    "options": [
+      "Le volt",
+      "Le watt",
+      "L'ampère",
+      "L'ohm"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle porte le nom du physicien italien Alessandro Volta.",
+    "explanation": "Le volt (symbole V) est l'unité SI de tension (différence de potentiel électrique), nommée en hommage à Alessandro Volta.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI033",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Lequel de ces matériaux est un excellent conducteur d'électricité ?",
+    "options": [
+      "Le bois sec",
+      "Le cuivre",
+      "Le caoutchouc",
+      "Le verre"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est utilisé dans la majorité des fils électriques domestiques.",
+    "explanation": "Le cuivre possède de nombreux électrons libres, ce qui lui confère une très forte conductivité électrique et explique son usage dans les câbles.",
+    "source": "Encyclopædia Britannica — Electrical Conductor",
+    "language": "fr"
+  },
+  {
+    "id": "SCI034",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Quelle particule subatomique porte une charge électrique négative ?",
+    "options": [
+      "L'électron",
+      "Le photon",
+      "Le neutron",
+      "Le proton"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son déplacement dans un métal crée le courant électrique.",
+    "explanation": "L'électron porte une charge électrique élémentaire négative, contrairement au proton (positif) et au neutron (neutre).",
+    "source": "Encyclopædia Britannica — Electron",
+    "language": "fr"
+  },
+  {
+    "id": "SCI035",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Quelle unité mesure l'intensité du courant électrique ?",
+    "options": [
+      "Le coulomb",
+      "Le volt",
+      "L'ampère",
+      "Le joule"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle rend hommage au physicien français André-Marie Ampère.",
+    "explanation": "L'ampère (symbole A) mesure le débit de charge électrique traversant un conducteur par seconde.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI036",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Quel composant permet d'ouvrir ou de fermer volontairement un circuit électrique ?",
+    "options": [
+      "Un condensateur",
+      "Une bobine",
+      "Une résistance",
+      "Un interrupteur"
+    ],
+    "correctAnswer": 3,
+    "hint": "On l'actionne chaque fois qu'on allume ou éteint une lampe.",
+    "explanation": "Un interrupteur interrompt ou rétablit la continuité d'un circuit électrique afin de contrôler le passage du courant.",
+    "source": "IEC Electropedia",
+    "language": "fr"
+  },
+  {
+    "id": "SCI037",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Comment s'appelle le changement d'état de l'eau liquide en vapeur d'eau ?",
+    "options": [
+      "L'évaporation",
+      "La condensation",
+      "La solidification",
+      "La fusion"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est ce qui fait sécher le linge au soleil.",
+    "explanation": "L'évaporation est la vaporisation progressive d'un liquide à sa surface, étape clé du cycle de l'eau sur Terre.",
+    "source": "USGS Water Science School",
+    "language": "fr"
+  },
+  {
+    "id": "SCI038",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Quel instrument météorologique mesure la température de l'air ?",
+    "options": [
+      "L'hygromètre",
+      "Le baromètre",
+      "Le thermomètre",
+      "L'anémomètre"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom vient du grec « thermos » (chaud).",
+    "explanation": "Un thermomètre mesure la température, tandis que le baromètre mesure la pression atmosphérique et l'anémomètre la vitesse du vent.",
+    "source": "Organisation météorologique mondiale (OMM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI039",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Quelle couche externe solide de la Terre forme les continents et le fond des océans ?",
+    "options": [
+      "La croûte terrestre",
+      "Le noyau interne",
+      "L'asthénosphère",
+      "Le noyau externe"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est la couche la plus fine et la plus superficielle de notre planète.",
+    "explanation": "La croûte terrestre, épaisse de 5 à 70 km, constitue l'enveloppe rocheuse externe sur laquelle nous vivons.",
+    "source": "USGS — Inside the Earth",
+    "language": "fr"
+  },
+  {
+    "id": "SCI040",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Quelle source d'énergie renouvelable utilise la force du vent pour produire de l'électricité ?",
+    "options": [
+      "L'énergie nucléaire",
+      "L'énergie géothermique",
+      "L'énergie marémotrice",
+      "L'énergie éolienne"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom dérive d'Éole, dieu du vent dans la mythologie grecque.",
+    "explanation": "Les éoliennes transforment l'énergie cinétique du vent en énergie mécanique puis en électricité grâce à un générateur.",
+    "source": "Agence internationale de l'énergie (AIE)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI041",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Quelle est la planète la plus chaude du Système solaire ?",
+    "options": [
+      "Jupiter",
+      "Vénus",
+      "Mars",
+      "Mercure"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ce n'est pas la plus proche du Soleil, mais son atmosphère est très dense.",
+    "explanation": "Malgré sa distance plus grande que Mercure, Vénus atteint environ 465 °C en surface à cause d'un effet de serre extrême dû au CO2.",
+    "source": "NASA Solar System Exploration",
+    "language": "fr"
+  },
+  {
+    "id": "SCI042",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Quel est le plus grand satellite naturel de Saturne ?",
+    "options": [
+      "Titan",
+      "Io",
+      "Ganymède",
+      "Encelade"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il possède une atmosphère dense et des lacs d'hydrocarbures liquides.",
+    "explanation": "Titan est la plus grande lune de Saturne (diamètre d'environ 5 150 km) et la seule lune connue dotée d'une atmosphère épaisse.",
+    "source": "NASA Cassini-Huygens Mission",
+    "language": "fr"
+  },
+  {
+    "id": "SCI043",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Combien de temps la lumière du Soleil met-elle environ pour atteindre la Terre ?",
+    "options": [
+      "8 minutes et 20 secondes",
+      "1 heure",
+      "24 minutes",
+      "1 minute et 30 secondes"
+    ],
+    "correctAnswer": 0,
+    "hint": "La Terre se situe à environ 150 millions de kilomètres du Soleil.",
+    "explanation": "À près de 300 000 km/s, la lumière parcourt l'unité astronomique (149,6 millions de km) en environ 499 secondes, soit 8 min 19 s.",
+    "source": "NASA Sun Fact Sheet",
+    "language": "fr"
+  },
+  {
+    "id": "SCI044",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Quelle est l'étoile la plus proche du Système solaire après le Soleil ?",
+    "options": [
+      "Proxima du Centaure",
+      "Vega",
+      "Bételgeuse",
+      "Sirius"
+    ],
+    "correctAnswer": 0,
+    "hint": "C'est une naine rouge située à environ 4,24 années-lumière.",
+    "explanation": "Proxima du Centaure appartient au système triple Alpha du Centaure et se trouve à environ 4,24 années-lumière de la Terre.",
+    "source": "ESO / NASA",
+    "language": "fr"
+  },
+  {
+    "id": "SCI045",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Sur quelle planète se trouve Olympus Mons, le plus haut volcan connu du Système solaire ?",
+    "options": [
+      "Mars",
+      "Mercure",
+      "Terre",
+      "Vénus"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce volcan bouclier culmine à plus de 21 km d'altitude.",
+    "explanation": "Olympus Mons, situé sur Mars, s'élève à environ 21,9 km au-dessus du niveau de référence martien, soit plus de deux fois l'Everest.",
+    "source": "NASA Mars Reconnaissance Orbiter",
+    "language": "fr"
+  },
+  {
+    "id": "SCI046",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Qu'est-ce qu'une année-lumière mesure exactement ?",
+    "options": [
+      "Une vitesse",
+      "Une luminosité",
+      "Une distance",
+      "Une durée"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle vaut environ 9 460 milliards de kilomètres.",
+    "explanation": "L'année-lumière est la distance parcourue par la lumière dans le vide en une année julienne, soit environ 9,46 × 10^12 km.",
+    "source": "Union astronomique internationale (UAI)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI047",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "Quelle loi physique relie la force (F), la masse (m) et l'accélération (a) par la formule F = m × a ?",
+    "options": [
+      "La loi de Snell-Descartes",
+      "La deuxième loi de Newton",
+      "La loi de Boyle-Mariotte",
+      "Le principe d'Archimède"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle est aussi appelée principe fondamental de la dynamique.",
+    "explanation": "La deuxième loi du mouvement de Newton stipule que la force résultante appliquée à un corps est égale au produit de sa masse par son accélération.",
+    "source": "Principia Mathematica — Isaac Newton",
+    "language": "fr"
+  },
+  {
+    "id": "SCI048",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on le changement de direction de la lumière lorsqu'elle passe de l'air à l'eau ?",
+    "options": [
+      "La polarisation",
+      "La réfraction",
+      "La sublimation",
+      "La diffraction"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'est ce qui donne l'impression qu'une paille est brisée dans un verre d'eau.",
+    "explanation": "La réfraction se produit car la vitesse de la lumière change en traversant un milieu transparent d'indice de réfraction différent.",
+    "source": "Encyclopædia Britannica — Refraction",
+    "language": "fr"
+  },
+  {
+    "id": "SCI049",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "À quelle température correspond le zéro absolu sur l'échelle Celsius ?",
+    "options": [
+      "-459,67 °C",
+      "-273,15 °C",
+      "-196 °C",
+      "-100 °C"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il correspond exactement à 0 kelvin.",
+    "explanation": "Le zéro absolu (0 K) vaut exactement -273,15 °C : c'est la limite inférieure théorique de température où l'agitation thermique est minimale.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI050",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "Quelle est l'unité SI de la fréquence d'une onde ?",
+    "options": [
+      "Le hertz",
+      "Le décibel",
+      "Le lumen",
+      "Le tesla"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle correspond à un cycle par seconde.",
+    "explanation": "Le hertz (symbole Hz), nommé d'après Heinrich Hertz, exprime le nombre d'oscillations ou de cycles par seconde.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI051",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Quelle valeur de pH indique une solution parfaitement neutre à 25 °C ?",
+    "options": [
+      "14",
+      "0",
+      "7",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "hint": "L'eau pure a cette valeur au milieu de l'échelle de 0 à 14.",
+    "explanation": "À 25 °C, une solution de pH 7 a autant d'ions H3O+ que d'ions OH- : elle n'est ni acide (< 7) ni basique (> 7).",
+    "source": "IUPAC Gold Book — pH",
+    "language": "fr"
+  },
+  {
+    "id": "SCI052",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Quel élément chimique possède le symbole « Fe » ?",
+    "options": [
+      "Le phosphore",
+      "Le fermium",
+      "Le fer",
+      "Le fluor"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son symbole vient du latin « ferrum ».",
+    "explanation": "Le fer (numéro atomique 26) porte le symbole Fe, dérivé du latin « ferrum », et constitue le principal métal de l'acier.",
+    "source": "Tableau périodique IUPAC",
+    "language": "fr"
+  },
+  {
+    "id": "SCI053",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Quel métal est liquide à température ambiante (20 °C) ?",
+    "options": [
+      "L'étain",
+      "L'aluminium",
+      "Le plomb",
+      "Le mercure"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a longtemps été utilisé dans les thermomètres médicaux.",
+    "explanation": "Le mercure (symbole Hg) fond à -38,83 °C, ce qui en fait le seul élément métallique liquide aux conditions ambiantes standard.",
+    "source": "Royal Society of Chemistry — Mercury",
+    "language": "fr"
+  },
+  {
+    "id": "SCI054",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on le passage direct d'un corps de l'état solide à l'état gazeux sans passer par l'état liquide ?",
+    "options": [
+      "La sublimation",
+      "La condensation",
+      "La liquéfaction",
+      "La solidification"
+    ],
+    "correctAnswer": 0,
+    "hint": "La glace carbonique (CO2 solide) subit ce phénomène à pression normale.",
+    "explanation": "La sublimation est la transition directe du solide au gaz, observable par exemple avec la glace sèche (dioxyde de carbone solide).",
+    "source": "IUPAC Gold Book — Sublimation",
+    "language": "fr"
+  },
+  {
+    "id": "SCI055",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Quel organite cellulaire est surnommé la « centrale énergétique » de la cellule eucaryote ?",
+    "options": [
+      "Le lysosome",
+      "Le ribosome",
+      "La mitochondrie",
+      "L'appareil de Golgi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle produit la majorité de l'ATP par respiration cellulaire.",
+    "explanation": "Les mitochondries génèrent l'essentiel de l'énergie chimique de la cellule sous forme d'ATP grâce à la respiration cellulaire.",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "SCI056",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Qui a formulé la théorie de l'évolution par sélection naturelle dans « L'Origine des espèces » (1859) ?",
+    "options": [
+      "Louis Pasteur",
+      "Gregor Mendel",
+      "Carl von Linné",
+      "Charles Darwin"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son voyage à bord du HMS Beagle aux îles Galápagos fut décisif.",
+    "explanation": "Charles Darwin a publié « De l'origine des espèces » en 1859, exposant comment la sélection naturelle façonne l'évolution des espèces.",
+    "source": "Encyclopædia Britannica — Charles Darwin",
+    "language": "fr"
+  },
+  {
+    "id": "SCI057",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Combien de paires de chromosomes possède normalement une cellule somatique humaine ?",
+    "options": [
+      "46 paires",
+      "22 paires",
+      "23 paires",
+      "24 paires"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cela représente 46 chromosomes au total.",
+    "explanation": "Les cellules somatiques humaines sont diploïdes et contiennent 46 chromosomes organisés en 23 paires (22 paires d'autosomes et 1 paire sexuelle).",
+    "source": "National Human Genome Research Institute",
+    "language": "fr"
+  },
+  {
+    "id": "SCI058",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Quelle découverte majeure Alexander Fleming a-t-il faite par hasard en 1928 ?",
+    "options": [
+      "L'insuline",
+      "La structure de l'ADN",
+      "La pénicilline",
+      "Le vaccin contre la rage"
+    ],
+    "correctAnswer": 2,
+    "hint": "C'est le premier antibiotique largement utilisé en médecine.",
+    "explanation": "En 1928, Alexander Fleming remarqua qu'une moisissure (Penicillium notatum) empêchait la croissance de bactéries, découvrant la pénicilline.",
+    "source": "Nobel Prize Archives — 1945",
+    "language": "fr"
+  },
+  {
+    "id": "SCI059",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "Quel est l'os le plus long et le plus solide du corps humain ?",
+    "options": [
+      "L'humérus",
+      "Le radius",
+      "Le tibia",
+      "Le fémur"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il se situe dans la cuisse.",
+    "explanation": "Le fémur, situé entre la hanche et le genou, est l'os le plus long et le plus résistant du squelette humain.",
+    "source": "Gray's Anatomy",
+    "language": "fr"
+  },
+  {
+    "id": "SCI060",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "Quel organe produit l'insuline pour réguler le taux de glucose dans le sang ?",
+    "options": [
+      "Le pancréas",
+      "La vésicule biliaire",
+      "La thyroïde",
+      "Le foie"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cette hormone est sécrétée par les îlots de Langerhans.",
+    "explanation": "Les cellules bêta des îlots de Langerhans du pancréas sécrètent l'insuline, qui abaisse la glycémie en favorisant l'absorption du glucose.",
+    "source": "NIH — National Institute of Diabetes",
+    "language": "fr"
+  },
+  {
+    "id": "SCI061",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "Combien de cavités (chambres) possède le cœur humain ?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "hint": "On distingue deux oreillettes et deux ventricules.",
+    "explanation": "Le cœur humain comporte quatre cavités : deux oreillettes (droite et gauche) en haut et deux ventricules (droit et gauche) en bas.",
+    "source": "American Heart Association",
+    "language": "fr"
+  },
+  {
+    "id": "SCI062",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "Dans quelle partie du corps se trouve le plus petit os humain, appelé l'étrier ?",
+    "options": [
+      "L'oreille moyenne",
+      "Le nez",
+      "Le petit orteil",
+      "Le poignet"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il participe à la transmission des vibrations sonores.",
+    "explanation": "L'étrier (stapes), long d'environ 3 mm, est l'un des trois osselets de l'oreille moyenne qui transmettent les vibrations du tympan à l'oreille interne.",
+    "source": "Gray's Anatomy",
+    "language": "fr"
+  },
+  {
+    "id": "SCI063",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "Dans un triangle rectangle dont les côtés de l'angle droit mesurent 3 et 4, quelle est la longueur de l'hypoténuse ?",
+    "options": [
+      "6",
+      "5",
+      "5,5",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "hint": "Appliquez le théorème de Pythagore : a² + b² = c².",
+    "explanation": "Selon le théorème de Pythagore, 3² + 4² = 9 + 16 = 25, et √25 = 5. Le triplet (3, 4, 5) est le plus célèbre triplet pythagoricien.",
+    "source": "Éléments d'Euclide",
+    "language": "fr"
+  },
+  {
+    "id": "SCI064",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "Quel nombre vient immédiatement après 13 dans la suite de Fibonacci (1, 1, 2, 3, 5, 8, 13, ...) ?",
+    "options": [
+      "20",
+      "21",
+      "26",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "hint": "Chaque terme est la somme des deux termes précédents.",
+    "explanation": "Dans la suite de Fibonacci, chaque nombre est égal à la somme des deux précédents : 8 + 13 = 21.",
+    "source": "Liber Abaci — Fibonacci (1202)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI065",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "Quelle est la valeur de 2 puissance 10 (2^10) ?",
+    "options": [
+      "1000",
+      "1024",
+      "512",
+      "2048"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'est un nombre emblématique en informatique (1 kibioctet).",
+    "explanation": "2^10 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1024.",
+    "source": "Arithmétique binaire",
+    "language": "fr"
+  },
+  {
+    "id": "SCI066",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "Quelle est la somme des angles intérieurs d'un pentagone convexe ?",
+    "options": [
+      "720°",
+      "360°",
+      "450°",
+      "540°"
+    ],
+    "correctAnswer": 3,
+    "hint": "On utilise la formule (n - 2) × 180° avec n = 5.",
+    "explanation": "Un pentagone (n = 5 côtés) peut être découpé en 3 triangles, donc la somme de ses angles intérieurs vaut (5 - 2) × 180° = 540°.",
+    "source": "Géométrie euclidienne",
+    "language": "fr"
+  },
+  {
+    "id": "SCI067",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Quelle est la formule de la loi d'Ohm reliant la tension (U), la résistance (R) et le courant (I) ?",
+    "options": [
+      "U = R / I",
+      "U = R + I",
+      "U = I / R",
+      "U = R × I"
+    ],
+    "correctAnswer": 3,
+    "hint": "La tension est proportionnelle à l'intensité dans un conducteur ohmique.",
+    "explanation": "La loi d'Ohm, formulée par Georg Simon Ohm en 1827, établit que U = R × I (ou V = I × R).",
+    "source": "Encyclopædia Britannica — Ohm's Law",
+    "language": "fr"
+  },
+  {
+    "id": "SCI068",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Quelle unité du Système international mesure la résistance électrique ?",
+    "options": [
+      "Le siemens",
+      "Le henry",
+      "Le farad",
+      "L'ohm"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son symbole est la lettre grecque oméga majuscule (Ω).",
+    "explanation": "L'ohm (Ω) est défini comme la résistance d'un conducteur traversé par un courant de 1 A sous une tension de 1 V.",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI069",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Quel type de courant électrique est généralement fourni aux prises domestiques dans le monde ?",
+    "options": [
+      "Le courant alternatif (CA)",
+      "Le courant ionique",
+      "Le courant continu (CC)",
+      "Le courant statique"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il change périodiquement de sens (50 Hz ou 60 Hz).",
+    "explanation": "Les réseaux électriques domestiques distribuent du courant alternatif (CA) car sa tension peut être facilement élevée ou abaissée par des transformateurs.",
+    "source": "IEC Electropedia",
+    "language": "fr"
+  },
+  {
+    "id": "SCI070",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Quel composant électronique ne laisse normalement passer le courant électrique que dans un seul sens ?",
+    "options": [
+      "Une résistance",
+      "Un potentiomètre",
+      "Une diode",
+      "Un fusible"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les LED en sont une variante émettant de la lumière.",
+    "explanation": "Une diode est un composant semi-conducteur polarisé qui conduit facilement le courant dans le sens passant et le bloque dans le sens inverse.",
+    "source": "Encyclopædia Britannica — Diode",
+    "language": "fr"
+  },
+  {
+    "id": "SCI071",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Quelle couche de l'atmosphère contient l'essentiel de la couche d'ozone protégeant la Terre des rayons UV ?",
+    "options": [
+      "La mésosphère",
+      "La troposphère",
+      "La stratosphère",
+      "La thermosphère"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle se situe juste au-dessus de la troposphère.",
+    "explanation": "Environ 90 % de l'ozone atmosphérique se trouve dans la stratosphère (entre 15 et 35 km d'altitude), où il absorbe une grande partie des rayons ultraviolets nocifs.",
+    "source": "NOAA / NASA Ozone Watch",
+    "language": "fr"
+  },
+  {
+    "id": "SCI072",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Quel type de roche se forme par refroidissement et solidification du magma ou de la lave ?",
+    "options": [
+      "Une roche sédimentaire",
+      "Une roche calcaire",
+      "Une roche magmatique (ignée)",
+      "Une roche métamorphique"
+    ],
+    "correctAnswer": 2,
+    "hint": "Le granit et le basalte en sont deux exemples connus.",
+    "explanation": "Les roches magmatiques (ou ignées) résultent du refroidissement du magma en profondeur (granit) ou de la lave en surface (basalte).",
+    "source": "USGS — Rock Types",
+    "language": "fr"
+  },
+  {
+    "id": "SCI073",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Quel instrument scientifique mesure la pression atmosphérique ?",
+    "options": [
+      "L'hygromètre",
+      "Le sismographe",
+      "Le pluviomètre",
+      "Le baromètre"
+    ],
+    "correctAnswer": 3,
+    "hint": "Evangelista Torricelli en a inventé le premier modèle au mercure en 1643.",
+    "explanation": "Le baromètre mesure la pression exercée par l'atmosphère, un paramètre essentiel pour prévoir l'évolution du temps.",
+    "source": "Organisation météorologique mondiale (OMM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI074",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Sur l'échelle de Mohs, quel est le minéral naturel le plus dur, classé au niveau 10 ?",
+    "options": [
+      "Le corindon",
+      "La topaze",
+      "Le diamant",
+      "Le quartz"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il est composé d'atomes de carbone organisés en réseau cristallin tétraédrique.",
+    "explanation": "L'échelle de Mohs classe la dureté relative des minéraux de 1 (talc) à 10 (diamant), le diamant étant le minéral naturel le plus dur.",
+    "source": "USGS — Mohs Hardness Scale",
+    "language": "fr"
+  },
+  {
+    "id": "SCI075",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Comment appelle-t-on le point en profondeur dans la croûte terrestre où un séisme prend naissance ?",
+    "options": [
+      "La dorsale",
+      "L'épicentre",
+      "L'hypocentre (ou foyer)",
+      "Le cratère"
+    ],
+    "correctAnswer": 2,
+    "hint": "L'épicentre est le point situé juste à la verticale en surface.",
+    "explanation": "L'hypocentre (ou foyer sismique) est le lieu souterrain où la rupture de la roche se déclenche ; l'épicentre est sa projection à la surface.",
+    "source": "USGS Earthquake Hazards Program",
+    "language": "fr"
+  },
+  {
+    "id": "SCI076",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "Quelle limite théorique fixe la masse maximale d'une étoile naine blanche stable à environ 1,4 masse solaire ?",
+    "options": [
+      "Le rayon de Schwarzschild",
+      "La limite d'Eddington",
+      "La limite de Roche",
+      "La limite de Chandrasekhar"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle porte le nom d'un astrophysicien indo-américain prix Nobel de physique en 1983.",
+    "explanation": "Subrahmanyan Chandrasekhar a démontré qu'au-delà d'environ 1,4 masse solaire, la pression de dégénérescence électronique ne suffit plus à soutenir une naine blanche.",
+    "source": "Nobel Prize Archives — 1983",
+    "language": "fr"
+  },
+  {
+    "id": "SCI077",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "Quelle est la lune la plus grande du Système solaire, plus volumineuse même que la planète Mercure ?",
+    "options": [
+      "Titan",
+      "Triton",
+      "Ganymède",
+      "Callisto"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle orbite autour de Jupiter et possède son propre champ magnétique.",
+    "explanation": "Ganymède, satellite de Jupiter, mesure environ 5 268 km de diamètre (contre 4 879 km pour Mercure) et est la seule lune connue générant sa propre magnétosphère.",
+    "source": "NASA / ESA JUICE Mission",
+    "language": "fr"
+  },
+  {
+    "id": "SCI078",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "Quel phénomène désigne le décalage vers le rouge de la lumière des galaxies lointaines dû à l'expansion de l'Univers ?",
+    "options": [
+      "L'effet Zeeman",
+      "Le décalage vers le rouge cosmologique",
+      "L'effet Compton",
+      "La parallaxe annuelle"
+    ],
+    "correctAnswer": 1,
+    "hint": "Edwin Hubble a établi sa relation avec la distance des galaxies en 1929.",
+    "explanation": "L'expansion de l'espace étire la longueur d'onde de la lumière voyageant depuis les galaxies lointaines, la décalant vers le rouge du spectre.",
+    "source": "NASA / ESA Hubble",
+    "language": "fr"
+  },
+  {
+    "id": "SCI079",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on le rayonnement électromagnétique fossile émis environ 380 000 ans après le Big Bang ?",
+    "options": [
+      "Le rayonnement Tcherenkov",
+      "Le fond diffus cosmologique",
+      "Le rayonnement Hawking",
+      "Le vent solaire"
+    ],
+    "correctAnswer": 1,
+    "hint": "Arno Penzias et Robert Wilson l'ont détecté en 1964.",
+    "explanation": "Le fond diffus cosmologique (CMB) est un rayonnement micro-onde quasi uniforme à 2,725 K, vestige de l'époque de la recombinaison.",
+    "source": "ESA Planck Mission / Nobel Prize 1978",
+    "language": "fr"
+  },
+  {
+    "id": "SCI080",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "Quel principe de mécanique quantique, formulé en 1927, stipule qu'on ne peut connaître simultanément avec une précision arbitraire la position et la quantité de mouvement d'une particule ?",
+    "options": [
+      "Le principe d'incertitude de Heisenberg",
+      "Le principe de Fermat",
+      "Le principe d'exclusion de Pauli",
+      "Le principe de Pascal"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il s'exprime par l'inégalité Δx · Δp ≥ ħ / 2.",
+    "explanation": "Werner Heisenberg a établi en 1927 cette limite fondamentale intrinsèque aux systèmes quantiques, indépendante de la qualité des instruments.",
+    "source": "Nobel Prize Archives — 1932",
+    "language": "fr"
+  },
+  {
+    "id": "SCI081",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "Pour quelle explication théorique Albert Einstein a-t-il reçu le prix Nobel de physique en 1921 ?",
+    "options": [
+      "La loi de l'effet photoélectrique",
+      "La fission nucléaire",
+      "La relativité générale",
+      "La relativité restreinte"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle introduit le concept de quanta de lumière (photons).",
+    "explanation": "Le comité Nobel a récompensé Einstein en 1921 notamment pour sa découverte de la loi de l'effet photoélectrique (1905), pilier de la physique quantique.",
+    "source": "Nobel Prize Archives — 1921",
+    "language": "fr"
+  },
+  {
+    "id": "SCI082",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "Quelle grandeur thermodynamique mesure le degré de désordre ou le nombre de micro-états accessibles d'un système ?",
+    "options": [
+      "L'enthalpie",
+      "L'entropie",
+      "La capacité calorifique",
+      "La conductivité thermique"
+    ],
+    "correctAnswer": 1,
+    "hint": "Selon le deuxième principe de la thermodynamique, elle ne diminue jamais dans un système isolé.",
+    "explanation": "L'entropie (S = kB ln Ω selon Ludwig Boltzmann) quantifie la dispersion de l'énergie et croît irréversiblement dans tout système isolé.",
+    "source": "Encyclopædia Britannica — Entropy",
+    "language": "fr"
+  },
+  {
+    "id": "SCI083",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "Quelle est la valeur approximative du nombre d'Avogadro (nombre d'entités dans une mole) ?",
+    "options": [
+      "3,142 × 10^23",
+      "6,022 × 10^23",
+      "1,602 × 10^19",
+      "9,81 × 10^23"
+    ],
+    "correctAnswer": 1,
+    "hint": "Depuis la révision du SI en 2019, sa valeur est fixée exactement.",
+    "explanation": "La constante d'Avogadro vaut exactement 6,02214076 × 10^23 mol^-1, définissant le nombre de particules élémentaires dans une mole.",
+    "source": "BIPM — SI Brochure (2019)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI084",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "Quel élément chimique possède l'électronégativité la plus élevée sur l'échelle de Pauling ?",
+    "options": [
+      "L'oxygène",
+      "Le chlore",
+      "L'hélium",
+      "Le fluor"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est l'halogène le plus léger (numéro atomique 9).",
+    "explanation": "Avec une valeur de 3,98 sur l'échelle de Pauling, le fluor (F) est l'élément chimique le plus électronégatif, attirant très fortement les électrons.",
+    "source": "IUPAC / Pauling Scale",
+    "language": "fr"
+  },
+  {
+    "id": "SCI085",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "Quel nom donne-t-on à des atomes d'un même élément chimique qui possèdent un nombre différent de neutrons ?",
+    "options": [
+      "Des isotopes",
+      "Des allotropes",
+      "Des isomères",
+      "Des ions"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le carbone 12 et le carbone 14 en sont un exemple célèbre.",
+    "explanation": "Les isotopes d'un élément ont le même numéro atomique (nombre de protons) mais des nombres de masse différents en raison du nombre de neutrons.",
+    "source": "IUPAC Gold Book — Isotope",
+    "language": "fr"
+  },
+  {
+    "id": "SCI086",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "Dans une molécule d'ADN double brin, à quelle base azotée la guanine (G) s'apparie-t-elle systématiquement ?",
+    "options": [
+      "La thymine (T)",
+      "L'uracile (U)",
+      "L'adénine (A)",
+      "La cytosine (C)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cet appariement fait intervenir trois liaisons hydrogène.",
+    "explanation": "Selon les règles de complémentarité de Chargaff et Watson-Crick, la guanine (G) s'apparie toujours avec la cytosine (C) et l'adénine (A) avec la thymine (T).",
+    "source": "National Human Genome Research Institute",
+    "language": "fr"
+  },
+  {
+    "id": "SCI087",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "Quelle technique de laboratoire, inventée par Kary Mullis en 1983, permet d'amplifier rapidement un segment d'ADN ?",
+    "options": [
+      "L'électrophorèse sur gel",
+      "La PCR (réaction en chaîne par polymérase)",
+      "La chromatographie liquide",
+      "La centrifugation différentielle"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle a été largement médiatisée pour les tests diagnostiques viraux.",
+    "explanation": "La PCR (Polymerase Chain Reaction) produit des millions de copies d'une séquence précise d'ADN grâce à des cycles thermiques répétés.",
+    "source": "Nobel Prize Archives — 1993",
+    "language": "fr"
+  },
+  {
+    "id": "SCI088",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "Quel type de division cellulaire produit des gamètes haploïdes (contenant la moitié des chromosomes) ?",
+    "options": [
+      "Le bourgeonnement",
+      "La méiose",
+      "La mitose",
+      "La scissiparité"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle comporte deux divisions successives et favorise la diversité génétique.",
+    "explanation": "La méiose réduit de moitié le nombre de chromosomes (de 2n à n) pour former les cellules reproductrices (spermatozoïdes et ovules).",
+    "source": "Campbell Biology",
+    "language": "fr"
+  },
+  {
+    "id": "SCI089",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "Quelle structure du cerveau joue un rôle central dans la consolidation de la mémoire à long terme et l'orientation spatiale ?",
+    "options": [
+      "Le cervelet",
+      "Le bulbe rachidien",
+      "L'hippocampe",
+      "L'hypophyse"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom évoque un petit poisson marin à la forme recourbée.",
+    "explanation": "Situé dans le lobe temporal médial, l'hippocampe est essentiel à la formation de nouveaux souvenirs déclaratifs et à la navigation spatiale.",
+    "source": "NIH — National Institute of Neurological Disorders",
+    "language": "fr"
+  },
+  {
+    "id": "SCI090",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "Quel est le groupe sanguin considéré comme « donneur universel » de globules rouges dans le système ABO/Rhésus ?",
+    "options": [
+      "A négatif (A-)",
+      "O positif (O+)",
+      "AB positif (AB+)",
+      "O négatif (O-)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ses globules rouges ne portent ni antigènes A, ni B, ni facteur RhD.",
+    "explanation": "Les globules rouges du groupe O- étant dépourvus d'antigènes A, B et RhD, ils minimisent le risque de réaction immunitaire lors d'une transfusion d'urgence.",
+    "source": "OMS / Croix-Rouge internationale",
+    "language": "fr"
+  },
+  {
+    "id": "SCI091",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "Quelle unité fonctionnelle microscopique filtre le sang à l'intérieur des reins pour former l'urine ?",
+    "options": [
+      "Le sarcomère",
+      "L'hépatocyte",
+      "Le néphron",
+      "L'alvéole"
+    ],
+    "correctAnswer": 2,
+    "hint": "Chaque rein humain en contient environ un million.",
+    "explanation": "Le néphron, composé du glomérule et du tubule rénal, assure la filtration du plasma sanguin, la réabsorption et la sécrétion menant à l'urine.",
+    "source": "NIH — National Institute of Diabetes and Kidney Diseases",
+    "language": "fr"
+  },
+  {
+    "id": "SCI092",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "Quelle identité célèbre de Leonhard Euler relie les cinq constantes fondamentales e, i, π, 1 et 0 ?",
+    "options": [
+      "π^(ie) + 1 = 0",
+      "e^(π) + i = 0",
+      "e^(iπ) + 1 = 0",
+      "e^(iπ) - 1 = 0"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle découle de la formule d'Euler e^(ix) = cos(x) + i sin(x) pour x = π.",
+    "explanation": "En posant x = π dans e^(ix) = cos(x) + i sin(x), on obtient e^(iπ) = -1 + 0i, soit e^(iπ) + 1 = 0.",
+    "source": "Introductio in analysin infinitorum — Euler (1748)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI093",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "Quelle est la dérivée de la fonction f(x) = ln(x) pour x > 0 ?",
+    "options": [
+      "e^x",
+      "-1 / x²",
+      "x · ln(x)",
+      "1 / x"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est l'inverse de la variable x.",
+    "explanation": "La dérivée du logarithme népérien ln(x) par rapport à x est 1/x pour tout réel strictement positif x.",
+    "source": "Analyse réelle — Calcul différentiel",
+    "language": "fr"
+  },
+  {
+    "id": "SCI094",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "Quel théorème, démontré par Andrew Wiles en 1994, affirme qu'il n'existe pas d'entiers strictement positifs x, y, z tels que x^n + y^n = z^n pour tout entier n > 2 ?",
+    "options": [
+      "La conjecture de Goldbach",
+      "Le dernier théorème de Fermat",
+      "Le théorème de Gödel",
+      "Le théorème des quatre couleurs"
+    ],
+    "correctAnswer": 1,
+    "hint": "Pierre de Fermat l'avait annoté dans la marge d'un livre en 1637.",
+    "explanation": "Resté sans démonstration pendant 358 ans, le dernier théorème de Fermat a été prouvé par Andrew Wiles (avec Richard Taylor) en 1994-1995.",
+    "source": "Annals of Mathematics (1995)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI095",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "Quelle est l'unité du Système international de la capacité électrique ?",
+    "options": [
+      "Le weber",
+      "Le coulomb",
+      "Le farad",
+      "Le henry"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle rend hommage à Michael Faraday.",
+    "explanation": "Le farad (symbole F) correspond à une capacité stockant une charge de 1 coulomb sous une différence de potentiel de 1 volt (1 F = 1 C/V).",
+    "source": "Bureau international des poids et mesures (BIPM)",
+    "language": "fr"
+  },
+  {
+    "id": "SCI096",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "Dans un circuit en parallèle composé de deux résistances identiques de 10 Ω chacune, quelle est la résistance équivalente ?",
+    "options": [
+      "10 Ω",
+      "20 Ω",
+      "5 Ω",
+      "2,5 Ω"
+    ],
+    "correctAnswer": 2,
+    "hint": "En parallèle, on additionne les inverses : 1/Req = 1/R1 + 1/R2.",
+    "explanation": "1/Req = 1/10 + 1/10 = 2/10 = 1/5, donc la résistance équivalente Req vaut 5 Ω.",
+    "source": "Électrocinétique fondamentale",
+    "language": "fr"
+  },
+  {
+    "id": "SCI097",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "Quelle propriété remarquable caractérise un matériau supraconducteur refroidi au-dessous de sa température critique ?",
+    "options": [
+      "Une tension constante sans générateur",
+      "Une résistance électrique exactement nulle",
+      "L'absence totale de champ magnétique dans l'air",
+      "Une résistance électrique infinie"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle s'accompagne de l'effet Meissner (expulsion du champ magnétique).",
+    "explanation": "Découverte par Heike Kamerlingh Onnes en 1911, la supraconductivité annule totalement la résistance électrique d'un matériau sous sa température critique.",
+    "source": "Nobel Prize Archives — 1913",
+    "language": "fr"
+  },
+  {
+    "id": "SCI098",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "Comment appelle-t-on la discontinuité sismique qui sépare la croûte terrestre du manteau supérieur ?",
+    "options": [
+      "La faille de San Andreas",
+      "La discontinuité de Lehmann",
+      "La discontinuité de Gutenberg",
+      "La discontinuité de Mohorovičić (Moho)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle porte le nom du sismologue croate qui l'a découverte en 1909.",
+    "explanation": "Andrija Mohorovičić identifia en 1909 cette limite (le Moho) où la vitesse des ondes sismiques augmente brusquement entre la croûte et le manteau.",
+    "source": "USGS — Interior of the Earth",
+    "language": "fr"
+  },
+  {
+    "id": "SCI099",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "Quel isotope radioactif est utilisé pour dater les restes organiques archéologiques jusqu'à environ 50 000 ans ?",
+    "options": [
+      "Le carbone 14",
+      "Le cobalt 60",
+      "Le potassium 40",
+      "L'uranium 238"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa demi-vie est d'environ 5 730 ans.",
+    "explanation": "La datation par le radiocarbone (carbone 14, demi-vie ≈ 5 730 ans), mise au point par Willard Libby, permet de dater les matières organiques anciennes.",
+    "source": "Nobel Prize Archives — 1960",
+    "language": "fr"
+  },
+  {
+    "id": "SCI100",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "Quelle force apparente, due à la rotation de la Terre, dévie les vents et les courants océaniques vers la droite dans l'hémisphère Nord ?",
+    "options": [
+      "La force de Coriolis",
+      "La poussée d'Archimède",
+      "La force de Laplace",
+      "La force centripète"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle explique le sens de rotation opposé des cyclones entre les deux hémisphères.",
+    "explanation": "Décrite par Gaspard-Gustave Coriolis en 1835, cette force inertielle dévie les masses d'air et d'eau en mouvement vers la droite au Nord et vers la gauche au Sud.",
+    "source": "NOAA — Coriolis Effect",
+    "language": "fr"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "SCI001",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Earth"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is also the smallest planet in the Solar System.",
+    "explanation": "Mercury orbits at an average distance of about 58 million kilometers from the Sun, making it the innermost planet.",
+    "source": "NASA Solar System Exploration",
+    "language": "en"
+  },
+  {
+    "id": "SCI002",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "Which planet is nicknamed the 'Red Planet'?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its color comes from iron oxide on its surface.",
+    "explanation": "Mars appears reddish because its surface soil and dust are rich in iron oxide (rust).",
+    "source": "NASA Mars Exploration",
+    "language": "en"
+  },
+  {
+    "id": "SCI003",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "What is the largest planet in the Solar System?",
+    "options": [
+      "Uranus",
+      "Jupiter",
+      "Saturn",
+      "Neptune"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is famous for its Great Red Spot.",
+    "explanation": "Jupiter is a gas giant with an equatorial diameter of about 143,000 km, more than 11 times that of Earth.",
+    "source": "NASA Solar System Exploration",
+    "language": "en"
+  },
+  {
+    "id": "SCI004",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "How many major planets are in the Solar System according to the International Astronomical Union?",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "hint": "Pluto was reclassified as a dwarf planet in 2006.",
+    "explanation": "Since 2006, the IAU recognizes 8 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.",
+    "source": "International Astronomical Union (IAU)",
+    "language": "en"
+  },
+  {
+    "id": "SCI005",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "What is the name of the galaxy that contains our Solar System?",
+    "options": [
+      "Sombrero Galaxy",
+      "The Milky Way",
+      "Andromeda",
+      "Triangulum Galaxy"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name refers to the pale band of light seen across the night sky.",
+    "explanation": "The Solar System lies in a spiral arm of the Milky Way, a barred spiral galaxy containing hundreds of billions of stars.",
+    "source": "ESA / NASA",
+    "language": "en"
+  },
+  {
+    "id": "SCI006",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "easy",
+    "question": "What is Earth's only natural satellite?",
+    "options": [
+      "The Moon",
+      "Europa",
+      "Phobos",
+      "Titan"
+    ],
+    "correctAnswer": 0,
+    "hint": "It directly drives ocean tides on Earth.",
+    "explanation": "The Moon orbits Earth roughly every 27.3 days and its gravitational pull is the main driver of ocean tides.",
+    "source": "NASA Earth & Moon Fact Sheet",
+    "language": "en"
+  },
+  {
+    "id": "SCI007",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Which force keeps the planets in orbit around the Sun?",
+    "options": [
+      "Buoyancy",
+      "Magnetism",
+      "Gravity",
+      "Friction"
+    ],
+    "correctAnswer": 2,
+    "hint": "Isaac Newton formulated its universal law.",
+    "explanation": "Gravity is the attractive force between objects with mass, keeping planets in elliptical orbits around the Sun.",
+    "source": "Isaac Newton — Principia",
+    "language": "en"
+  },
+  {
+    "id": "SCI008",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "At what temperature does pure water boil at sea level (standard atmospheric pressure)?",
+    "options": [
+      "120 °C",
+      "100 °C",
+      "80 °C",
+      "90 °C"
+    ],
+    "correctAnswer": 1,
+    "hint": "It defines the upper reference point of the Celsius scale.",
+    "explanation": "At standard atmospheric pressure (1013.25 hPa), pure water boils and transitions to steam at 100 °C.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI009",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "What is the SI unit used to measure force?",
+    "options": [
+      "Pascal",
+      "Newton",
+      "Watt",
+      "Joule"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after a famous 17th-century English physicist.",
+    "explanation": "The newton (symbol N) is the SI unit of force, defined as the force needed to accelerate 1 kilogram by 1 m/s².",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI010",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Which of these travels fastest in a vacuum?",
+    "options": [
+      "Sound",
+      "Light",
+      "Wind",
+      "Seismic waves"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its speed is nearly 300,000 kilometers per second.",
+    "explanation": "Light travels through a vacuum at exactly 299,792,458 m/s, whereas mechanical waves like sound cannot travel in a vacuum at all.",
+    "source": "CODATA / BIPM",
+    "language": "en"
+  },
+  {
+    "id": "SCI011",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "easy",
+    "question": "Which state of matter has both a definite shape and a definite volume?",
+    "options": [
+      "Plasma",
+      "Gas",
+      "Solid",
+      "Liquid"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its particles are tightly packed in fixed positions.",
+    "explanation": "In a solid, particles are closely bound in fixed arrangements, giving the material a definite shape and volume.",
+    "source": "Encyclopædia Britannica — States of Matter",
+    "language": "en"
+  },
+  {
+    "id": "SCI012",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "What is the chemical formula of water?",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "correctAnswer": 0,
+    "hint": "It consists of two hydrogen atoms and one oxygen atom.",
+    "explanation": "Each water molecule is made of two hydrogen atoms covalently bonded to a single oxygen atom: H2O.",
+    "source": "IUPAC",
+    "language": "en"
+  },
+  {
+    "id": "SCI013",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for gold on the periodic table?",
+    "options": [
+      "Gd",
+      "Ag",
+      "Fe",
+      "Au"
+    ],
+    "correctAnswer": 3,
+    "hint": "It comes from the Latin word 'aurum'.",
+    "explanation": "Gold has the chemical symbol Au (atomic number 79), derived from the Latin word 'aurum'.",
+    "source": "IUPAC Periodic Table",
+    "language": "en"
+  },
+  {
+    "id": "SCI014",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "Which gas makes up about 78% of Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Argon",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is far more abundant than the oxygen we breathe.",
+    "explanation": "Dry air in Earth's atmosphere consists of about 78% nitrogen (N2), 21% oxygen (O2), and 1% argon and trace gases.",
+    "source": "NOAA / NASA Earth Fact Sheet",
+    "language": "en"
+  },
+  {
+    "id": "SCI015",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "What is the atomic number of hydrogen, the first element on the periodic table?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its most common nucleus contains only a single proton.",
+    "explanation": "Hydrogen has one proton in its nucleus, giving it atomic number 1, making it the lightest chemical element.",
+    "source": "IUPAC Periodic Table",
+    "language": "en"
+  },
+  {
+    "id": "SCI016",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "easy",
+    "question": "What is the chemical formula of common table salt?",
+    "options": [
+      "KCl",
+      "NaCl",
+      "CaCO3",
+      "HCl"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its chemical name is sodium chloride.",
+    "explanation": "Common table salt is sodium chloride (NaCl), formed from sodium (Na+) and chloride (Cl-) ions.",
+    "source": "Encyclopædia Britannica — Sodium Chloride",
+    "language": "en"
+  },
+  {
+    "id": "SCI017",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "By what process do green plants make their own food using sunlight?",
+    "options": [
+      "Photosynthesis",
+      "Mitosis",
+      "Fermentation",
+      "Germination"
+    ],
+    "correctAnswer": 0,
+    "hint": "The word literally means 'putting together with light'.",
+    "explanation": "Photosynthesis converts light energy, water, and carbon dioxide into glucose and releases oxygen.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "SCI018",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "What is the basic structural and functional unit of all living organisms?",
+    "options": [
+      "The molecule",
+      "The organ",
+      "The tissue",
+      "The cell"
+    ],
+    "correctAnswer": 3,
+    "hint": "Single-celled organisms like bacteria consist of just one.",
+    "explanation": "Cell theory states that all living organisms are composed of one or more cells, the fundamental units of life.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "SCI019",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Which pigment gives plant leaves their green color?",
+    "options": [
+      "Hemoglobin",
+      "Carotene",
+      "Chlorophyll",
+      "Melanin"
+    ],
+    "correctAnswer": 2,
+    "hint": "It captures light energy for photosynthesis.",
+    "explanation": "Chlorophyll absorbs red and blue wavelengths of light while reflecting green light, giving leaves their green appearance.",
+    "source": "Encyclopædia Britannica — Chlorophyll",
+    "language": "en"
+  },
+  {
+    "id": "SCI020",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "Which molecule carries genetic information in most living organisms?",
+    "options": [
+      "Collagen",
+      "ATP",
+      "Glucose",
+      "DNA"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is famous for its double-helix shape.",
+    "explanation": "Deoxyribonucleic acid (DNA) stores the hereditary instructions that guide the growth, development, and functioning of organisms.",
+    "source": "National Human Genome Research Institute",
+    "language": "en"
+  },
+  {
+    "id": "SCI021",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "easy",
+    "question": "What do we call an animal that eats only plants?",
+    "options": [
+      "A herbivore",
+      "A scavenger",
+      "A carnivore",
+      "An omnivore"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cows and rabbits are classic examples.",
+    "explanation": "Herbivores feed exclusively on plant matter such as leaves, grasses, fruits, or seeds.",
+    "source": "Encyclopædia Britannica — Herbivore",
+    "language": "en"
+  },
+  {
+    "id": "SCI022",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Which organ pumps blood throughout the human body?",
+    "options": [
+      "The liver",
+      "The lungs",
+      "The kidneys",
+      "The heart"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is a hollow muscular organ located in the chest.",
+    "explanation": "The heart beats roughly 60 to 100 times per minute at rest, pumping oxygenated blood through the circulatory system.",
+    "source": "WHO / Gray's Anatomy",
+    "language": "en"
+  },
+  {
+    "id": "SCI023",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Approximately how many bones are in the adult human skeleton?",
+    "options": [
+      "256",
+      "150",
+      "206",
+      "306"
+    ],
+    "correctAnswer": 2,
+    "hint": "Babies are born with more, as several fuse during growth.",
+    "explanation": "An adult human skeleton has 206 bones; infants start with around 270 bones that gradually fuse during childhood.",
+    "source": "Gray's Anatomy",
+    "language": "en"
+  },
+  {
+    "id": "SCI024",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "What is the largest organ of the human body by surface area and weight?",
+    "options": [
+      "The skin",
+      "The small intestine",
+      "The liver",
+      "The brain"
+    ],
+    "correctAnswer": 0,
+    "hint": "It forms the outer protective covering of the entire body.",
+    "explanation": "The skin covers about 1.5 to 2 square meters in adults and serves as the body's primary protective barrier.",
+    "source": "National Institutes of Health (NIH)",
+    "language": "en"
+  },
+  {
+    "id": "SCI025",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Which organs are primarily responsible for gas exchange (oxygen and CO2) during breathing?",
+    "options": [
+      "The spleen",
+      "The lungs",
+      "The kidneys",
+      "The stomach"
+    ],
+    "correctAnswer": 1,
+    "hint": "There are two of them inside the rib cage.",
+    "explanation": "In the tiny alveoli of the lungs, oxygen passes into the bloodstream while carbon dioxide is expelled.",
+    "source": "NIH — National Heart, Lung, and Blood Institute",
+    "language": "en"
+  },
+  {
+    "id": "SCI026",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "easy",
+    "question": "Which blood cells carry oxygen throughout the body?",
+    "options": [
+      "Neurons",
+      "Platelets",
+      "White blood cells",
+      "Red blood cells"
+    ],
+    "correctAnswer": 3,
+    "hint": "They are rich in hemoglobin.",
+    "explanation": "Red blood cells (erythrocytes) contain hemoglobin, an iron-rich protein that binds and transports oxygen from the lungs to tissues.",
+    "source": "American Society of Hematology",
+    "language": "en"
+  },
+  {
+    "id": "SCI027",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the sum of the interior angles of a triangle in Euclidean geometry?",
+    "options": [
+      "270°",
+      "180°",
+      "360°",
+      "90°"
+    ],
+    "correctAnswer": 1,
+    "hint": "It equals a straight angle.",
+    "explanation": "In flat Euclidean geometry, the three interior angles of any triangle always add up to exactly 180 degrees.",
+    "source": "Euclid's Elements, Book I",
+    "language": "en"
+  },
+  {
+    "id": "SCI028",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the only even prime number?",
+    "options": [
+      "4",
+      "6",
+      "2",
+      "0"
+    ],
+    "correctAnswer": 2,
+    "hint": "Every other even number greater than it is divisible by it.",
+    "explanation": "A prime number has exactly two positive divisors: 1 and itself. Only 2 is both even and prime.",
+    "source": "Encyclopædia Britannica — Prime Number",
+    "language": "en"
+  },
+  {
+    "id": "SCI029",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the approximate value of pi (π) rounded to two decimal places?",
+    "options": [
+      "3.14",
+      "3.12",
+      "3.18",
+      "3.41"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the ratio of a circle's circumference to its diameter.",
+    "explanation": "Pi (π ≈ 3.14159...) is a mathematical constant defined as the ratio of a circle's circumference to its diameter.",
+    "source": "Wolfram MathWorld — Pi",
+    "language": "en"
+  },
+  {
+    "id": "SCI030",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "What is the square root of 144?",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correctAnswer": 3,
+    "hint": "Multiply this number by itself to get 144.",
+    "explanation": "Since 12 × 12 = 144, the principal square root of 144 is 12.",
+    "source": "Elementary Arithmetic",
+    "language": "en"
+  },
+  {
+    "id": "SCI031",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "easy",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "hint": "Honeycomb cells in beehives have this shape.",
+    "explanation": "From the Greek 'hexa' (six), a hexagon is a polygon with exactly 6 sides and 6 vertices.",
+    "source": "Encyclopædia Britannica — Hexagon",
+    "language": "en"
+  },
+  {
+    "id": "SCI032",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Which unit is used to measure electric voltage?",
+    "options": [
+      "Volt",
+      "Watt",
+      "Ampere",
+      "Ohm"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is named after Italian physicist Alessandro Volta.",
+    "explanation": "The volt (symbol V) is the SI unit of electric potential difference (voltage), named after Alessandro Volta.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI033",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Which of these materials is an excellent conductor of electricity?",
+    "options": [
+      "Dry wood",
+      "Copper",
+      "Rubber",
+      "Glass"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is used in most household electrical wiring.",
+    "explanation": "Copper has abundant free electrons, giving it very high electrical conductivity and making it ideal for electrical wires.",
+    "source": "Encyclopædia Britannica — Electrical Conductor",
+    "language": "en"
+  },
+  {
+    "id": "SCI034",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Which subatomic particle carries a negative electric charge?",
+    "options": [
+      "Electron",
+      "Photon",
+      "Neutron",
+      "Proton"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its flow through a metal wire creates an electric current.",
+    "explanation": "Electrons carry a negative elementary charge, whereas protons are positively charged and neutrons have no charge.",
+    "source": "Encyclopædia Britannica — Electron",
+    "language": "en"
+  },
+  {
+    "id": "SCI035",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Which unit measures electric current?",
+    "options": [
+      "Coulomb",
+      "Volt",
+      "Ampere",
+      "Joule"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is named after French physicist André-Marie Ampère.",
+    "explanation": "The ampere (symbol A) is the SI base unit of electric current, measuring the rate of flow of electric charge.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI036",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "easy",
+    "question": "Which component is used to intentionally open or close an electric circuit?",
+    "options": [
+      "A capacitor",
+      "An inductor",
+      "A resistor",
+      "A switch"
+    ],
+    "correctAnswer": 3,
+    "hint": "You flip one every time you turn a light on or off.",
+    "explanation": "A switch breaks or completes the conducting path in a circuit, allowing current flow to be turned off or on.",
+    "source": "IEC Electropedia",
+    "language": "en"
+  },
+  {
+    "id": "SCI037",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "What is the process called when liquid water turns into water vapor?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Freezing",
+      "Melting"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is how wet clothes dry in the sun.",
+    "explanation": "Evaporation is the transition of water from liquid to gas at the surface, a key stage in Earth's water cycle.",
+    "source": "USGS Water Science School",
+    "language": "en"
+  },
+  {
+    "id": "SCI038",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Which weather instrument measures air temperature?",
+    "options": [
+      "Hygrometer",
+      "Barometer",
+      "Thermometer",
+      "Anemometer"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its name comes from the Greek 'thermos' (heat).",
+    "explanation": "A thermometer measures temperature, whereas a barometer measures air pressure and an anemometer measures wind speed.",
+    "source": "World Meteorological Organization (WMO)",
+    "language": "en"
+  },
+  {
+    "id": "SCI039",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Which outermost solid layer of Earth forms the continents and ocean floors?",
+    "options": [
+      "The crust",
+      "The inner core",
+      "The asthenosphere",
+      "The outer core"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the thinnest and topmost rocky layer of our planet.",
+    "explanation": "Earth's crust is 5 to 70 km thick and forms the solid outer rocky shell of continents and ocean basins.",
+    "source": "USGS — Inside the Earth",
+    "language": "en"
+  },
+  {
+    "id": "SCI040",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "easy",
+    "question": "Which renewable energy source uses the power of wind to generate electricity?",
+    "options": [
+      "Nuclear energy",
+      "Geothermal energy",
+      "Tidal energy",
+      "Wind energy"
+    ],
+    "correctAnswer": 3,
+    "hint": "Large turbines with rotating blades harness it.",
+    "explanation": "Wind turbines convert the kinetic energy of moving air into mechanical rotation and then into electrical energy.",
+    "source": "International Energy Agency (IEA)",
+    "language": "en"
+  },
+  {
+    "id": "SCI041",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Which is the hottest planet in the Solar System?",
+    "options": [
+      "Jupiter",
+      "Venus",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is not the closest to the Sun, but it has a very thick atmosphere.",
+    "explanation": "Although Mercury is closer to the Sun, Venus reaches about 465 °C at its surface because of a runaway greenhouse effect from dense CO2.",
+    "source": "NASA Solar System Exploration",
+    "language": "en"
+  },
+  {
+    "id": "SCI042",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "What is the largest natural satellite of Saturn?",
+    "options": [
+      "Titan",
+      "Io",
+      "Ganymede",
+      "Enceladus"
+    ],
+    "correctAnswer": 0,
+    "hint": "It has a dense atmosphere and lakes of liquid hydrocarbons.",
+    "explanation": "Titan is Saturn's largest moon (about 5,150 km across) and the only moon in the Solar System with a thick atmosphere.",
+    "source": "NASA Cassini-Huygens Mission",
+    "language": "en"
+  },
+  {
+    "id": "SCI043",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "Approximately how long does sunlight take to reach Earth?",
+    "options": [
+      "8 minutes and 20 seconds",
+      "1 hour",
+      "24 minutes",
+      "1 minute and 30 seconds"
+    ],
+    "correctAnswer": 0,
+    "hint": "Earth is about 150 million kilometers from the Sun.",
+    "explanation": "Traveling at nearly 300,000 km/s, light covers 1 astronomical unit (149.6 million km) in roughly 499 seconds, or about 8 minutes 20 seconds.",
+    "source": "NASA Sun Fact Sheet",
+    "language": "en"
+  },
+  {
+    "id": "SCI044",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "What is the closest known star to the Solar System after the Sun?",
+    "options": [
+      "Proxima Centauri",
+      "Vega",
+      "Betelgeuse",
+      "Sirius"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is a red dwarf located about 4.24 light-years away.",
+    "explanation": "Proxima Centauri is part of the Alpha Centauri system and lies approximately 4.24 light-years from Earth.",
+    "source": "ESO / NASA",
+    "language": "en"
+  },
+  {
+    "id": "SCI045",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "On which planet is Olympus Mons, the tallest known volcano in the Solar System, located?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Earth",
+      "Venus"
+    ],
+    "correctAnswer": 0,
+    "hint": "This shield volcano rises more than 21 km high.",
+    "explanation": "Olympus Mons on Mars stands about 21.9 km high—more than twice the height of Mount Everest above sea level.",
+    "source": "NASA Mars Reconnaissance Orbiter",
+    "language": "en"
+  },
+  {
+    "id": "SCI046",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "medium",
+    "question": "What does a light-year actually measure?",
+    "options": [
+      "Speed",
+      "Brightness",
+      "Distance",
+      "Time"
+    ],
+    "correctAnswer": 2,
+    "hint": "It equals about 9.46 trillion kilometers.",
+    "explanation": "A light-year is the distance light travels in a vacuum in one Julian year, roughly 9.46 × 10^12 km.",
+    "source": "International Astronomical Union (IAU)",
+    "language": "en"
+  },
+  {
+    "id": "SCI047",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "Which physical law relates force (F), mass (m), and acceleration (a) via the formula F = m × a?",
+    "options": [
+      "Snell's law",
+      "Newton's second law",
+      "Boyle's law",
+      "Archimedes' principle"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is the fundamental law of classical dynamics.",
+    "explanation": "Newton's second law of motion states that the net force acting on an object equals its mass multiplied by its acceleration.",
+    "source": "Isaac Newton — Principia",
+    "language": "en"
+  },
+  {
+    "id": "SCI048",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "What is the bending of light called when it passes from air into water?",
+    "options": [
+      "Polarization",
+      "Refraction",
+      "Sublimation",
+      "Diffraction"
+    ],
+    "correctAnswer": 1,
+    "hint": "It makes a straw appear bent inside a glass of water.",
+    "explanation": "Refraction occurs because light changes speed when entering a transparent medium with a different refractive index.",
+    "source": "Encyclopædia Britannica — Refraction",
+    "language": "en"
+  },
+  {
+    "id": "SCI049",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "What temperature is absolute zero on the Celsius scale?",
+    "options": [
+      "-459.67 °C",
+      "-273.15 °C",
+      "-196 °C",
+      "-100 °C"
+    ],
+    "correctAnswer": 1,
+    "hint": "It equals exactly 0 kelvin.",
+    "explanation": "Absolute zero (0 K) is defined as -273.15 °C, the theoretical lowest possible temperature where thermal motion reaches its minimum.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI050",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "medium",
+    "question": "What is the SI unit of wave frequency?",
+    "options": [
+      "Hertz",
+      "Decibel",
+      "Lumen",
+      "Tesla"
+    ],
+    "correctAnswer": 0,
+    "hint": "It equals one cycle per second.",
+    "explanation": "The hertz (symbol Hz), named after Heinrich Hertz, measures the number of complete oscillations or cycles per second.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI051",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Which pH value indicates a perfectly neutral solution at 25 °C?",
+    "options": [
+      "14",
+      "0",
+      "7",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "hint": "Pure water sits right in the middle of the 0 to 14 scale.",
+    "explanation": "At 25 °C, a pH of 7 means equal concentrations of H+ and OH- ions—neither acidic (below 7) nor basic (above 7).",
+    "source": "IUPAC Gold Book — pH",
+    "language": "en"
+  },
+  {
+    "id": "SCI052",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Which chemical element has the symbol 'Fe'?",
+    "options": [
+      "Phosphorus",
+      "Fermium",
+      "Iron",
+      "Fluorine"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its symbol comes from the Latin word 'ferrum'.",
+    "explanation": "Iron (atomic number 26) has the symbol Fe from the Latin 'ferrum' and is the primary component of steel.",
+    "source": "IUPAC Periodic Table",
+    "language": "en"
+  },
+  {
+    "id": "SCI053",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "Which metal is liquid at standard room temperature (20 °C)?",
+    "options": [
+      "Tin",
+      "Aluminum",
+      "Lead",
+      "Mercury"
+    ],
+    "correctAnswer": 3,
+    "hint": "It was historically used inside glass thermometers.",
+    "explanation": "Mercury (symbol Hg) melts at -38.83 °C, making it the only metal that is liquid at standard room temperature.",
+    "source": "Royal Society of Chemistry — Mercury",
+    "language": "en"
+  },
+  {
+    "id": "SCI054",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "medium",
+    "question": "What is the direct transition of a substance from a solid to a gas without becoming a liquid called?",
+    "options": [
+      "Sublimation",
+      "Condensation",
+      "Liquefaction",
+      "Solidification"
+    ],
+    "correctAnswer": 0,
+    "hint": "Dry ice (solid CO2) undergoes this process at normal atmospheric pressure.",
+    "explanation": "Sublimation is the phase change directly from solid to gas, famously seen when dry ice turns into carbon dioxide vapor.",
+    "source": "IUPAC Gold Book — Sublimation",
+    "language": "en"
+  },
+  {
+    "id": "SCI055",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Which cellular organelle is nicknamed the 'powerhouse' of the eukaryotic cell?",
+    "options": [
+      "Lysosome",
+      "Ribosome",
+      "Mitochondrion",
+      "Golgi apparatus"
+    ],
+    "correctAnswer": 2,
+    "hint": "It generates most of the cell's ATP through cellular respiration.",
+    "explanation": "Mitochondria produce the bulk of a cell's usable chemical energy in the form of ATP via aerobic respiration.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "SCI056",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "Who formulated the theory of evolution by natural selection in 'On the Origin of Species' (1859)?",
+    "options": [
+      "Louis Pasteur",
+      "Gregor Mendel",
+      "Carl Linnaeus",
+      "Charles Darwin"
+    ],
+    "correctAnswer": 3,
+    "hint": "His voyage aboard HMS Beagle to the Galápagos Islands was pivotal.",
+    "explanation": "Charles Darwin published 'On the Origin of Species' in 1859, demonstrating how natural selection drives biological evolution.",
+    "source": "Encyclopædia Britannica — Charles Darwin",
+    "language": "en"
+  },
+  {
+    "id": "SCI057",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "How many pairs of chromosomes does a normal human somatic cell contain?",
+    "options": [
+      "46 pairs",
+      "22 pairs",
+      "23 pairs",
+      "24 pairs"
+    ],
+    "correctAnswer": 2,
+    "hint": "That equals 46 individual chromosomes in total.",
+    "explanation": "Normal human body (somatic) cells contain 46 chromosomes arranged in 23 pairs: 22 pairs of autosomes and 1 pair of sex chromosomes.",
+    "source": "National Human Genome Research Institute",
+    "language": "en"
+  },
+  {
+    "id": "SCI058",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "medium",
+    "question": "What major medical discovery did Alexander Fleming make by accident in 1928?",
+    "options": [
+      "Insulin",
+      "The structure of DNA",
+      "Penicillin",
+      "The rabies vaccine"
+    ],
+    "correctAnswer": 2,
+    "hint": "It became the first widely used antibiotic in medicine.",
+    "explanation": "In 1928, Alexander Fleming observed that a mold (Penicillium notatum) inhibited bacterial growth, leading to the antibiotic penicillin.",
+    "source": "Nobel Prize Archives — 1945",
+    "language": "en"
+  },
+  {
+    "id": "SCI059",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "What is the longest and strongest bone in the human body?",
+    "options": [
+      "The humerus",
+      "The radius",
+      "The tibia",
+      "The femur"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is located in the thigh.",
+    "explanation": "The femur (thigh bone), extending from the hip to the knee, is both the longest and strongest bone in the human skeleton.",
+    "source": "Gray's Anatomy",
+    "language": "en"
+  },
+  {
+    "id": "SCI060",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "Which organ produces insulin to regulate blood glucose levels?",
+    "options": [
+      "The pancreas",
+      "The gallbladder",
+      "The thyroid",
+      "The liver"
+    ],
+    "correctAnswer": 0,
+    "hint": "This hormone is secreted by the islets of Langerhans.",
+    "explanation": "Beta cells in the pancreas's islets of Langerhans secrete insulin, which helps cells absorb glucose and lowers blood sugar.",
+    "source": "NIH — National Institute of Diabetes",
+    "language": "en"
+  },
+  {
+    "id": "SCI061",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "How many chambers does the human heart have?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 1,
+    "hint": "It has two upper atria and two lower ventricles.",
+    "explanation": "The human heart consists of four chambers: the right and left atria on top and the right and left ventricles below.",
+    "source": "American Heart Association",
+    "language": "en"
+  },
+  {
+    "id": "SCI062",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "medium",
+    "question": "In which part of the body is the smallest human bone, the stapes, located?",
+    "options": [
+      "The middle ear",
+      "The nose",
+      "The little toe",
+      "The wrist"
+    ],
+    "correctAnswer": 0,
+    "hint": "It helps transmit sound vibrations.",
+    "explanation": "The stapes (stirrup bone), about 3 mm long, is one of three tiny ossicles in the middle ear that relay sound vibrations to the inner ear.",
+    "source": "Gray's Anatomy",
+    "language": "en"
+  },
+  {
+    "id": "SCI063",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "In a right triangle with legs of length 3 and 4, what is the length of the hypotenuse?",
+    "options": [
+      "6",
+      "5",
+      "5.5",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "hint": "Use the Pythagorean theorem: a² + b² = c².",
+    "explanation": "By the Pythagorean theorem, 3² + 4² = 9 + 16 = 25, so the hypotenuse is √25 = 5.",
+    "source": "Euclid's Elements",
+    "language": "en"
+  },
+  {
+    "id": "SCI064",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "Which number comes immediately after 13 in the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13, ...)?",
+    "options": [
+      "20",
+      "21",
+      "26",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "hint": "Each term is the sum of the two preceding terms.",
+    "explanation": "In the Fibonacci sequence, each number is the sum of the two before it, so 8 + 13 = 21.",
+    "source": "Fibonacci — Liber Abaci (1202)",
+    "language": "en"
+  },
+  {
+    "id": "SCI065",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "What is the value of 2 to the power of 10 (2^10)?",
+    "options": [
+      "1000",
+      "1024",
+      "512",
+      "2048"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is a classic number in computing (1 kibibyte).",
+    "explanation": "Multiplying 2 by itself ten times gives 2^10 = 1024.",
+    "source": "Binary Arithmetic",
+    "language": "en"
+  },
+  {
+    "id": "SCI066",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "medium",
+    "question": "What is the sum of the interior angles of a convex pentagon?",
+    "options": [
+      "720°",
+      "360°",
+      "450°",
+      "540°"
+    ],
+    "correctAnswer": 3,
+    "hint": "Use the formula (n - 2) × 180° with n = 5.",
+    "explanation": "A pentagon has 5 sides and can be divided into 3 triangles, so its interior angles sum to (5 - 2) × 180° = 540°.",
+    "source": "Euclidean Geometry",
+    "language": "en"
+  },
+  {
+    "id": "SCI067",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "What is the formula for Ohm's law relating voltage (V), current (I), and resistance (R)?",
+    "options": [
+      "V = R / I",
+      "V = I + R",
+      "V = I / R",
+      "V = I × R"
+    ],
+    "correctAnswer": 3,
+    "hint": "Voltage is directly proportional to current for a fixed resistor.",
+    "explanation": "Ohm's law, formulated by Georg Simon Ohm in 1827, states that V = I × R.",
+    "source": "Encyclopædia Britannica — Ohm's Law",
+    "language": "en"
+  },
+  {
+    "id": "SCI068",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "What is the SI unit of electrical resistance?",
+    "options": [
+      "Siemens",
+      "Henry",
+      "Farad",
+      "Ohm"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its symbol is the uppercase Greek letter omega (Ω).",
+    "explanation": "One ohm (Ω) is the resistance between two points when a voltage of 1 volt produces a current of 1 ampere.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI069",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Which type of electric current is supplied to standard household wall outlets worldwide?",
+    "options": [
+      "Alternating current (AC)",
+      "Ionic current",
+      "Direct current (DC)",
+      "Static current"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its direction reverses periodically at 50 Hz or 60 Hz.",
+    "explanation": "Power grids deliver alternating current (AC) because transformers can efficiently step its voltage up for long-distance transmission and down for homes.",
+    "source": "IEC Electropedia",
+    "language": "en"
+  },
+  {
+    "id": "SCI070",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "medium",
+    "question": "Which electronic component normally allows electric current to flow in only one direction?",
+    "options": [
+      "A resistor",
+      "A potentiometer",
+      "A diode",
+      "A fuse"
+    ],
+    "correctAnswer": 2,
+    "hint": "LEDs are light-emitting versions of this component.",
+    "explanation": "A diode is a semiconductor device with asymmetric conductance, permitting current flow easily in one direction while blocking the reverse.",
+    "source": "Encyclopædia Britannica — Diode",
+    "language": "en"
+  },
+  {
+    "id": "SCI071",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Which layer of Earth's atmosphere contains most of the ozone layer that absorbs harmful UV radiation?",
+    "options": [
+      "The mesosphere",
+      "The troposphere",
+      "The stratosphere",
+      "The thermosphere"
+    ],
+    "correctAnswer": 2,
+    "hint": "It sits directly above the troposphere.",
+    "explanation": "Roughly 90% of Earth's atmospheric ozone resides in the stratosphere (about 15–35 km altitude), shielding life from harmful ultraviolet rays.",
+    "source": "NOAA / NASA Ozone Watch",
+    "language": "en"
+  },
+  {
+    "id": "SCI072",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Which type of rock forms from the cooling and solidification of magma or lava?",
+    "options": [
+      "Sedimentary rock",
+      "Limestone",
+      "Igneous rock",
+      "Metamorphic rock"
+    ],
+    "correctAnswer": 2,
+    "hint": "Granite and basalt are two familiar examples.",
+    "explanation": "Igneous rocks crystallize when molten rock cools either beneath the surface (like granite) or after erupting as lava (like basalt).",
+    "source": "USGS — Rock Types",
+    "language": "en"
+  },
+  {
+    "id": "SCI073",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "Which scientific instrument is used to measure atmospheric pressure?",
+    "options": [
+      "Hygrometer",
+      "Seismograph",
+      "Rain gauge",
+      "Barometer"
+    ],
+    "correctAnswer": 3,
+    "hint": "Evangelista Torricelli invented the first mercury version in 1643.",
+    "explanation": "A barometer measures air pressure, helping meteorologists track weather systems and forecast changes in weather.",
+    "source": "World Meteorological Organization (WMO)",
+    "language": "en"
+  },
+  {
+    "id": "SCI074",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "On the Mohs hardness scale, which naturally occurring mineral ranks at the top with a hardness of 10?",
+    "options": [
+      "Corundum",
+      "Topaz",
+      "Diamond",
+      "Quartz"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is made of carbon atoms arranged in a rigid crystal lattice.",
+    "explanation": "The Mohs scale ranks mineral scratch resistance from 1 (talc) to 10 (diamond), making diamond the hardest naturally occurring mineral.",
+    "source": "USGS — Mohs Hardness Scale",
+    "language": "en"
+  },
+  {
+    "id": "SCI075",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "medium",
+    "question": "What is the underground point within Earth's crust where an earthquake rupture begins called?",
+    "options": [
+      "Ridge",
+      "Epicenter",
+      "Hypocenter (focus)",
+      "Crater"
+    ],
+    "correctAnswer": 2,
+    "hint": "The epicenter lies directly above it on Earth's surface.",
+    "explanation": "The hypocenter (or focus) is the subsurface location where fault rupture initiates; the epicenter is the point directly above it on the surface.",
+    "source": "USGS Earthquake Hazards Program",
+    "language": "en"
+  },
+  {
+    "id": "SCI076",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "What theoretical limit sets the maximum mass of a stable white dwarf star at about 1.4 solar masses?",
+    "options": [
+      "The Schwarzschild radius",
+      "The Eddington limit",
+      "The Roche limit",
+      "The Chandrasekhar limit"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after the Indian-American astrophysicist who won the 1983 Nobel Prize in Physics.",
+    "explanation": "Subrahmanyan Chandrasekhar showed that above ~1.4 solar masses, electron degeneracy pressure can no longer prevent gravitational collapse of a white dwarf.",
+    "source": "Nobel Prize Archives — 1983",
+    "language": "en"
+  },
+  {
+    "id": "SCI077",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "Which is the largest moon in the Solar System, even larger in diameter than the planet Mercury?",
+    "options": [
+      "Titan",
+      "Triton",
+      "Ganymede",
+      "Callisto"
+    ],
+    "correctAnswer": 2,
+    "hint": "It orbits Jupiter and generates its own magnetic field.",
+    "explanation": "Jupiter's moon Ganymede has a diameter of about 5,268 km—larger than Mercury's 4,879 km—and is the only moon known to have its own magnetosphere.",
+    "source": "NASA / ESA JUICE Mission",
+    "language": "en"
+  },
+  {
+    "id": "SCI078",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "What phenomenon describes the stretching of light from distant galaxies toward longer wavelengths due to the expansion of the Universe?",
+    "options": [
+      "Zeeman effect",
+      "Cosmological redshift",
+      "Compton scattering",
+      "Annual parallax"
+    ],
+    "correctAnswer": 1,
+    "hint": "Edwin Hubble linked it to galaxy distances in 1929.",
+    "explanation": "As space itself expands, the wavelength of light traveling from distant galaxies stretches, shifting it toward the red end of the spectrum.",
+    "source": "NASA / ESA Hubble",
+    "language": "en"
+  },
+  {
+    "id": "SCI079",
+    "category": "science",
+    "subcategory": "astronomy",
+    "difficulty": "hard",
+    "question": "What is the relic electromagnetic radiation emitted about 380,000 years after the Big Bang called?",
+    "options": [
+      "Cherenkov radiation",
+      "Cosmic microwave background",
+      "Hawking radiation",
+      "Solar wind"
+    ],
+    "correctAnswer": 1,
+    "hint": "Arno Penzias and Robert Wilson detected it in 1964.",
+    "explanation": "The cosmic microwave background (CMB) is a nearly uniform 2.725 K thermal glow filling space, left over from the era of recombination.",
+    "source": "ESA Planck Mission / Nobel Prize 1978",
+    "language": "en"
+  },
+  {
+    "id": "SCI080",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "Which quantum mechanics principle, formulated in 1927, states that a particle's position and momentum cannot both be known simultaneously with arbitrary precision?",
+    "options": [
+      "Heisenberg's uncertainty principle",
+      "Fermat's principle",
+      "Pauli exclusion principle",
+      "Pascal's principle"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is written mathematically as Δx · Δp ≥ ħ / 2.",
+    "explanation": "Werner Heisenberg formulated this fundamental quantum limit in 1927; it is an intrinsic property of wave-particle duality, not an instrument flaw.",
+    "source": "Nobel Prize Archives — 1932",
+    "language": "en"
+  },
+  {
+    "id": "SCI081",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "For which specific theoretical explanation was Albert Einstein awarded the 1921 Nobel Prize in Physics?",
+    "options": [
+      "The law of the photoelectric effect",
+      "Nuclear fission",
+      "General relativity",
+      "Special relativity"
+    ],
+    "correctAnswer": 0,
+    "hint": "It introduced the concept of light quanta (photons).",
+    "explanation": "Einstein received the 1921 Nobel Prize specifically for his discovery of the law of the photoelectric effect (1905), a cornerstone of quantum physics.",
+    "source": "Nobel Prize Archives — 1921",
+    "language": "en"
+  },
+  {
+    "id": "SCI082",
+    "category": "science",
+    "subcategory": "physics",
+    "difficulty": "hard",
+    "question": "Which thermodynamic quantity measures the number of microscopic configurations (or disorder) of a system?",
+    "options": [
+      "Enthalpy",
+      "Entropy",
+      "Heat capacity",
+      "Thermal conductivity"
+    ],
+    "correctAnswer": 1,
+    "hint": "According to the second law of thermodynamics, it never decreases in an isolated system.",
+    "explanation": "Entropy (S = kB ln Ω, formulated by Ludwig Boltzmann) quantifies energy dispersal and always increases or stays constant in an isolated system.",
+    "source": "Encyclopædia Britannica — Entropy",
+    "language": "en"
+  },
+  {
+    "id": "SCI083",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "What is the approximate value of Avogadro's constant (the number of entities in one mole)?",
+    "options": [
+      "3.142 × 10^23",
+      "6.022 × 10^23",
+      "1.602 × 10^19",
+      "9.81 × 10^23"
+    ],
+    "correctAnswer": 1,
+    "hint": "Since the 2019 SI redefinition, its numerical value is exact.",
+    "explanation": "Avogadro's constant is exactly 6.02214076 × 10^23 mol^-1, specifying how many atoms or molecules constitute one mole.",
+    "source": "BIPM — SI Brochure (2019)",
+    "language": "en"
+  },
+  {
+    "id": "SCI084",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "Which chemical element has the highest electronegativity on the Pauling scale?",
+    "options": [
+      "Oxygen",
+      "Chlorine",
+      "Helium",
+      "Fluorine"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is the lightest halogen (atomic number 9).",
+    "explanation": "With a Pauling electronegativity of 3.98, fluorine (F) attracts bonding electrons more strongly than any other element.",
+    "source": "IUPAC / Pauling Scale",
+    "language": "en"
+  },
+  {
+    "id": "SCI085",
+    "category": "science",
+    "subcategory": "chemistry",
+    "difficulty": "hard",
+    "question": "What are atoms of the same chemical element that have different numbers of neutrons called?",
+    "options": [
+      "Isotopes",
+      "Allotropes",
+      "Isomers",
+      "Ions"
+    ],
+    "correctAnswer": 0,
+    "hint": "Carbon-12 and carbon-14 are a famous pair.",
+    "explanation": "Isotopes share the same number of protons (same element) but differ in neutron count, giving them different mass numbers.",
+    "source": "IUPAC Gold Book — Isotope",
+    "language": "en"
+  },
+  {
+    "id": "SCI086",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "In double-stranded DNA, which nitrogenous base always pairs with guanine (G)?",
+    "options": [
+      "Thymine (T)",
+      "Uracil (U)",
+      "Adenine (A)",
+      "Cytosine (C)"
+    ],
+    "correctAnswer": 3,
+    "hint": "This base pair is held together by three hydrogen bonds.",
+    "explanation": "In DNA's double helix, guanine (G) pairs exclusively with cytosine (C) via three hydrogen bonds, while adenine (A) pairs with thymine (T).",
+    "source": "National Human Genome Research Institute",
+    "language": "en"
+  },
+  {
+    "id": "SCI087",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "Which laboratory technique, invented by Kary Mullis in 1983, rapidly amplifies a specific segment of DNA?",
+    "options": [
+      "Gel electrophoresis",
+      "PCR (Polymerase Chain Reaction)",
+      "Liquid chromatography",
+      "Differential centrifugation"
+    ],
+    "correctAnswer": 1,
+    "hint": "It became widely known through viral diagnostic testing.",
+    "explanation": "Polymerase Chain Reaction (PCR) uses repeated thermal cycles and a heat-stable polymerase to create millions of copies of a target DNA sequence.",
+    "source": "Nobel Prize Archives — 1993",
+    "language": "en"
+  },
+  {
+    "id": "SCI088",
+    "category": "science",
+    "subcategory": "biology",
+    "difficulty": "hard",
+    "question": "Which type of cell division produces haploid gametes containing half the normal number of chromosomes?",
+    "options": [
+      "Budding",
+      "Meiosis",
+      "Mitosis",
+      "Binary fission"
+    ],
+    "correctAnswer": 1,
+    "hint": "It involves two sequential divisions and promotes genetic diversity.",
+    "explanation": "Meiosis halves the chromosome number from diploid (2n) to haploid (n) to generate reproductive cells (sperm and egg cells).",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "SCI089",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "Which brain structure plays a central role in consolidating long-term memory and spatial navigation?",
+    "options": [
+      "The cerebellum",
+      "The medulla oblongata",
+      "The hippocampus",
+      "The pituitary gland"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its name comes from the Greek word for seahorse due to its curved shape.",
+    "explanation": "Located in the medial temporal lobe, the hippocampus is vital for forming new declarative memories and building spatial maps.",
+    "source": "NIH — National Institute of Neurological Disorders",
+    "language": "en"
+  },
+  {
+    "id": "SCI090",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "Which blood type is considered the 'universal donor' for red blood cell transfusions in the ABO/Rh system?",
+    "options": [
+      "A negative (A-)",
+      "O positive (O+)",
+      "AB positive (AB+)",
+      "O negative (O-)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its red blood cells lack A, B, and RhD surface antigens.",
+    "explanation": "Because O- red blood cells carry no A, B, or RhD antigens, they can be safely transfused to recipients of almost any blood type in emergencies.",
+    "source": "WHO / Red Cross",
+    "language": "en"
+  },
+  {
+    "id": "SCI091",
+    "category": "science",
+    "subcategory": "human_body",
+    "difficulty": "hard",
+    "question": "What is the microscopic functional unit inside the kidneys that filters blood to produce urine?",
+    "options": [
+      "The sarcomere",
+      "The hepatocyte",
+      "The nephron",
+      "The alveolus"
+    ],
+    "correctAnswer": 2,
+    "hint": "Each human kidney contains roughly one million of them.",
+    "explanation": "Each nephron consists of a glomerulus and renal tubule that filter blood plasma, reabsorb needed substances, and excrete waste as urine.",
+    "source": "NIH — National Institute of Diabetes and Kidney Diseases",
+    "language": "en"
+  },
+  {
+    "id": "SCI092",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "Which famous identity by Leonhard Euler links the five fundamental constants e, i, π, 1, and 0?",
+    "options": [
+      "π^(ie) + 1 = 0",
+      "e^(π) + i = 0",
+      "e^(iπ) + 1 = 0",
+      "e^(iπ) - 1 = 0"
+    ],
+    "correctAnswer": 2,
+    "hint": "It follows from e^(ix) = cos(x) + i sin(x) when x = π.",
+    "explanation": "Substituting x = π into Euler's formula gives e^(iπ) = cos(π) + i sin(π) = -1, hence e^(iπ) + 1 = 0.",
+    "source": "Leonhard Euler (1748)",
+    "language": "en"
+  },
+  {
+    "id": "SCI093",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "What is the derivative of the natural logarithm function f(x) = ln(x) for x > 0?",
+    "options": [
+      "e^x",
+      "-1 / x²",
+      "x · ln(x)",
+      "1 / x"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is simply the reciprocal of x.",
+    "explanation": "In calculus, the derivative of ln(x) with respect to x is 1/x for all positive real numbers x.",
+    "source": "Differential Calculus",
+    "language": "en"
+  },
+  {
+    "id": "SCI094",
+    "category": "science",
+    "subcategory": "mathematics",
+    "difficulty": "hard",
+    "question": "Which theorem, proved by Andrew Wiles in 1994, states that no three positive integers x, y, z satisfy x^n + y^n = z^n for any integer n > 2?",
+    "options": [
+      "Goldbach's conjecture",
+      "Fermat's Last Theorem",
+      "Gödel's incompleteness theorem",
+      "Four color theorem"
+    ],
+    "correctAnswer": 1,
+    "hint": "Pierre de Fermat famously wrote it in the margin of a book in 1637.",
+    "explanation": "Unproved for 358 years, Fermat's Last Theorem was finally established by Andrew Wiles (with Richard Taylor) in 1994–1995.",
+    "source": "Annals of Mathematics (1995)",
+    "language": "en"
+  },
+  {
+    "id": "SCI095",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "What is the SI unit of electrical capacitance?",
+    "options": [
+      "Weber",
+      "Coulomb",
+      "Farad",
+      "Henry"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is named after English scientist Michael Faraday.",
+    "explanation": "One farad (symbol F) is the capacitance of a capacitor that stores 1 coulomb of electric charge at a potential difference of 1 volt.",
+    "source": "International Bureau of Weights and Measures (BIPM)",
+    "language": "en"
+  },
+  {
+    "id": "SCI096",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "In a parallel circuit with two identical 10 Ω resistors, what is the equivalent resistance?",
+    "options": [
+      "10 Ω",
+      "20 Ω",
+      "5 Ω",
+      "2.5 Ω"
+    ],
+    "correctAnswer": 2,
+    "hint": "For resistors in parallel, 1/Req = 1/R1 + 1/R2.",
+    "explanation": "1/Req = 1/10 + 1/10 = 2/10 = 1/5, so the equivalent resistance is 5 Ω.",
+    "source": "Fundamental Circuit Analysis",
+    "language": "en"
+  },
+  {
+    "id": "SCI097",
+    "category": "science",
+    "subcategory": "electricity",
+    "difficulty": "hard",
+    "question": "What remarkable property characterizes a superconductor cooled below its critical temperature?",
+    "options": [
+      "Constant voltage without a power source",
+      "Exactly zero electrical resistance",
+      "Zero atomic mass",
+      "Infinite electrical resistance"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is accompanied by the Meissner effect, which expels magnetic fields.",
+    "explanation": "Discovered by Heike Kamerlingh Onnes in 1911, superconductivity causes a material's electrical resistance to drop to exactly zero below a critical temperature.",
+    "source": "Nobel Prize Archives — 1913",
+    "language": "en"
+  },
+  {
+    "id": "SCI098",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "What is the seismic boundary separating Earth's crust from the underlying mantle called?",
+    "options": [
+      "The San Andreas Fault",
+      "The Lehmann discontinuity",
+      "The Gutenberg discontinuity",
+      "The Mohorovičić discontinuity (Moho)"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after the Croatian seismologist who discovered it in 1909.",
+    "explanation": "Andrija Mohorovičić discovered this boundary (the Moho) in 1909 by observing a sharp jump in seismic wave velocities between crust and mantle.",
+    "source": "USGS — Interior of the Earth",
+    "language": "en"
+  },
+  {
+    "id": "SCI099",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "Which radioactive isotope is used to date organic archaeological remains up to about 50,000 years old?",
+    "options": [
+      "Carbon-14",
+      "Cobalt-60",
+      "Potassium-40",
+      "Uranium-238"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its half-life is approximately 5,730 years.",
+    "explanation": "Radiocarbon dating, developed by Willard Libby, measures the decay of carbon-14 (half-life ≈ 5,730 years) in once-living organic material.",
+    "source": "Nobel Prize Archives — 1960",
+    "language": "en"
+  },
+  {
+    "id": "SCI100",
+    "category": "science",
+    "subcategory": "natural_sciences",
+    "difficulty": "hard",
+    "question": "Which apparent force, caused by Earth's rotation, deflects winds and ocean currents to the right in the Northern Hemisphere?",
+    "options": [
+      "The Coriolis force",
+      "Buoyant force",
+      "Lorentz force",
+      "Centripetal force"
+    ],
+    "correctAnswer": 0,
+    "hint": "It explains why cyclones spin in opposite directions in the Northern and Southern Hemispheres.",
+    "explanation": "Described by Gaspard-Gustave Coriolis in 1835, the Coriolis effect deflects moving air and water to the right in the Northern Hemisphere and left in the Southern.",
+    "source": "NOAA — Coriolis Effect",
+    "language": "en"
+  }
+]

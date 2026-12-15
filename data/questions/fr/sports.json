@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "SPO001",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Combien de joueurs d'une même équipe sont présents sur le terrain au coup d'envoi d'un match officiel de football ?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce nombre inclut le gardien de but.",
+    "explanation": "Selon les Lois du Jeu de l'IFAB, chaque équipe aligne 11 joueurs sur le terrain, dont un gardien de but.",
+    "source": "IFAB — Lois du Jeu",
+    "language": "fr"
+  },
+  {
+    "id": "SPO002",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quel pays a remporté la Coupe du monde de football 2022 organisée au Qatar ?",
+    "options": [
+      "France",
+      "Argentine",
+      "Brésil",
+      "Croatie"
+    ],
+    "correctAnswer": 1,
+    "hint": "Lionel Messi était le capitaine de cette sélection.",
+    "explanation": "L'Argentine a battu la France aux tirs au but (4-2) après un match nul 3-3 en finale à Lusail le 18 décembre 2022.",
+    "source": "FIFA — Coupe du monde 2022",
+    "language": "fr",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO003",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "En 2022, quel pays africain est devenu le premier du continent à atteindre les demi-finales de la Coupe du monde de football ?",
+    "options": [
+      "Sénégal",
+      "Cameroun",
+      "Maroc",
+      "Ghana"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les Lions de l'Atlas ont éliminé l'Espagne puis le Portugal.",
+    "explanation": "Au Qatar en 2022, le Maroc a atteint les demi-finales pour la première fois dans l'histoire du football africain et arabe.",
+    "source": "FIFA — Coupe du monde 2022",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO004",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Jusqu'en 2024, quel pays détient le record du plus grand nombre de titres en Coupe du monde masculine de football ?",
+    "options": [
+      "Allemagne",
+      "Italie",
+      "Argentine",
+      "Brésil"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cette nation sud-américaine compte cinq étoiles sur son maillot.",
+    "explanation": "Jusqu'en 2024, le Brésil est le seul pays à avoir remporté cinq Coupes du monde (1958, 1962, 1970, 1994 et 2002).",
+    "source": "FIFA — Palmarès de la Coupe du monde",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO005",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Combien d'anneaux entrelacés figurent sur le drapeau olympique ?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ils représentent symboliquement les continents unis par l'olympisme.",
+    "explanation": "Le drapeau olympique comporte cinq anneaux (bleu, jaune, noir, vert et rouge) conçus par Pierre de Coubertin en 1913.",
+    "source": "Comité international olympique (CIO)",
+    "language": "fr"
+  },
+  {
+    "id": "SPO006",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+    "options": [
+      "Tokyo",
+      "Paris",
+      "Londres",
+      "Los Angeles"
+    ],
+    "correctAnswer": 1,
+    "hint": "La cérémonie d'ouverture s'est déroulée sur la Seine.",
+    "explanation": "Paris a organisé les Jeux olympiques d'été de 2024 du 26 juillet au 11 août, un siècle après ceux de 1924.",
+    "source": "CIO — Paris 2024",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO007",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Sur quelle surface se joue le tournoi de tennis de Roland-Garros ?",
+    "options": [
+      "Gazon",
+      "Dur",
+      "Terre battue",
+      "Moquette"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette surface ocre ralentit le rebond de la balle.",
+    "explanation": "Roland-Garros, disputé à Paris, est l'unique tournoi du Grand Chelem joué sur terre battue.",
+    "source": "Fédération internationale de tennis (ITF)",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO008",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Sur quelle surface se dispute le tournoi de Wimbledon ?",
+    "options": [
+      "Terre battue",
+      "Dur extérieur",
+      "Dur intérieur",
+      "Gazon"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est le plus ancien tournoi de tennis au monde, joué à Londres.",
+    "explanation": "Wimbledon, créé en 1877 à Londres, est le seul tournoi du Grand Chelem disputé sur gazon.",
+    "source": "All England Lawn Tennis Club",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO009",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "Combien de joueurs d'une même équipe sont sur le parquet en même temps lors d'un match de basket-ball ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "hint": "Chaque poste traditionnel porte un numéro de 1 à ce chiffre.",
+    "explanation": "Au basket-ball (FIBA et NBA), chaque équipe aligne 5 joueurs sur le terrain simultanément.",
+    "source": "FIBA — Règlement officiel",
+    "language": "fr"
+  },
+  {
+    "id": "SPO010",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "Quelle ligue professionnelle nord-américaine est la plus célèbre compétition masculine de basket-ball au monde ?",
+    "options": [
+      "NHL",
+      "NBA",
+      "NFL",
+      "MLB"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son sigle signifie National Basketball Association.",
+    "explanation": "La NBA (National Basketball Association), fondée en 1946, rassemble 30 franchises aux États-Unis et au Canada.",
+    "source": "NBA — Histoire officielle",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO011",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Quelle est la distance officielle d'un marathon ?",
+    "options": [
+      "40,000 km",
+      "41,500 km",
+      "42,195 km",
+      "45,000 km"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle dépasse légèrement 42 kilomètres.",
+    "explanation": "La distance officielle du marathon est fixée à 42,195 km depuis 1921, héritée du parcours des Jeux olympiques de Londres 1908.",
+    "source": "World Athletics",
+    "language": "fr"
+  },
+  {
+    "id": "SPO012",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "easy",
+    "question": "Quel sprinteur jamaïcain détient le record du monde du 100 mètres (9,58 s) établi à Berlin en 2009 et toujours en vigueur en 2024 ?",
+    "options": [
+      "Yohan Blake",
+      "Asafa Powell",
+      "Carl Lewis",
+      "Usain Bolt"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il est surnommé « Lightning Bolt ».",
+    "explanation": "Usain Bolt a couru le 100 mètres en 9,58 secondes lors des Championnats du monde de Berlin le 16 août 2009, un record invaincu jusqu'en 2024.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "JM"
+  },
+  {
+    "id": "SPO013",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Que signifie le drapeau à damier noir et blanc agité lors d'une course de Formule 1 ?",
+    "options": [
+      "La fin de la course",
+      "Un danger sur la piste",
+      "Un départ arrêté",
+      "Une pénalité pour le leader"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est agité sur la ligne d'arrivée au passage du vainqueur.",
+    "explanation": "En sport automobile, le drapeau à damier noir et blanc signale officiellement la fin de la séance ou de la course.",
+    "source": "FIA — Code sportif international",
+    "language": "fr"
+  },
+  {
+    "id": "SPO014",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "De quel pays le judo est-il originaire ?",
+    "options": [
+      "Chine",
+      "Japon",
+      "Corée du Sud",
+      "Thaïlande"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a été fondé en 1882 par Jigoro Kano.",
+    "explanation": "Le judo, dont le nom signifie « voie de la souplesse », a été créé au Japon en 1882 par maître Jigoro Kano.",
+    "source": "Fédération internationale de judo (IJF)",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO015",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "Dans la boxe anglaise, que signifie l'abréviation « KO » ?",
+    "options": [
+      "Keep Out",
+      "Kick Off",
+      "Knock-Out",
+      "King Over"
+    ],
+    "correctAnswer": 2,
+    "hint": "L'arbitre arrête le combat lorsqu'un boxeur ne peut se relever avant le compte de dix.",
+    "explanation": "KO signifie Knock-Out (mise hors de combat) : le combat s'achève lorsqu'un boxeur au tapis ne reprend pas avant le compte de 10.",
+    "source": "Règlement international de boxe",
+    "language": "fr"
+  },
+  {
+    "id": "SPO016",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quelle est la durée réglementaire d'un match de football professionnel (hors temps additionnel et prolongations) ?",
+    "options": [
+      "60 minutes",
+      "75 minutes",
+      "80 minutes",
+      "90 minutes"
+    ],
+    "correctAnswer": 3,
+    "hint": "Un match se divise en deux mi-temps égales de 45 minutes.",
+    "explanation": "Un match de football réglementaire dure 90 minutes, réparties en deux périodes de 45 minutes séparées par une pause de 15 minutes.",
+    "source": "IFAB — Lois du Jeu",
+    "language": "fr"
+  },
+  {
+    "id": "SPO017",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Que sanctionne un carton rouge montré par l'arbitre au football ?",
+    "options": [
+      "L'expulsion définitive du joueur pour le reste du match",
+      "Un simple avertissement sans sortie",
+      "Un remplacement obligatoire",
+      "Un temps mort de 5 minutes"
+    ],
+    "correctAnswer": 0,
+    "hint": "L'équipe du joueur sanctionné poursuit la rencontre en infériorité numérique.",
+    "explanation": "Un carton rouge expulse définitivement le joueur pour la suite du match et ne permet pas de le remplacer.",
+    "source": "IFAB — Loi 12",
+    "language": "fr"
+  },
+  {
+    "id": "SPO018",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Dans quel pays les Jeux olympiques de l'Antiquité ont-ils vu le jour ?",
+    "options": [
+      "Italie",
+      "Grèce",
+      "Égypte",
+      "Turquie"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ils se déroulaient dans le sanctuaire d'Olympie.",
+    "explanation": "Les Jeux olympiques antiques sont nés en Grèce, à Olympie, dont la première édition attestée remonte à 776 av. J.-C.",
+    "source": "CIO — Histoire antique",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "SPO019",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Quel athlète marocain a remporté les médailles d'or du 1 500 m et du 5 000 m aux Jeux olympiques d'Athènes en 2004 ?",
+    "options": [
+      "Saïd Aouita",
+      "Khalid Skah",
+      "Hicham El Guerrouj",
+      "Soufiane El Bakkali"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il détient toujours en 2024 le record du monde du 1 500 m.",
+    "explanation": "Hicham El Guerrouj a réalisé un doublé historique 1 500 m / 5 000 m aux Jeux olympiques d'Athènes en 2004, un exploit inédit depuis Paavo Nurmi en 1924.",
+    "source": "CIO — Athènes 2004",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO020",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Qui est devenue en 1984 la première femme marocaine, arabe et africaine à remporter une médaille d'or olympique ?",
+    "options": [
+      "Hasna Benhassi",
+      "Nezha Bidouane",
+      "Zahra Ouaziz",
+      "Nawal El Moutawakel"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle s'est imposée sur 400 mètres haies à Los Angeles.",
+    "explanation": "Nawal El Moutawakel a remporté l'or du 400 mètres haies aux Jeux olympiques de Los Angeles en 1984, ouvrant une page historique du sport féminin.",
+    "source": "CIO — Los Angeles 1984",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO021",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Combien de tournois composent le Grand Chelem annuel de tennis ?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "hint": "Open d'Australie, Roland-Garros, Wimbledon et US Open.",
+    "explanation": "Le Grand Chelem réunit quatre tournois majeurs chaque année : l'Open d'Australie, Roland-Garros, Wimbledon et l'US Open.",
+    "source": "ITF — Grand Chelem",
+    "language": "fr"
+  },
+  {
+    "id": "SPO022",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "Combien de points vaut un lancer franc réussi au basket-ball ?",
+    "options": [
+      "2 points",
+      "1 point",
+      "3 points",
+      "4 points"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est tiré sans opposition depuis la ligne dédiée après une faute.",
+    "explanation": "Un lancer franc vaut 1 point, un panier intérieur vaut 2 points et un tir derrière l'arc vaut 3 points.",
+    "source": "FIBA — Règlement officiel",
+    "language": "fr"
+  },
+  {
+    "id": "SPO023",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Quelle couleur est historiquement associée à la Scuderia Ferrari en Formule 1 ?",
+    "options": [
+      "Bleu",
+      "Vert",
+      "Rouge",
+      "Jaune"
+    ],
+    "correctAnswer": 2,
+    "hint": "On parle du célèbre « Rosso Corsa ».",
+    "explanation": "La Scuderia Ferrari court traditionnellement en rouge (Rosso Corsa), la couleur historique des voitures italiennes en compétition automobile.",
+    "source": "FIA — Histoire de la Formule 1",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "SPO024",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quel trophée individuel annuel, créé par le magazine France Football en 1956, récompense le meilleur joueur du monde ?",
+    "options": [
+      "Le Soulier d'or",
+      "Le Gant d'or",
+      "Le Trophée Kopa",
+      "Le Ballon d'or"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il représente un ballon doré posé sur un socle de pyrite.",
+    "explanation": "Le Ballon d'or est décerné depuis 1956 par France Football pour distinguer le meilleur footballeur de la saison.",
+    "source": "France Football — Ballon d'or",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO025",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "easy",
+    "question": "Jusqu'en 2024, quel nageur américain détient le record absolu de médailles olympiques (28 médailles, dont 23 en or) ?",
+    "options": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Caeleb Dressel"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a notamment remporté 8 médailles d'or aux Jeux de Pékin en 2008.",
+    "explanation": "Michael Phelps est l'athlète le plus décoré de l'histoire olympique jusqu'en 2024 avec 28 médailles, dont 23 en or.",
+    "source": "CIO — Profil de Michael Phelps",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO026",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Comment appelle-t-on le fait pour un même joueur de marquer trois buts dans un même match de football ?",
+    "options": [
+      "Un doublé",
+      "Un triplé (hat-trick)",
+      "Un quadruplé",
+      "Une panenka"
+    ],
+    "correctAnswer": 1,
+    "hint": "En anglais, on utilise l'expression « hat-trick ».",
+    "explanation": "Marquer trois buts au cours d'une même rencontre est appelé un triplé, ou « hat-trick ».",
+    "source": "Glossaire officiel de la FIFA",
+    "language": "fr"
+  },
+  {
+    "id": "SPO027",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "De quel pays le taekwondo est-il originaire ?",
+    "options": [
+      "Japon",
+      "Chine",
+      "Corée",
+      "Vietnam"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cet art martial est célèbre pour ses coups de pied spectaculaires.",
+    "explanation": "Le taekwondo est un art martial coréen moderne devenu discipline olympique officielle aux Jeux de Sydney en 2000.",
+    "source": "World Taekwondo",
+    "language": "fr",
+    "countryTag": "KR"
+  },
+  {
+    "id": "SPO028",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Dans un relais 4 × 100 m en athlétisme, quel objet les coureurs doivent-ils se transmettre ?",
+    "options": [
+      "Un drapeau",
+      "Un disque",
+      "Un ruban",
+      "Un témoin"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'est un tube cylindrique creux d'environ 30 cm.",
+    "explanation": "Les quatre relayeurs doivent se passer un témoin cylindrique dans la zone de transmission réglementaire sous peine de disqualification.",
+    "source": "World Athletics — Règlement des relais",
+    "language": "fr"
+  },
+  {
+    "id": "SPO029",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Au tennis, comment appelle-t-on un service gagnant que l'adversaire ne parvient même pas à toucher ?",
+    "options": [
+      "Un ace",
+      "Un let",
+      "Un smash",
+      "Un lob"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le mot correspond aussi à l'as dans un jeu de cartes.",
+    "explanation": "Un « ace » est un service réglementaire qui rebondit dans le carré adverse sans que le relanceur ne puisse toucher la balle avec sa raquette.",
+    "source": "ITF — Règles du tennis",
+    "language": "fr"
+  },
+  {
+    "id": "SPO030",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "easy",
+    "question": "Tous les combien d'années les Jeux olympiques d'été sont-ils normalement organisés ?",
+    "options": [
+      "Tous les 2 ans",
+      "Tous les 4 ans",
+      "Tous les 5 ans",
+      "Tous les 3 ans"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette période porte le nom d'olympiade.",
+    "explanation": "Les Jeux olympiques d'été ont lieu tous les quatre ans (sauf exceptions historiques comme 1916, 1940, 1944 et le report de Tokyo 2020 à 2021).",
+    "source": "Charte olympique — CIO",
+    "language": "fr"
+  },
+  {
+    "id": "SPO031",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quel est le surnom officiel de l'équipe nationale masculine de football du Maroc ?",
+    "options": [
+      "Les Fennecs",
+      "Les Aigles de Carthage",
+      "Les Lions de l'Atlas",
+      "Les Pharaons"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ce félin vivait autrefois dans la grande chaîne montagneuse marocaine.",
+    "explanation": "La sélection marocaine de football est surnommée les « Lions de l'Atlas », en référence au lion de l'Atlas (Panthera leo leo).",
+    "source": "FRMF / CAF",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO032",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "easy",
+    "question": "Avec quelle franchise NBA Michael Jordan a-t-il remporté ses six titres de champion dans les années 1990 ?",
+    "options": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Miami Heat",
+      "Chicago Bulls"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son emblème est un taureau rouge.",
+    "explanation": "Michael Jordan a mené les Chicago Bulls à six titres NBA en 1991, 1992, 1993, 1996, 1997 et 1998.",
+    "source": "NBA — Archives officielles",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO033",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Quelle célèbre course d'endurance automobile française dure exactement 24 heures ?",
+    "options": [
+      "Les 24 Heures du Mans",
+      "Le Grand Prix de Monaco",
+      "Le Rallye de Monte-Carlo",
+      "Le Grand Prix de Pau"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle se déroule dans la Sarthe depuis 1923.",
+    "explanation": "Créées en 1923, les 24 Heures du Mans sont la plus célèbre course d'endurance automobile au monde.",
+    "source": "Automobile Club de l'Ouest (ACO)",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO034",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quelle instance internationale gouverne le football mondial et organise la Coupe du monde ?",
+    "options": [
+      "UEFA",
+      "FIFA",
+      "CIO",
+      "CAF"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son siège se trouve à Zurich, en Suisse.",
+    "explanation": "La FIFA (Fédération internationale de football association), fondée à Paris en 1904, régit le football mondial et organise la Coupe du monde.",
+    "source": "FIFA — À propos",
+    "language": "fr"
+  },
+  {
+    "id": "SPO035",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "easy",
+    "question": "Quelle discipline d'athlétisme consiste à franchir une barre horizontale à l'aide d'une longue tige flexible ?",
+    "options": [
+      "Le saut en hauteur",
+      "Le triple saut",
+      "Le saut à la perche",
+      "Le lancer du javelot"
+    ],
+    "correctAnswer": 2,
+    "hint": "Armand Duplantis domine cette discipline dans les années 2020.",
+    "explanation": "Au saut à la perche, l'athlète utilise une perche souple (en fibre de verre ou carbone) pour se propulser au-dessus d'une barre horizontale.",
+    "source": "World Athletics",
+    "language": "fr"
+  },
+  {
+    "id": "SPO036",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "easy",
+    "question": "Dans les arts martiaux japonais comme le judo ou le karaté, quelle couleur de ceinture symbolise traditionnellement le niveau de maître (dan) ?",
+    "options": [
+      "Blanche",
+      "Verte",
+      "Bleue",
+      "Noire"
+    ],
+    "correctAnswer": 3,
+    "hint": "Les débutants commencent avec une ceinture blanche.",
+    "explanation": "La ceinture noire marque l'entrée dans les grades « dan » au judo et au karaté, après la progression dans les grades « kyu ».",
+    "source": "IJF / WKF",
+    "language": "fr"
+  },
+  {
+    "id": "SPO037",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Quel club espagnol détient jusqu'en 2024 le record de victoires en Ligue des champions de l'UEFA avec 15 titres ?",
+    "options": [
+      "Real Madrid",
+      "FC Barcelone",
+      "AC Milan",
+      "Bayern Munich"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce club joue au stade Santiago-Bernabéu.",
+    "explanation": "En remportant la finale 2024 face au Borussia Dortmund, le Real Madrid a porté son record à 15 Ligues des champions.",
+    "source": "UEFA — Palmarès Ligue des champions",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO038",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "easy",
+    "question": "Quel joueur espagnol, surnommé le « Roi de la terre battue », a remporté 14 fois Roland-Garros en simple messieurs ?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "David Ferrer",
+      "Juan Carlos Ferrero"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est originaire de Majorque.",
+    "explanation": "Rafael Nadal a établi un record historique de 14 titres en simple messieurs à Roland-Garros entre 2005 et 2022.",
+    "source": "Roland-Garros / ATP",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO039",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "easy",
+    "question": "Quel Grand Prix de Formule 1 se déroule dans les rues étroites d'une principauté méditerranéenne ?",
+    "options": [
+      "Le Grand Prix de Monza",
+      "Le Grand Prix de Silverstone",
+      "Le Grand Prix de Monaco",
+      "Le Grand Prix de Spa-Francorchamps"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les voitures passent devant le casino de Monte-Carlo et le port Hercule.",
+    "explanation": "Le Grand Prix de Monaco, disputé pour la première fois en 1929, est célèbre pour son circuit urbain sinueux et son tunnel.",
+    "source": "FIA / Automobile Club de Monaco",
+    "language": "fr",
+    "countryTag": "MC"
+  },
+  {
+    "id": "SPO040",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "easy",
+    "question": "Dans quel pays la première Coupe du monde de football de l'histoire a-t-elle été organisée en 1930 ?",
+    "options": [
+      "Brésil",
+      "Italie",
+      "France",
+      "Uruguay"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le pays hôte a également remporté cette édition inaugurale.",
+    "explanation": "L'Uruguay a accueilli et remporté la première Coupe du monde de la FIFA en 1930 à Montevideo, battant l'Argentine 4-2 en finale.",
+    "source": "FIFA — Coupe du monde 1930",
+    "language": "fr"
+  },
+  {
+    "id": "SPO041",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "Dans quelle épreuve l'athlète marocain Soufiane El Bakkali a-t-il remporté deux médailles d'or olympiques consécutives à Tokyo 2020 et Paris 2024 ?",
+    "options": [
+      "3 000 mètres steeple",
+      "1 500 mètres",
+      "5 000 mètres",
+      "10 000 mètres"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cette course comporte des barrières fixes et une rivière d'eau.",
+    "explanation": "Soufiane El Bakkali a remporté le 3 000 m steeple aux Jeux de Tokyo (2021) puis de Paris (2024), devenant double champion olympique.",
+    "source": "CIO — Paris 2024 / World Athletics",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO042",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Quel joueur a inscrit un doublé de la tête lors de la finale de la Coupe du monde 1998 remportée 3-0 par la France face au Brésil ?",
+    "options": [
+      "Thierry Henry",
+      "Zinédine Zidane",
+      "Emmanuel Petit",
+      "Youri Djorkaeff"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il portait le numéro 10 et a aussi marqué en finale en 2006.",
+    "explanation": "Zinédine Zidane a marqué deux buts de la tête (27e et 45e+1) au Stade de France avant qu'Emmanuel Petit n'inscrive le troisième but.",
+    "source": "FIFA — Coupe du monde 1998",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO043",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "En quelle année le Maroc a-t-il remporté sa première Coupe d'Afrique des nations (CAN) de football ?",
+    "options": [
+      "1970",
+      "1986",
+      "1976",
+      "2004"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette édition s'est déroulée en Éthiopie.",
+    "explanation": "Le Maroc a remporté la CAN 1976 en Éthiopie, sous la direction de Virgil Mărdărescu, en terminant premier du tour final.",
+    "source": "CAF — Palmarès de la CAN",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO044",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "En février 2023, quel joueur a dépassé Kareem Abdul-Jabbar pour devenir le meilleur marqueur de l'histoire de la NBA en saison régulière ?",
+    "options": [
+      "Kobe Bryant",
+      "Kevin Durant",
+      "Stephen Curry",
+      "LeBron James"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a battu le record sous le maillot des Los Angeles Lakers.",
+    "explanation": "Le 7 février 2023, LeBron James a dépassé les 38 387 points de Kareem Abdul-Jabbar et est devenu en 2024 le premier joueur à franchir les 40 000 points en saison régulière NBA.",
+    "source": "NBA — Records historiques",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO045",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "Jusqu'en 2024, quel joueur de tennis masculin détient le record absolu de titres du Grand Chelem en simple avec 24 trophées ?",
+    "options": [
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Pete Sampras"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est serbe et a aussi remporté l'or olympique à Paris en 2024.",
+    "explanation": "Jusqu'en 2024, Novak Djokovic mène le palmarès masculin avec 24 titres du Grand Chelem en simple, devant Rafael Nadal (22) et Roger Federer (20).",
+    "source": "ATP / ITF — Palmarès Grand Chelem",
+    "language": "fr",
+    "countryTag": "RS"
+  },
+  {
+    "id": "SPO046",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Jusqu'en 2024, quels deux pilotes partagent le record de 7 titres de champion du monde de Formule 1 ?",
+    "options": [
+      "Ayrton Senna et Alain Prost",
+      "Michael Schumacher et Lewis Hamilton",
+      "Sebastian Vettel et Max Verstappen",
+      "Niki Lauda et Juan Manuel Fangio"
+    ],
+    "correctAnswer": 1,
+    "hint": "L'un est allemand (Ferrari/Benetton), l'autre est britannique (McLaren/Mercedes).",
+    "explanation": "Michael Schumacher (7 titres entre 1994 et 2004) et Lewis Hamilton (7 titres entre 2008 et 2020) codétiennent le record de titres pilotes en F1 jusqu'en 2024.",
+    "source": "FIA — Palmarès Formule 1",
+    "language": "fr"
+  },
+  {
+    "id": "SPO047",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "En quelle année se sont tenus les premiers Jeux olympiques de l'ère moderne à Athènes ?",
+    "options": [
+      "1888",
+      "1892",
+      "1896",
+      "1900"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ils ont été relancés sous l'impulsion du baron Pierre de Coubertin.",
+    "explanation": "Les premiers Jeux olympiques modernes se sont déroulés à Athènes du 6 au 15 avril 1896, réunissant 14 nations.",
+    "source": "CIO — Athènes 1896",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "SPO048",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Comment était surnommée l'équipe masculine américaine de basket-ball, composée pour la première fois de stars NBA, aux Jeux olympiques de Barcelone 1992 ?",
+    "options": [
+      "La Redeem Team",
+      "La Golden Squad",
+      "La Slam Team",
+      "La Dream Team"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle réunissait notamment Michael Jordan, Magic Johnson et Larry Bird.",
+    "explanation": "La « Dream Team » de 1992 a remporté la médaille d'or à Barcelone en s'imposant avec un écart moyen de plus de 43 points par match.",
+    "source": "USA Basketball / CIO",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO049",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "Sous quel nom est né le légendaire boxeur américain Mohamed Ali avant sa conversion à l'islam en 1964 ?",
+    "options": [
+      "Cassius Clay",
+      "Joe Frazier",
+      "George Foreman",
+      "Sonny Liston"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a remporté l'or olympique à Rome en 1960 sous ce nom.",
+    "explanation": "Né Cassius Marcellus Clay Jr. en 1942 à Louisville, il a adopté le nom de Mohamed Ali en 1964 peu après avoir battu Sonny Liston.",
+    "source": "International Boxing Hall of Fame",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO050",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Quel attaquant allemand détient jusqu'en 2024 le record de buts marqués en phases finales de Coupe du monde masculine (16 buts) ?",
+    "options": [
+      "Gerd Müller",
+      "Miroslav Klose",
+      "Lothar Matthäus",
+      "Thomas Müller"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a battu le record de Ronaldo lors du Mondial 2014 au Brésil.",
+    "explanation": "Miroslav Klose a inscrit 16 buts en quatre Coupes du monde (2002, 2006, 2010 et 2014), devançant Ronaldo (15 buts).",
+    "source": "FIFA — Statistiques historiques",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO051",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple dans l'ère Open (record de l'ère Open jusqu'en 2024) ?",
+    "options": [
+      "Venus Williams",
+      "Chris Evert",
+      "Serena Williams",
+      "Billie Jean King"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a remporté son dernier titre majeur à l'Open d'Australie 2017.",
+    "explanation": "Serena Williams a remporté 23 titres du Grand Chelem en simple entre 1999 et 2017, le record absolu de l'ère Open chez les femmes.",
+    "source": "WTA / ITF",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO052",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "En quelle année Hicham El Guerrouj a-t-il établi le record du monde du 1 500 mètres en 3 min 26 s 00 à Rome (toujours en vigueur en 2024) ?",
+    "options": [
+      "1995",
+      "2000",
+      "2004",
+      "1998"
+    ],
+    "correctAnswer": 3,
+    "hint": "C'était deux ans avant les Jeux olympiques de Sydney.",
+    "explanation": "Le 14 juillet 1998 au meeting Golden Gala de Rome, Hicham El Guerrouj a couru le 1 500 m en 3 min 26 s 00, un record toujours invaincu en 2024.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO053",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Quel est le plus vieux tournoi national de football au monde, créé en Angleterre en 1871 ?",
+    "options": [
+      "La FA Cup",
+      "La Copa del Rey",
+      "La Coupe de France",
+      "La Coppa Italia"
+    ],
+    "correctAnswer": 0,
+    "hint": "Sa finale se joue traditionnellement au stade de Wembley.",
+    "explanation": "La Football Association Challenge Cup (FA Cup), lancée lors de la saison 1871-1872, est la plus ancienne compétition de football au monde.",
+    "source": "The Football Association (The FA)",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO054",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "Dans quelle ville française se sont déroulés les tout premiers Jeux olympiques d'hiver en 1924 ?",
+    "options": [
+      "Grenoble",
+      "Chamonix",
+      "Albertville",
+      "Annecy"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette station alpine se situe au pied du mont Blanc.",
+    "explanation": "Chamonix a accueilli en janvier-février 1924 la « Semaine internationale des sports d'hiver », reconnue rétroactivement comme les premiers Jeux olympiques d'hiver.",
+    "source": "CIO — Chamonix 1924",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO055",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Quel légendaire pilote brésilien, triple champion du monde de Formule 1 (1988, 1990, 1991), a perdu la vie à Imola en 1994 ?",
+    "options": [
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Ayrton Senna",
+      "Rubens Barrichello"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il était surnommé « Magic » et portait un casque jaune à bandes verte et bleue.",
+    "explanation": "Ayrton Senna, triple champion du monde avec McLaren, est décédé le 1er mai 1994 lors du Grand Prix de Saint-Marin à Imola.",
+    "source": "FIA — Histoire de la F1",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO056",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "Jusqu'en 2024, quel judoka français des poids lourds détient le record de médailles d'or olympiques en judo (5 au total, dont 3 en individuel et 2 par équipes) ?",
+    "options": [
+      "David Douillet",
+      "Lucie Décosse",
+      "Clarisse Agbegnenou",
+      "Teddy Riner"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a allumé la vasque olympique lors de la cérémonie d'ouverture de Paris 2024.",
+    "explanation": "En remportant l'or en individuel et par équipes mixtes à Paris 2024, Teddy Riner a porté son bilan à 5 médailles d'or olympiques (et 7 médailles olympiques au total).",
+    "source": "CIO / IJF — Paris 2024",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO057",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Combien dure un quart-temps dans un match officiel de NBA ?",
+    "options": [
+      "12 minutes",
+      "10 minutes",
+      "15 minutes",
+      "8 minutes"
+    ],
+    "correctAnswer": 0,
+    "hint": "Un match NBA dure 48 minutes au total, contre 40 minutes en FIBA.",
+    "explanation": "Un match NBA comporte quatre quart-temps de 12 minutes (48 minutes), alors que les compétitions FIBA jouent quatre quart-temps de 10 minutes (40 minutes).",
+    "source": "NBA — Règlement officiel",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO058",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "En quelle année la Premier League anglaise a-t-elle disputé sa toute première saison sous ce nom ?",
+    "options": [
+      "1988-1989",
+      "1992-1993",
+      "1995-1996",
+      "1990-1991"
+    ],
+    "correctAnswer": 1,
+    "hint": "Manchester United en a été le premier champion.",
+    "explanation": "La Premier League a été fondée en 1992 par les clubs de première division anglaise et sa saison inaugurale (1992-1993) a été remportée par Manchester United.",
+    "source": "Premier League — Histoire",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO059",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "Quel perchiste suédois a battu le record du monde du saut à la perche à de multiples reprises, atteignant 6,26 m en août 2024 ?",
+    "options": [
+      "Renaud Lavillenie",
+      "Sergueï Bubka",
+      "Armand Duplantis",
+      "Sam Kendricks"
+    ],
+    "correctAnswer": 2,
+    "hint": "On le surnomme « Mondo ».",
+    "explanation": "Armand « Mondo » Duplantis a remporté l'or olympique à Paris 2024 avec 6,25 m avant de porter le record du monde à 6,26 m en Silésie le 25 août 2024.",
+    "source": "World Athletics — Records 2024",
+    "language": "fr",
+    "countryTag": "SE"
+  },
+  {
+    "id": "SPO060",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Jusqu'en 2024, quel pays détient le record de victoires en Coupe d'Afrique des nations (CAN) avec 7 titres ?",
+    "options": [
+      "Cameroun",
+      "Ghana",
+      "Nigeria",
+      "Égypte"
+    ],
+    "correctAnswer": 3,
+    "hint": "Les Pharaons ont notamment remporté trois éditions consécutives en 2006, 2008 et 2010.",
+    "explanation": "L'Égypte domine le palmarès de la CAN jusqu'en 2024 avec 7 titres (1957, 1959, 1986, 1998, 2006, 2008, 2010).",
+    "source": "CAF — Palmarès de la CAN",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "SPO061",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "Au tennis, comment s'appelle le système de score particulier utilisé pour départager deux joueurs à 6 jeux partout dans un set ?",
+    "options": [
+      "Le tie-break (jeu décisif)",
+      "Le break-point",
+      "L'avantage",
+      "Le golden set"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il se joue généralement en 7 points gagnants avec deux points d'écart.",
+    "explanation": "Le tie-break (ou jeu décisif), introduit dans les années 1970, départage les joueurs à 6-6 ; le premier à 7 points avec 2 points d'écart remporte le set.",
+    "source": "ITF — Règles du tennis",
+    "language": "fr"
+  },
+  {
+    "id": "SPO062",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "Quel athlète américain a remporté quatre médailles d'or (100 m, 200 m, saut en longueur et 4 × 100 m) aux Jeux olympiques de Berlin en 1936 ?",
+    "options": [
+      "Carl Lewis",
+      "Jesse Owens",
+      "Jim Thorpe",
+      "Bob Beamon"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses exploits ont eu lieu sous les yeux d'Adolf Hitler.",
+    "explanation": "Jesse Owens a triomphé dans quatre épreuves aux Jeux de Berlin 1936, marquant l'histoire olympique et sportive.",
+    "source": "CIO — Berlin 1936",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO063",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Quel pilote néerlandais a remporté quatre titres consécutifs de champion du monde de Formule 1 de 2021 à 2024 avec Red Bull Racing ?",
+    "options": [
+      "Lando Norris",
+      "Charles Leclerc",
+      "Max Verstappen",
+      "Carlos Sainz"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il court sous le numéro 1 depuis 2022.",
+    "explanation": "Max Verstappen a remporté les championnats du monde pilotes de F1 en 2021, 2022, 2023 et 2024 au volant d'une Red Bull.",
+    "source": "FIA — Formule 1 (2021–2024)",
+    "language": "fr",
+    "countryTag": "NL"
+  },
+  {
+    "id": "SPO064",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "Dans le jargon de la boxe et du MMA, que signifie l'abréviation « TKO » ?",
+    "options": [
+      "Total Kick Out",
+      "Time Keep Over",
+      "Tactical Knock Over",
+      "Technical Knock-Out"
+    ],
+    "correctAnswer": 3,
+    "hint": "L'arbitre ou le médecin arrête le combat pour protéger un combattant qui ne peut plus se défendre.",
+    "explanation": "Un TKO (Technical Knock-Out, ou KO technique) intervient lorsque l'arbitre arrête le combat parce qu'un combattant est incapable de continuer en toute sécurité.",
+    "source": "Règlement unifié de boxe et MMA",
+    "language": "fr"
+  },
+  {
+    "id": "SPO065",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Quelle sélection nationale a remporté l'Euro 2024 de football organisé en Allemagne ?",
+    "options": [
+      "Espagne",
+      "Angleterre",
+      "France",
+      "Allemagne"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle a battu l'Angleterre 2-1 en finale à Berlin.",
+    "explanation": "L'Espagne a remporté l'Euro 2024 en battant l'Angleterre 2-1 à Berlin, devenant la première nation à compter 4 titres européens.",
+    "source": "UEFA — Euro 2024",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "SPO066",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "medium",
+    "question": "Combien d'épreuves composent le décathlon masculin en athlétisme ?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le préfixe grec « déca- » donne directement la réponse.",
+    "explanation": "Le décathlon regroupe 10 épreuves disputées sur deux jours (courses, sauts et lancers), tandis que l'heptathlon féminin en compte 7.",
+    "source": "World Athletics — Épreuves combinées",
+    "language": "fr"
+  },
+  {
+    "id": "SPO067",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Quelle franchise NBA a remporté son 18e titre de champion en juin 2024, prenant seule la tête du palmarès historique devant les Lakers ?",
+    "options": [
+      "Chicago Bulls",
+      "Golden State Warriors",
+      "Boston Celtics",
+      "Miami Heat"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette équipe joue en vert et blanc au TD Garden.",
+    "explanation": "En battant les Dallas Mavericks 4-1 en finales NBA 2024, les Boston Celtics ont décroché leur 18e titre, un de plus que les Los Angeles Lakers (17).",
+    "source": "NBA — Finales 2024",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO068",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Avec 8 trophées remportés jusqu'en 2024, quel footballeur détient le record absolu de Ballons d'or ?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Johan Cruyff",
+      "Lionel Messi"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a reçu son huitième Ballon d'or en octobre 2023.",
+    "explanation": "Lionel Messi détient le record avec 8 Ballons d'or (2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023), devant Cristiano Ronaldo (5).",
+    "source": "France Football — Palmarès Ballon d'or",
+    "language": "fr",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO069",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "medium",
+    "question": "En quelle année les Jeux olympiques de Tokyo 2020 ont-ils finalement eu lieu en raison de la pandémie de Covid-19 ?",
+    "options": [
+      "2021",
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ils ont été reportés d'un an tout en conservant le nom « Tokyo 2020 ».",
+    "explanation": "Initialement prévus en 2020, les Jeux olympiques de Tokyo se sont tenus du 23 juillet au 8 août 2021, un report inédit en temps de paix.",
+    "source": "CIO — Tokyo 2020",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO070",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "medium",
+    "question": "Dans quelle ville australienne se déroule chaque mois de janvier l'Open d'Australie de tennis ?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth"
+    ],
+    "correctAnswer": 1,
+    "hint": "Le court central porte le nom de Rod Laver Arena.",
+    "explanation": "L'Open d'Australie se joue depuis 1972 à Melbourne, au complexe de Melbourne Park, sur surface dure.",
+    "source": "Tennis Australia — Australian Open",
+    "language": "fr",
+    "countryTag": "AU"
+  },
+  {
+    "id": "SPO071",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "medium",
+    "question": "Dans le MotoGP, quelle est la cylindrée maximale des moteurs des motos de la catégorie reine depuis 2012 (et en vigueur en 2024) ?",
+    "options": [
+      "500 cm³",
+      "800 cm³",
+      "1 000 cm³",
+      "1 250 cm³"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cela correspond exactement à 1 litre.",
+    "explanation": "Depuis la saison 2012 et jusqu'en 2024, la catégorie reine du MotoGP utilise des moteurs quatre temps d'une cylindrée maximale de 1 000 cm³.",
+    "source": "FIM — Règlement MotoGP",
+    "language": "fr"
+  },
+  {
+    "id": "SPO072",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "medium",
+    "question": "Quel temps représente le record du monde masculin du 200 mètres établi par Usain Bolt à Berlin en 2009 (toujours en vigueur en 2024) ?",
+    "options": [
+      "19,32 s",
+      "19,45 s",
+      "19,60 s",
+      "19,19 s"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a amélioré son propre record de 19,30 s de onze centièmes.",
+    "explanation": "Le 20 août 2009 à Berlin, Usain Bolt a couru le 200 m en 19,19 secondes, un record du monde toujours invaincu en 2024.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "JM"
+  },
+  {
+    "id": "SPO073",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "medium",
+    "question": "Combien de disciplines olympiques de lutte existent aux Jeux olympiques modernes ?",
+    "options": [
+      "2 (lutte libre et lutte gréco-romaine)",
+      "3 (libre, gréco-romaine et sumo)",
+      "1 (lutte libre uniquement)",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "hint": "Dans l'une d'elles, il est interdit de saisir les jambes de l'adversaire.",
+    "explanation": "Les Jeux olympiques comptent deux styles de lutte : la lutte libre (hommes et femmes) et la lutte gréco-romaine (hommes, prises au-dessus de la ceinture uniquement).",
+    "source": "United World Wrestling / CIO",
+    "language": "fr"
+  },
+  {
+    "id": "SPO074",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "medium",
+    "question": "Quel club marocain de Casablanca a remporté sa troisième Ligue des champions de la CAF en 2022 face à Al Ahly ?",
+    "options": [
+      "Raja Club Athletic",
+      "Wydad Athletic Club",
+      "AS FAR",
+      "RS Berkane"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ses couleurs traditionnelles sont le rouge et le blanc.",
+    "explanation": "Le Wydad Athletic Club (WAC) a battu Al Ahly 2-0 au complexe Mohammed-V le 30 mai 2022, remportant son 3e sacre continental (après 1992 et 2017).",
+    "source": "CAF — Ligue des champions 2022",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO075",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "medium",
+    "question": "Quel meneur des Golden State Warriors a dépassé Ray Allen en décembre 2021 pour devenir le recordman de paniers à trois points réussis en NBA ?",
+    "options": [
+      "Klay Thompson",
+      "James Harden",
+      "Stephen Curry",
+      "Damian Lillard"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a révolutionné le tir longue distance en NBA.",
+    "explanation": "Le 14 décembre 2021 au Madison Square Garden, Stephen Curry a dépassé les 2 973 tirs à trois points de Ray Allen en saison régulière.",
+    "source": "NBA — Records officiels",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO076",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "En quelle année Mike Powell a-t-il établi le record du monde masculin du saut en longueur (8,95 m) à Tokyo, toujours invaincu en 2024 ?",
+    "options": [
+      "1991",
+      "1988",
+      "1996",
+      "1984"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a battu ce jour-là le record mythique de Bob Beamon (8,90 m) vieux de 23 ans.",
+    "explanation": "Le 30 août 1991 aux Championnats du monde de Tokyo, Mike Powell a sauté à 8,95 m, devançant Carl Lewis et effaçant la marque de Bob Beamon de 1968.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO077",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "Quel attaquant français détient le record du plus grand nombre de buts marqués lors d'une seule édition de la Coupe du monde (13 buts en 1958) ?",
+    "options": [
+      "Raymond Kopa",
+      "Just Fontaine",
+      "Michel Platini",
+      "Kylian Mbappé"
+    ],
+    "correctAnswer": 1,
+    "hint": "Né à Marrakech, il a réalisé cet exploit en Suède en 1958.",
+    "explanation": "Just Fontaine, né à Marrakech en 1933, a inscrit 13 buts en seulement 6 matchs lors de la Coupe du monde 1958 en Suède, un record toujours inégalé en 2024.",
+    "source": "FIFA — Coupe du monde 1958",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO078",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "Quelle joueuse allemande est la seule personne de l'histoire du tennis à avoir réalisé le « Golden Slam » calendaire en simple (les 4 Grands Chelems + l'or olympique la même année, en 1988) ?",
+    "options": [
+      "Angelique Kerber",
+      "Martina Navratilova",
+      "Steffi Graf",
+      "Monica Seles"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a remporté l'or olympique aux Jeux de Séoul en 1988.",
+    "explanation": "En 1988, Steffi Graf a remporté l'Open d'Australie, Roland-Garros, Wimbledon, l'US Open et la médaille d'or olympique à Séoul.",
+    "source": "ITF — Histoire du tennis",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "SPO079",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Quel coureur éthiopien a remporté le marathon des Jeux olympiques de Rome en 1960 en courant pieds nus ?",
+    "options": [
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Miruts Yifter",
+      "Abebe Bikila"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a de nouveau remporté le marathon olympique à Tokyo en 1964, cette fois chaussé.",
+    "explanation": "Abebe Bikila est devenu à Rome en 1960 le premier champion olympique d'Afrique subsaharienne, en courant les 42,195 km pieds nus.",
+    "source": "CIO — Rome 1960",
+    "language": "fr",
+    "countryTag": "ET"
+  },
+  {
+    "id": "SPO080",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "Sur quel circuit britannique s'est déroulé le tout premier Grand Prix comptant pour le championnat du monde de Formule 1, le 13 mai 1950 ?",
+    "options": [
+      "Silverstone",
+      "Brands Hatch",
+      "Donington Park",
+      "Brooklands"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce circuit a été aménagé sur une ancienne base aérienne de la RAF.",
+    "explanation": "Le 13 mai 1950, le Grand Prix de Grande-Bretagne à Silverstone a inauguré le championnat du monde de F1, avec la victoire de Giuseppe Farina sur Alfa Romeo.",
+    "source": "FIA — Archives 1950",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO081",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "Quel pivot américain détient le record absolu de points marqués par un joueur en un seul match de NBA (100 points le 2 mars 1962) ?",
+    "options": [
+      "Bill Russell",
+      "Wilt Chamberlain",
+      "Kareem Abdul-Jabbar",
+      "Elgin Baylor"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il portait alors le maillot des Philadelphia Warriors face aux New York Knicks.",
+    "explanation": "Le 2 mars 1962 à Hershey (Pennsylvanie), Wilt Chamberlain a inscrit 100 points lors de la victoire 169-147 des Philadelphia Warriors contre les Knicks.",
+    "source": "NBA — Archives 1962",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO082",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "hard",
+    "question": "Quel athlète marocain a été le premier homme de l'histoire à courir le 5 000 mètres en moins de 13 minutes (12 min 58 s 39 à Rome en 1987) ?",
+    "options": [
+      "Hicham El Guerrouj",
+      "Brahim Boutayeb",
+      "Saïd Aouita",
+      "Salah Hissou"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il avait remporté l'or olympique du 5 000 m à Los Angeles en 1984.",
+    "explanation": "Le 22 juillet 1987 à Rome, Saïd Aouita est devenu le premier athlète à franchir la barrière mythique des 13 minutes sur 5 000 mètres.",
+    "source": "World Athletics — Histoire du 5 000 m",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO083",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "Dans quel stade de Lisbonne le Celtic Glasgow est-il devenu en 1967 le premier club britannique à remporter la Coupe d'Europe des clubs champions ?",
+    "options": [
+      "Estádio da Luz",
+      "Estádio José Alvalade",
+      "Estádio do Restelo",
+      "Estádio Nacional (Jamor)"
+    ],
+    "correctAnswer": 3,
+    "hint": "Les joueurs écossais ont été surnommés les « Lisbon Lions ».",
+    "explanation": "Le 25 mai 1967 à l'Estádio Nacional de Lisbonne, le Celtic a battu l'Inter Milan 2-1, devenant le premier club britannique sacré champion d'Europe.",
+    "source": "UEFA — Finale 1967",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "SPO084",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "hard",
+    "question": "En quelle année s'est déroulé à Kinshasa (Zaïre) le combat mythique « The Rumble in the Jungle » entre Mohamed Ali et George Foreman ?",
+    "options": [
+      "1974",
+      "1971",
+      "1975",
+      "1978"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ali y a utilisé sa célèbre tactique du « rope-a-dope ».",
+    "explanation": "Le 30 octobre 1974 à Kinshasa, Mohamed Ali a mis George Foreman KO au 8e round pour reconquérir le titre mondial des poids lourds.",
+    "source": "International Boxing Hall of Fame",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO085",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "Combien de temps a duré le match le plus long de l'histoire du tennis professionnel, entre John Isner et Nicolas Mahut à Wimbledon en 2010 ?",
+    "options": [
+      "8 heures et 42 minutes",
+      "11 heures et 5 minutes",
+      "9 heures et 55 minutes",
+      "13 heures et 10 minutes"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il s'est étalé sur trois jours et s'est conclu 70-68 au cinquième set.",
+    "explanation": "Disputé du 22 au 24 juin 2010 à Wimbledon, le match Isner–Mahut a duré 11 heures et 5 minutes, un record absolu qui a ensuite conduit à l'instauration du tie-break au 5e set.",
+    "source": "Wimbledon / ITF",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO086",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Quelle gymnaste roumaine a obtenu le tout premier 10 parfait de l'histoire des Jeux olympiques à Montréal en 1976 ?",
+    "options": [
+      "Svetlana Khorkina",
+      "Simone Biles",
+      "Nadia Comăneci",
+      "Larisa Latynina"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle n'avait que 14 ans et le tableau d'affichage a indiqué « 1.00 ».",
+    "explanation": "Aux Jeux de Montréal en 1976, Nadia Comăneci (14 ans) a reçu la première note parfaite de 10,00 aux barres asymétriques, puis six autres au cours des mêmes Jeux.",
+    "source": "CIO — Montréal 1976",
+    "language": "fr",
+    "countryTag": "RO"
+  },
+  {
+    "id": "SPO087",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "Quel athlète cubain détient depuis 1993 le record du monde masculin du saut en hauteur (2,45 m), toujours en vigueur en 2024 ?",
+    "options": [
+      "Mutaz Essa Barshim",
+      "Ivan Ukhov",
+      "Patrik Sjöberg",
+      "Javier Sotomayor"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a réalisé ce saut à Salamanque, en Espagne.",
+    "explanation": "Le 27 juillet 1993 à Salamanque, Javier Sotomayor a franchi 2,45 m, un record du monde qui reste invaincu jusqu'en 2024.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "CU"
+  },
+  {
+    "id": "SPO088",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "Quel pilote argentin a remporté cinq titres de champion du monde de Formule 1 dans les années 1950 avec quatre constructeurs différents ?",
+    "options": [
+      "Juan Manuel Fangio",
+      "Alberto Ascari",
+      "Stirling Moss",
+      "Jack Brabham"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a été sacré avec Alfa Romeo, Maserati, Mercedes et Ferrari.",
+    "explanation": "Juan Manuel Fangio a remporté cinq titres mondiaux (1951, 1954, 1955, 1956, 1957), un record qui a tenu 46 ans jusqu'à Michael Schumacher en 2003.",
+    "source": "FIA — Hall of Fame",
+    "language": "fr",
+    "countryTag": "AR"
+  },
+  {
+    "id": "SPO089",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "En quelle année l'arbitrage vidéo (VAR) a-t-il été utilisé pour la première fois en phase finale de la Coupe du monde masculine de football ?",
+    "options": [
+      "2014",
+      "2018",
+      "2022",
+      "2010"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette édition s'est déroulée en Russie.",
+    "explanation": "La technologie VAR (Video Assistant Referee) a fait ses débuts en Coupe du monde masculine lors de l'édition 2018 en Russie.",
+    "source": "FIFA — Coupe du monde 2018",
+    "language": "fr"
+  },
+  {
+    "id": "SPO090",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "Qui a inventé le jeu de basket-ball en décembre 1891 à Springfield, dans le Massachusetts ?",
+    "options": [
+      "Walter Camp",
+      "William G. Morgan",
+      "James Naismith",
+      "Abner Doubleday"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cet enseignant canadien a utilisé des paniers de pêches comme cibles.",
+    "explanation": "Le Canadien James Naismith a inventé le basket-ball en décembre 1891 au YMCA de Springfield afin d'occuper ses étudiants en intérieur durant l'hiver.",
+    "source": "Naismith Memorial Basketball Hall of Fame",
+    "language": "fr",
+    "countryTag": "CA"
+  },
+  {
+    "id": "SPO091",
+    "category": "sports",
+    "subcategory": "athletics",
+    "difficulty": "hard",
+    "question": "Qui est devenu le 6 mai 1954 à Oxford le premier homme à courir le mile (1 609 m) en moins de 4 minutes (3 min 59 s 4) ?",
+    "options": [
+      "Sebastian Coe",
+      "Steve Ovett",
+      "John Landy",
+      "Roger Bannister"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il était alors étudiant en médecine britannique.",
+    "explanation": "Le Britannique Roger Bannister a brisé la barrière mythique des 4 minutes sur le mile le 6 mai 1954 sur la piste d'Iffley Road à Oxford.",
+    "source": "World Athletics — Histoire",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO092",
+    "category": "sports",
+    "subcategory": "combat_sports",
+    "difficulty": "hard",
+    "question": "En quelle année le judo a-t-il fait sa première apparition au programme officiel des Jeux olympiques ?",
+    "options": [
+      "1964 (Tokyo)",
+      "1972 (Munich)",
+      "1956 (Melbourne)",
+      "1984 (Los Angeles)"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a été introduit lors de Jeux organisés dans son pays d'origine.",
+    "explanation": "Le judo est entré au programme olympique masculin à Tokyo en 1964, avant d'être officiellement ouvert aux femmes à Barcelone en 1992.",
+    "source": "CIO / IJF",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "SPO093",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "Qui est le seul footballeur de l'histoire (jusqu'en 2024) à avoir remporté trois Coupes du monde en tant que joueur ?",
+    "options": [
+      "Diego Maradona",
+      "Pelé",
+      "Cafu",
+      "Franz Beckenbauer"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a été sacré en 1958, 1962 et 1970 avec le Brésil.",
+    "explanation": "Edson Arantes do Nascimento, dit Pelé, reste jusqu'en 2024 le seul joueur à avoir gagné trois Coupes du monde (1958, 1962, 1970).",
+    "source": "FIFA — Légendes",
+    "language": "fr",
+    "countryTag": "BR"
+  },
+  {
+    "id": "SPO094",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Quelle nouvelle discipline urbaine de danse a fait ses débuts olympiques officiels aux Jeux de Paris 2024 ?",
+    "options": [
+      "Le parkour",
+      "La capoeira",
+      "Le breaking (breakdance)",
+      "Le hip-hop freestyle"
+    ],
+    "correctAnswer": 2,
+    "hint": "Les athlètes y sont appelés B-Boys et B-Girls.",
+    "explanation": "Le breaking a fait son entrée officielle aux Jeux olympiques à Paris en 2024, disputé place de la Concorde.",
+    "source": "CIO — Paris 2024",
+    "language": "fr"
+  },
+  {
+    "id": "SPO095",
+    "category": "sports",
+    "subcategory": "tennis",
+    "difficulty": "hard",
+    "question": "Quel joueur australien est le dernier homme de l'histoire (jusqu'en 2024) à avoir réalisé le Grand Chelem calendaire en simple (1962 et 1969) ?",
+    "options": [
+      "Roy Emerson",
+      "Ken Rosewall",
+      "John Newcombe",
+      "Rod Laver"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le court principal de l'Open d'Australie porte son nom.",
+    "explanation": "Rod Laver a remporté les quatre tournois du Grand Chelem la même année en 1962 (amateur) puis en 1969 (ère Open), exploit inégalé chez les hommes jusqu'en 2024.",
+    "source": "ITF / International Tennis Hall of Fame",
+    "language": "fr",
+    "countryTag": "AU"
+  },
+  {
+    "id": "SPO096",
+    "category": "sports",
+    "subcategory": "motorsports",
+    "difficulty": "hard",
+    "question": "Quel pilote français détient jusqu'en 2024 le record absolu de titres en Championnat du monde des rallyes (WRC) avec 9 couronnes consécutives (2004–2012) ?",
+    "options": [
+      "Sébastien Loeb",
+      "Sébastien Ogier",
+      "Juha Kankkunen",
+      "Tommi Mäkinen"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son copilote historique était le Monégasque Daniel Elena.",
+    "explanation": "Sébastien Loeb a remporté neuf titres mondiaux WRC d'affilée de 2004 à 2012 avec Citroën, devant Sébastien Ogier (8 titres jusqu'en 2024).",
+    "source": "FIA — Palmarès WRC",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "SPO097",
+    "category": "sports",
+    "subcategory": "records",
+    "difficulty": "hard",
+    "question": "Quel athlète britannique détient depuis 1995 le record du monde masculin du triple saut (18,29 m), toujours invaincu en 2024 ?",
+    "options": [
+      "Christian Taylor",
+      "Jonathan Edwards",
+      "Pedro Pichardo",
+      "Teddy Tamgho"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a réalisé cet exploit aux Championnats du monde de Göteborg.",
+    "explanation": "Le 7 août 1995 à Göteborg, Jonathan Edwards a sauté 18,29 m au triple saut, devenant le premier homme au-delà des 18 mètres et conservant ce record en 2024.",
+    "source": "World Athletics — Records du monde",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "SPO098",
+    "category": "sports",
+    "subcategory": "football",
+    "difficulty": "hard",
+    "question": "En quelle année le Maroc est-il devenu le premier pays africain à franchir le premier tour (phase de groupes) d'une Coupe du monde de football ?",
+    "options": [
+      "1970",
+      "1978",
+      "1986",
+      "1994"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette édition s'est jouée au Mexique, où le Maroc a devancé l'Angleterre, la Pologne et le Portugal.",
+    "explanation": "Lors du Mondial 1986 au Mexique, le Maroc a terminé premier de son groupe (0-0 contre la Pologne, 0-0 contre l'Angleterre, 3-1 contre le Portugal) pour atteindre les huitièmes de finale.",
+    "source": "FIFA — Coupe du monde 1986",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "SPO099",
+    "category": "sports",
+    "subcategory": "basketball",
+    "difficulty": "hard",
+    "question": "Combien de titres de champion NBA Bill Russell a-t-il remportés avec les Boston Celtics entre 1957 et 1969 (record absolu pour un joueur jusqu'en 2024) ?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il possède plus de bagues de champion que de doigts sur les deux mains.",
+    "explanation": "Bill Russell a remporté 11 titres NBA en 13 saisons avec les Boston Celtics, un record individuel toujours inégalé en 2024.",
+    "source": "NBA — Légendes",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "SPO100",
+    "category": "sports",
+    "subcategory": "olympics",
+    "difficulty": "hard",
+    "question": "Quelle est la devise olympique officielle depuis sa mise à jour par le CIO en juillet 2021 ?",
+    "options": [
+      "Plus vite, plus haut, plus fort – ensemble",
+      "L'important n'est pas de gagner mais de participer",
+      "Unité, force, courage",
+      "Plus loin, plus haut, plus libre"
+    ],
+    "correctAnswer": 0,
+    "hint": "Le mot « ensemble » (Communiter) a été ajouté à la devise historique de 1894.",
+    "explanation": "En juillet 2021, le CIO a ajouté « – ensemble » à la devise historique « Citius, Altius, Fortius » (Plus vite, plus haut, plus fort), devenue « Citius, Altius, Fortius – Communiter ».",
+    "source": "Comité international olympique (CIO)",
+    "language": "fr"
+  }
+]

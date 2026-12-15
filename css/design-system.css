@@ -1,0 +1,279 @@
+/* ==========================================================================
+   ATLAS QUIZ — WORLD KNOWLEDGE CHALLENGE
+   Design System, Color Tokens, Unlockable Themes, Typography & Accessibility
+   ========================================================================== */
+
+:root,
+[data-theme="theme_midnight"] {
+  --bg-canvas: #070f20;
+  --bg-canvas-elevated: #0b1730;
+  --bg-surface: #102040;
+  --bg-surface-hover: #152952;
+  --bg-surface-alt: #0c1933;
+  --bg-glass: rgba(12, 25, 51, 0.88);
+
+  --royal-blue: #1b3f8b;
+  --royal-blue-light: #2b59ba;
+  --gold-primary: #d4af37;
+  --gold-bright: #ebd074;
+  --gold-deep: #a4811d;
+  --gold-soft: rgba(212, 175, 55, 0.14);
+  --gold-border: rgba(212, 175, 55, 0.32);
+
+  --text-primary: #f6f4ee;
+  --text-secondary: #c2cde3;
+  --text-muted: #8b9bb8;
+  --text-on-gold: #091224;
+
+  --border-subtle: rgba(246, 244, 238, 0.09);
+  --border-strong: rgba(246, 244, 238, 0.18);
+
+  --state-success: #22a86d;
+  --state-success-bg: rgba(34, 168, 109, 0.16);
+  --state-danger: #d94e5a;
+  --state-danger-bg: rgba(217, 78, 90, 0.16);
+  --state-warning: #e09f3e;
+  --state-info: #2e86de;
+
+  --shadow-sm: 0 4px 12px rgba(3, 8, 20, 0.28);
+  --shadow-md: 0 10px 28px rgba(3, 8, 20, 0.42);
+  --shadow-lg: 0 18px 44px rgba(2, 6, 16, 0.56);
+
+  --hero-gradient: linear-gradient(145deg, #132b5e 0%, #0b1834 58%, #091327 100%);
+  --gold-gradient: linear-gradient(135deg, #ebd074 0%, #d4af37 55%, #b38d22 100%);
+  --royal-gradient: linear-gradient(135deg, #214ba3 0%, #15316e 100%);
+  --is-light-theme: 0;
+}
+
+/* Light Theme Declination — Unlockable in Shop ("Ivoire d'Atlas") */
+[data-theme="theme_ivory"] {
+  --bg-canvas: #f5f2e9;
+  --bg-canvas-elevated: #ebe6d8;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f9f6ee;
+  --bg-surface-alt: #efeadd;
+  --bg-glass: rgba(255, 255, 255, 0.92);
+
+  --royal-blue: #163678;
+  --royal-blue-light: #214da3;
+  --gold-primary: #a67f18;
+  --gold-bright: #c99e28;
+  --gold-deep: #80600e;
+  --gold-soft: rgba(166, 127, 24, 0.12);
+  --gold-border: rgba(166, 127, 24, 0.32);
+
+  --text-primary: #0b162c;
+  --text-secondary: #324363;
+  --text-muted: #5d6e8c;
+  --text-on-gold: #ffffff;
+
+  --border-subtle: rgba(11, 22, 44, 0.09);
+  --border-strong: rgba(11, 22, 44, 0.18);
+
+  --state-success: #188655;
+  --state-success-bg: rgba(24, 134, 85, 0.13);
+  --state-danger: #c43844;
+  --state-danger-bg: rgba(196, 56, 68, 0.12);
+  --state-warning: #c5821e;
+  --state-info: #1f6ec2;
+
+  --shadow-sm: 0 3px 10px rgba(11, 22, 44, 0.06);
+  --shadow-md: 0 10px 26px rgba(11, 22, 44, 0.1);
+  --shadow-lg: 0 18px 40px rgba(11, 22, 44, 0.15);
+
+  --hero-gradient: linear-gradient(145deg, #163573 0%, #0d2149 100%);
+  --gold-gradient: linear-gradient(135deg, #c99e28 0%, #9e7815 100%);
+  --royal-gradient: linear-gradient(135deg, #1f4aa1 0%, #14306b 100%);
+  --is-light-theme: 1;
+}
+
+/* Warm Moroccan Imperial Theme — Unlockable in Shop ("Or de Marrakech") */
+[data-theme="theme_kasbah"] {
+  --bg-canvas: #120e0c;
+  --bg-canvas-elevated: #1c1511;
+  --bg-surface: #251c16;
+  --bg-surface-hover: #30241c;
+  --bg-surface-alt: #19130f;
+  --bg-glass: rgba(28, 21, 17, 0.9);
+
+  --royal-blue: #8c4a27;
+  --royal-blue-light: #b36237;
+  --gold-primary: #dfb84a;
+  --gold-bright: #f2d57e;
+  --gold-deep: #ab8622;
+  --gold-soft: rgba(223, 184, 74, 0.15);
+  --gold-border: rgba(223, 184, 74, 0.34);
+
+  --text-primary: #f8f3ea;
+  --text-secondary: #d9cbb8;
+  --text-muted: #9e8f7c;
+  --text-on-gold: #18110b;
+
+  --hero-gradient: linear-gradient(145deg, #3a2316 0%, #1f1510 60%, #150e0b 100%);
+  --royal-gradient: linear-gradient(135deg, #9c522b 0%, #6d3619 100%);
+}
+
+/* Deep Oceanic Emerald Theme — Unlockable in Shop ("Océan Émeraude") */
+[data-theme="theme_ocean"] {
+  --bg-canvas: #06171e;
+  --bg-canvas-elevated: #0a222c;
+  --bg-surface: #0f2e3b;
+  --bg-surface-hover: #153c4c;
+  --bg-surface-alt: #0b232e;
+  --bg-glass: rgba(10, 34, 44, 0.9);
+
+  --royal-blue: #16697a;
+  --royal-blue-light: #1f8a9e;
+  --gold-primary: #d9b64e;
+  --gold-bright: #f0d47d;
+  --gold-deep: #a38324;
+  --gold-soft: rgba(217, 182, 78, 0.15);
+  --gold-border: rgba(217, 182, 78, 0.32);
+
+  --text-primary: #f3f7f6;
+  --text-secondary: #bdd2d6;
+  --text-muted: #829fa6;
+  --text-on-gold: #06181f;
+
+  --hero-gradient: linear-gradient(145deg, #124857 0%, #0b2833 60%, #071b23 100%);
+  --royal-gradient: linear-gradient(135deg, #1b7a8c 0%, #10505e 100%);
+}
+
+/* Typography, Radii & Motion Tokens */
+:root {
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 240ms;
+  --duration-slow: 400ms;
+
+  --header-height: 64px;
+  --bottom-nav-height: 68px;
+  --container-max: 1140px;
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(circle at 50% 0%, rgba(33, 75, 163, 0.16), transparent 60%);
+  color: var(--text-primary);
+  line-height: 1.55;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+[dir="rtl"] body {
+  line-height: 1.7;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+a {
+  color: var(--gold-primary);
+  text-decoration: none;
+}
+
+/* Focus Accessibility */
+:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+/* Directional Icon Flipping in Arabic RTL */
+[dir="rtl"] .icon-directional {
+  transform: scaleX(-1);
+}
+
+/* Screen-reader Utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Reduced Motion Support (System & In-App Toggle) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body.reduced-motion *,
+body.reduced-motion *::before,
+body.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

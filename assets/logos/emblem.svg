@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Atlas Quiz Emblem">
+  <defs>
+    <linearGradient id="atlasGold" x1="18" y1="14" x2="102" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5DF8E"/>
+      <stop offset="48%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9F7A1C"/>
+    </linearGradient>
+    <radialGradient id="atlasNavy" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#183672"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="url(#atlasNavy)" stroke="url(#atlasGold)" stroke-width="4.5"/>
+  <!-- Outer globe parallels & meridians -->
+  <ellipse cx="60" cy="60" rx="34" ry="53" stroke="url(#atlasGold)" stroke-width="2.6" stroke-opacity="0.72"/>
+  <path d="M12 42 C32 49, 88 49, 108 42" stroke="url(#atlasGold)" stroke-width="2.4" stroke-opacity="0.68" stroke-linecap="round"/>
+  <path d="M11 78 C32 71, 88 71, 109 78" stroke="url(#atlasGold)" stroke-width="2.4" stroke-opacity="0.68" stroke-linecap="round"/>
+  <line x1="8" y1="60" x2="36" y2="60" stroke="url(#atlasGold)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="84" y1="60" x2="112" y2="60" stroke="url(#atlasGold)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="60" y1="7" x2="60" y2="23" stroke="url(#atlasGold)" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="60" y1="84" x2="60" y2="113" stroke="url(#atlasGold)" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Integrated geometric Letter A -->
+  <path d="M60 22 L33 92 H43.5 L49.5 75 H70.5 L76.5 92 H87 L60 22 Z M53.2 65 L60 45.2 L66.8 65 H53.2 Z" fill="url(#atlasGold)"/>
+</svg>

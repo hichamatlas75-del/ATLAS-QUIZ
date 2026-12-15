@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "NAT001",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "What is the fastest land animal in the world by top speed?",
+    "options": [
+      "The thoroughbred horse",
+      "The springbok",
+      "The cheetah",
+      "The lion"
+    ],
+    "correctAnswer": 2,
+    "hint": "This spotted big cat lives mainly in Africa.",
+    "explanation": "The cheetah (Acinonyx jubatus) can accelerate to top speeds of roughly 100 to 110 km/h in short bursts.",
+    "source": "National Geographic — Cheetah",
+    "language": "en"
+  },
+  {
+    "id": "NAT002",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "What is the largest animal currently living on Earth?",
+    "options": [
+      "The blue whale",
+      "The whale shark",
+      "The African elephant",
+      "The giant squid"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is a marine mammal that feeds mainly on tiny krill.",
+    "explanation": "The blue whale (Balaenoptera musculus) can grow up to 30 meters long and weigh over 150 metric tons.",
+    "source": "WWF / NOAA Fisheries",
+    "language": "en"
+  },
+  {
+    "id": "NAT003",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Which class of vertebrates do dolphins belong to?",
+    "options": [
+      "Fish",
+      "Amphibians",
+      "Reptiles",
+      "Mammals"
+    ],
+    "correctAnswer": 3,
+    "hint": "They breathe air with lungs and nurse their young with milk.",
+    "explanation": "Dolphins are marine mammals (cetaceans): they are warm-blooded, breathe air through a blowhole, and nurse their calves.",
+    "source": "NOAA Fisheries — Dolphins",
+    "language": "en"
+  },
+  {
+    "id": "NAT004",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "How many legs does a spider have?",
+    "options": [
+      "12",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is an arachnid, not an insect.",
+    "explanation": "Unlike insects, which have 6 legs, spiders are arachnids and have 8 walking legs.",
+    "source": "Encyclopædia Britannica — Spider",
+    "language": "en"
+  },
+  {
+    "id": "NAT005",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Which plant makes up almost the entire diet of the giant panda?",
+    "options": [
+      "Water lily",
+      "Eucalyptus",
+      "Bamboo",
+      "Acacia"
+    ],
+    "correctAnswer": 2,
+    "hint": "A giant panda can eat more than 12 kg of it every day.",
+    "explanation": "Although biologically classified in the order Carnivora, the giant panda's diet consists of about 99% bamboo.",
+    "source": "WWF — Giant Panda",
+    "language": "en"
+  },
+  {
+    "id": "NAT006",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "easy",
+    "question": "Which is the only group of mammals capable of true, sustained powered flight?",
+    "options": [
+      "Sugar gliders",
+      "Bats",
+      "Flying squirrels",
+      "Colugos"
+    ],
+    "correctAnswer": 1,
+    "hint": "They belong to the order Chiroptera.",
+    "explanation": "While several mammals can glide between trees, bats are the only mammals capable of true powered flight.",
+    "source": "Smithsonian National Museum of Natural History",
+    "language": "en"
+  },
+  {
+    "id": "NAT007",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Which part of a plant primarily absorbs water and mineral nutrients from the soil?",
+    "options": [
+      "The stamens",
+      "The bark",
+      "The petals",
+      "The roots"
+    ],
+    "correctAnswer": 3,
+    "hint": "They also anchor the plant firmly in the ground.",
+    "explanation": "Roots absorb water and dissolved minerals through microscopic root hairs while anchoring the plant in the soil.",
+    "source": "Encyclopædia Britannica — Root",
+    "language": "en"
+  },
+  {
+    "id": "NAT008",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Which gas do plants primarily take in from the air to perform photosynthesis?",
+    "options": [
+      "Methane (CH4)",
+      "Nitrogen (N2)",
+      "Carbon dioxide (CO2)",
+      "Helium (He)"
+    ],
+    "correctAnswer": 2,
+    "hint": "It enters leaves through microscopic pores called stomata.",
+    "explanation": "During photosynthesis, plants absorb atmospheric carbon dioxide (CO2) through stomata and release oxygen (O2).",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "en"
+  },
+  {
+    "id": "NAT009",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "What is the transfer of pollen between flowers, often carried out by bees or wind, called?",
+    "options": [
+      "Decomposition",
+      "Pollination",
+      "Transpiration",
+      "Germination"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is essential for the production of many fruits and seeds.",
+    "explanation": "Pollination moves pollen from male anthers to female stigmas, enabling fertilization and seed formation in flowering plants.",
+    "source": "FAO — Pollinators",
+    "language": "en"
+  },
+  {
+    "id": "NAT010",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "Which family of plants is specially adapted to deserts with fleshy water-storing stems and protective spines?",
+    "options": [
+      "Water lilies",
+      "Mosses",
+      "Cacti",
+      "Ferns"
+    ],
+    "correctAnswer": 2,
+    "hint": "They are native almost exclusively to the Americas.",
+    "explanation": "Cacti (family Cactaceae) minimize water loss by modifying leaves into spines while storing water in thick succulent stems.",
+    "source": "Encyclopædia Britannica — Cactus",
+    "language": "en"
+  },
+  {
+    "id": "NAT011",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "easy",
+    "question": "What do we call a tree that sheds its leaves each autumn?",
+    "options": [
+      "An evergreen conifer",
+      "An aquatic plant",
+      "A carnivorous plant",
+      "A deciduous tree"
+    ],
+    "correctAnswer": 3,
+    "hint": "Oaks and maples are familiar examples.",
+    "explanation": "Deciduous trees shed their leaves seasonally—typically in autumn—to conserve water and survive winter cold.",
+    "source": "Encyclopædia Britannica — Deciduous Forest",
+    "language": "en"
+  },
+  {
+    "id": "NAT012",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "What is the largest and deepest ocean on Earth?",
+    "options": [
+      "The Pacific Ocean",
+      "The Atlantic Ocean",
+      "The Indian Ocean",
+      "The Arctic Ocean"
+    ],
+    "correctAnswer": 0,
+    "hint": "It covers nearly one-third of Earth's total surface.",
+    "explanation": "The Pacific Ocean spans about 165 million km² and contains the Mariana Trench, the deepest known point in the world's oceans.",
+    "source": "NOAA — Ocean Facts",
+    "language": "en"
+  },
+  {
+    "id": "NAT013",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Approximately what percentage of Earth's surface is covered by oceans and seas?",
+    "options": [
+      "About 71%",
+      "About 50%",
+      "About 90%",
+      "About 30%"
+    ],
+    "correctAnswer": 0,
+    "hint": "This is why Earth is nicknamed the 'Blue Planet'.",
+    "explanation": "Oceans and seas cover roughly 71% of Earth's surface and hold about 97% of all water on the planet.",
+    "source": "USGS Water Science School",
+    "language": "en"
+  },
+  {
+    "id": "NAT014",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "What natural phenomenon causes the regular daily rise and fall of sea levels?",
+    "options": [
+      "Tsunamis",
+      "Monsoons",
+      "Tides",
+      "Icebergs"
+    ],
+    "correctAnswer": 2,
+    "hint": "They are driven primarily by the gravitational pull of the Moon and Sun.",
+    "explanation": "Ocean tides are caused by the gravitational forces of the Moon and the Sun acting on Earth's oceans as the planet rotates.",
+    "source": "NOAA — Tides and Water Levels",
+    "language": "en"
+  },
+  {
+    "id": "NAT015",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which living organisms build coral reefs?",
+    "options": [
+      "Cooled volcanic rocks",
+      "Giant brown kelp",
+      "Coral polyps (marine animals)",
+      "Freshwater sponges"
+    ],
+    "correctAnswer": 2,
+    "hint": "They secrete a hard skeleton made of calcium carbonate.",
+    "explanation": "Reef-building corals are colonies of tiny marine animals called polyps that secrete limestone (calcium carbonate) skeletons over time.",
+    "source": "NOAA Coral Reef Conservation Program",
+    "language": "en"
+  },
+  {
+    "id": "NAT016",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "easy",
+    "question": "Which ocean separates Europe and Africa to the east from the Americas to the west?",
+    "options": [
+      "The Atlantic Ocean",
+      "The Pacific Ocean",
+      "The Indian Ocean",
+      "The Southern Ocean"
+    ],
+    "correctAnswer": 0,
+    "hint": "It is the world's second-largest ocean.",
+    "explanation": "The Atlantic Ocean lies between the Americas in the west and Europe and Africa in the east, covering roughly 20% of Earth's surface.",
+    "source": "National Geographic — Atlantic Ocean",
+    "language": "en"
+  },
+  {
+    "id": "NAT017",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "What is the largest tropical rainforest in the world?",
+    "options": [
+      "The Amazon rainforest",
+      "The Congo rainforest",
+      "The Borneo rainforest",
+      "The boreal forest"
+    ],
+    "correctAnswer": 0,
+    "hint": "It spans mostly Brazil and eight neighboring South American countries.",
+    "explanation": "The Amazon rainforest covers over 5.5 million km² across South America and hosts an extraordinary share of Earth's biodiversity.",
+    "source": "WWF — Amazon",
+    "language": "en"
+  },
+  {
+    "id": "NAT018",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "What is the largest hot desert in the world?",
+    "options": [
+      "The Kalahari Desert",
+      "The Atacama Desert",
+      "The Sahara",
+      "The Gobi Desert"
+    ],
+    "correctAnswer": 2,
+    "hint": "It stretches across the northern portion of Africa.",
+    "explanation": "Covering roughly 9 million km² across North Africa, the Sahara is Earth's largest hot desert.",
+    "source": "Encyclopædia Britannica — Sahara",
+    "language": "en"
+  },
+  {
+    "id": "NAT019",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "Which African biome is characterized by vast grasslands dotted with acacia trees and home to lions, giraffes, and zebras?",
+    "options": [
+      "The tundra",
+      "The taiga",
+      "The mangrove",
+      "The savanna"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its climate alternates between a wet season and a dry season.",
+    "explanation": "Savannas are tropical grasslands with scattered trees, supporting iconic wildlife such as giraffes, zebras, elephants, and lions.",
+    "source": "National Geographic — Savanna",
+    "language": "en"
+  },
+  {
+    "id": "NAT020",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "In a food chain, what role do green plants play?",
+    "options": [
+      "Primary producers",
+      "Apex predators",
+      "Tertiary consumers",
+      "Decomposers"
+    ],
+    "correctAnswer": 0,
+    "hint": "They convert sunlight into organic food energy.",
+    "explanation": "Green plants are autotrophic primary producers, generating the organic matter that forms the base of terrestrial food webs.",
+    "source": "Encyclopædia Britannica — Food Chain",
+    "language": "en"
+  },
+  {
+    "id": "NAT021",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "easy",
+    "question": "What is a coastal body of water where a freshwater river meets and mixes with salty ocean water called?",
+    "options": [
+      "A glacier",
+      "An estuary",
+      "An oasis",
+      "A canyon"
+    ],
+    "correctAnswer": 1,
+    "hint": "This brackish habitat is exceptionally rich in nutrients.",
+    "explanation": "An estuary is a partially enclosed coastal zone where freshwater from rivers mixes with seawater, serving as a nursery for marine life.",
+    "source": "NOAA — Estuaries",
+    "language": "en"
+  },
+  {
+    "id": "NAT022",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "What does recycling waste materials such as glass, paper, or metal mean?",
+    "options": [
+      "Processing them to make new products",
+      "Burning them outdoors",
+      "Burying them in landfills",
+      "Dumping them at sea"
+    ],
+    "correctAnswer": 0,
+    "hint": "It helps conserve raw materials and save energy.",
+    "explanation": "Recycling collects and reprocesses used materials so they can be turned into new products rather than becoming permanent waste.",
+    "source": "UN Environment Programme (UNEP)",
+    "language": "en"
+  },
+  {
+    "id": "NAT023",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Which of the following is a renewable energy source?",
+    "options": [
+      "Petroleum",
+      "Coal",
+      "Natural gas",
+      "Solar energy"
+    ],
+    "correctAnswer": 3,
+    "hint": "It comes from the continuous radiation of our star.",
+    "explanation": "Solar energy is naturally replenished, whereas coal, oil, and natural gas are finite fossil fuels.",
+    "source": "International Energy Agency (IEA)",
+    "language": "en"
+  },
+  {
+    "id": "NAT024",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "What is the large-scale permanent clearing of forests by human activity called?",
+    "options": [
+      "Condensation",
+      "Deforestation",
+      "Pollination",
+      "Reforestation"
+    ],
+    "correctAnswer": 1,
+    "hint": "It destroys wildlife habitats and increases CO2 emissions.",
+    "explanation": "Deforestation is the long-term conversion of forested land to other uses such as agriculture, logging, or urban expansion.",
+    "source": "FAO — State of the World's Forests",
+    "language": "en"
+  },
+  {
+    "id": "NAT025",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "Which widely used packaging material can take centuries to break down in the ocean?",
+    "options": [
+      "Fruit peels",
+      "Untreated paper",
+      "Natural cotton",
+      "Plastic"
+    ],
+    "correctAnswer": 3,
+    "hint": "It fragments into microplastics that harm marine wildlife.",
+    "explanation": "Conventional plastics persist for centuries in marine environments, breaking into microplastics ingested by sea life.",
+    "source": "UNEP — Marine Litter",
+    "language": "en"
+  },
+  {
+    "id": "NAT026",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "easy",
+    "question": "What is a major climate benefit of planting trees?",
+    "options": [
+      "They absorb carbon dioxide (CO2) from the atmosphere",
+      "They warm the oceans",
+      "They produce petroleum",
+      "They stop all rainfall"
+    ],
+    "correctAnswer": 0,
+    "hint": "Carbon is stored in their wood, roots, and surrounding soil.",
+    "explanation": "Through photosynthesis, trees absorb atmospheric CO2 and store carbon in their biomass, acting as vital carbon sinks.",
+    "source": "IPCC",
+    "language": "en"
+  },
+  {
+    "id": "NAT027",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "What does the term 'biodiversity' refer to?",
+    "options": [
+      "Only the number of tropical forests",
+      "The amount of minerals in soil",
+      "The variety of all living organisms on Earth",
+      "The total volume of the oceans"
+    ],
+    "correctAnswer": 2,
+    "hint": "It includes diversity of genes, species, and ecosystems.",
+    "explanation": "Biodiversity encompasses all variety of life on Earth across three levels: genetic diversity, species diversity, and ecosystem diversity.",
+    "source": "UN Convention on Biological Diversity",
+    "language": "en"
+  },
+  {
+    "id": "NAT028",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Which group of animals has the largest number of described species on Earth?",
+    "options": [
+      "Reptiles",
+      "Birds",
+      "Insects",
+      "Mammals"
+    ],
+    "correctAnswer": 2,
+    "hint": "More than one million species of them have already been named.",
+    "explanation": "Over one million insect species have been scientifically described—more than half of all known animal species on Earth.",
+    "source": "Smithsonian Institution",
+    "language": "en"
+  },
+  {
+    "id": "NAT029",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "What do we call a species that has no living individuals left anywhere on Earth?",
+    "options": [
+      "A domestic species",
+      "A migratory species",
+      "An extinct species",
+      "A nocturnal species"
+    ],
+    "correctAnswer": 2,
+    "hint": "The dodo bird of Mauritius is a famous example.",
+    "explanation": "A species is classified as extinct when the last individual of that species has died and none remain anywhere on Earth.",
+    "source": "IUCN Red List",
+    "language": "en"
+  },
+  {
+    "id": "NAT030",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "On which large African island do lemurs live exclusively in the wild?",
+    "options": [
+      "Zanzibar",
+      "Réunion",
+      "Cape Verde",
+      "Madagascar"
+    ],
+    "correctAnswer": 3,
+    "hint": "It lies in the Indian Ocean off the southeast coast of Africa.",
+    "explanation": "Lemurs are endemic to Madagascar, where millions of years of island isolation led to the evolution of over 100 distinct species.",
+    "source": "IUCN / WWF",
+    "language": "en"
+  },
+  {
+    "id": "NAT031",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "easy",
+    "question": "Which insect plays a vital role in pollinating many food crops and produces honey?",
+    "options": [
+      "The termite",
+      "The mosquito",
+      "The honeybee",
+      "The dragonfly"
+    ],
+    "correctAnswer": 2,
+    "hint": "It lives in an organized colony centered around a queen.",
+    "explanation": "Honeybees pollinate a vast number of flowering plants and agricultural crops while producing honey from flower nectar.",
+    "source": "FAO — Bees and Pollination",
+    "language": "en"
+  },
+  {
+    "id": "NAT032",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "What is the main difference between weather and climate?",
+    "options": [
+      "Weather is short-term atmospheric conditions; climate is the long-term average over decades",
+      "Climate changes every hour",
+      "There is no difference",
+      "Weather only applies to oceans"
+    ],
+    "correctAnswer": 0,
+    "hint": "Climate is typically averaged over at least 30 years.",
+    "explanation": "Weather refers to day-to-day atmospheric conditions, whereas climate describes the statistical average of weather patterns over 30 years or more.",
+    "source": "World Meteorological Organization (WMO)",
+    "language": "en"
+  },
+  {
+    "id": "NAT033",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "What is the primary astronomical cause of Earth's four seasons?",
+    "options": [
+      "The tilt of Earth's rotational axis",
+      "Ocean currents",
+      "The Moon's changing distance",
+      "Solar eclipses"
+    ],
+    "correctAnswer": 0,
+    "hint": "Earth's axis is tilted at about 23.5 degrees.",
+    "explanation": "Because Earth's axis is tilted roughly 23.5° relative to its orbital plane, each hemisphere leans toward or away from the Sun at different times of year.",
+    "source": "NASA Space Place — Seasons",
+    "language": "en"
+  },
+  {
+    "id": "NAT034",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Which greenhouse gas is the primary driver of current human-caused global warming?",
+    "options": [
+      "Oxygen (O2)",
+      "Carbon dioxide (CO2)",
+      "Neon (Ne)",
+      "Argon (Ar)"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is released in vast quantities by burning coal, oil, and natural gas.",
+    "explanation": "CO2 emissions from burning fossil fuels and land-use change are the largest single driver of modern anthropogenic global warming.",
+    "source": "IPCC AR6",
+    "language": "en"
+  },
+  {
+    "id": "NAT035",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "What is the seasonal wind and heavy rainfall system that characterizes South Asia in summer called?",
+    "options": [
+      "A blizzard",
+      "A drought",
+      "The mistral",
+      "The monsoon"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name comes from the Arabic word 'mawsim', meaning season.",
+    "explanation": "The summer monsoon reverses wind direction, drawing warm, moisture-laden air from the Indian Ocean over South Asia and bringing heavy rains.",
+    "source": "World Meteorological Organization (WMO)",
+    "language": "en"
+  },
+  {
+    "id": "NAT036",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "easy",
+    "question": "Which region of Earth receives the most average solar energy over the course of a year?",
+    "options": [
+      "The Arctic Circle",
+      "The equatorial region",
+      "The South Pole",
+      "The North Pole"
+    ],
+    "correctAnswer": 1,
+    "hint": "Sunlight strikes the surface there nearly straight overhead.",
+    "explanation": "Near the equator, solar rays hit Earth's surface at a steep, nearly vertical angle year-round, delivering maximum average energy per unit area.",
+    "source": "NOAA Climate.gov",
+    "language": "en"
+  },
+  {
+    "id": "NAT037",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "What is molten rock called once it erupts onto Earth's surface from a volcano?",
+    "options": [
+      "Sand",
+      "Limestone",
+      "Lava",
+      "Clay"
+    ],
+    "correctAnswer": 2,
+    "hint": "While still underground, it is called magma.",
+    "explanation": "Molten rock beneath Earth's surface is called magma; once it emerges onto the surface during an eruption, it is called lava.",
+    "source": "USGS Volcano Hazards Program",
+    "language": "en"
+  },
+  {
+    "id": "NAT038",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "What are the preserved remains or impressions of ancient organisms found in sedimentary rocks called?",
+    "options": [
+      "Fossils",
+      "Meteorites",
+      "Crystals",
+      "Stalactites"
+    ],
+    "correctAnswer": 0,
+    "hint": "Paleontologists study them to reconstruct the history of life.",
+    "explanation": "Fossils are mineralized remains, shells, bones, or imprints of past life preserved in sedimentary rock layers.",
+    "source": "Natural History Museum, London",
+    "language": "en"
+  },
+  {
+    "id": "NAT039",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "What natural process gradually wears away and transports rock and soil through water, wind, or ice?",
+    "options": [
+      "Fermentation",
+      "Nuclear fusion",
+      "Erosion",
+      "Photosynthesis"
+    ],
+    "correctAnswer": 2,
+    "hint": "Over millions of years, it carved landmarks like the Grand Canyon.",
+    "explanation": "Erosion is the wearing down and movement of rock and soil particles by water, wind, waves, or moving glaciers.",
+    "source": "USGS — Erosion",
+    "language": "en"
+  },
+  {
+    "id": "NAT040",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "easy",
+    "question": "Which mountain range is home to Mount Everest, Earth's highest peak above sea level?",
+    "options": [
+      "The Rocky Mountains",
+      "The Himalayas",
+      "The Alps",
+      "The Andes"
+    ],
+    "correctAnswer": 1,
+    "hint": "It stretches across Asia, including Nepal, India, and China.",
+    "explanation": "Formed by the collision of the Indian and Eurasian tectonic plates, the Himalayas rise to Mount Everest at 8,848.86 meters.",
+    "source": "National Geographic / USGS",
+    "language": "en"
+  },
+  {
+    "id": "NAT041",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "How many hearts does an octopus have?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "hint": "Two pump blood through the gills, and one pumps it to the rest of the body.",
+    "explanation": "An octopus has three hearts: two branchial hearts that pump blood to the gills and one systemic heart that circulates it to the body.",
+    "source": "Smithsonian Ocean",
+    "language": "en"
+  },
+  {
+    "id": "NAT042",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Which Australian mammal with a duck-like bill lays eggs instead of giving birth to live young?",
+    "options": [
+      "The wombat",
+      "The kangaroo",
+      "The platypus",
+      "The koala"
+    ],
+    "correctAnswer": 2,
+    "hint": "It belongs to the rare order of monotremes, alongside echidnas.",
+    "explanation": "The platypus (Ornithorhynchus anatinus) is one of the few egg-laying mammals (monotremes), native to eastern Australia.",
+    "source": "Australian Museum",
+    "language": "en"
+  },
+  {
+    "id": "NAT043",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Which land mammal has the longest gestation period?",
+    "options": [
+      "The rhinoceros (about 16 months)",
+      "The giraffe (about 15 months)",
+      "The elephant (about 22 months)",
+      "The camel (about 13 months)"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its pregnancy lasts nearly two full years.",
+    "explanation": "African elephants have the longest gestation of any land mammal, carrying their calves for roughly 22 months.",
+    "source": "WWF / National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "NAT044",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Which bird makes the longest known annual migration, traveling from the Arctic to the Antarctic and back?",
+    "options": [
+      "The Arctic tern",
+      "The greylag goose",
+      "The wandering albatross",
+      "The white stork"
+    ],
+    "correctAnswer": 0,
+    "hint": "It experiences two summers a year and flies over 70,000 km annually.",
+    "explanation": "The Arctic tern (Sterna paradisaea) migrates pole-to-pole every year, logging roughly 70,000 to 90,000 km round-trip.",
+    "source": "BirdLife International / PNAS",
+    "language": "en"
+  },
+  {
+    "id": "NAT045",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "Which biological ability allows insect-eating bats and dolphins to locate prey in darkness or murky water?",
+    "options": [
+      "Bioluminescence",
+      "Photosynthesis",
+      "Electrolysis",
+      "Echolocation"
+    ],
+    "correctAnswer": 3,
+    "hint": "They emit high-frequency sounds and listen to the returning echoes.",
+    "explanation": "Echolocation (biosonar) works by emitting sound pulses and analyzing the echoes bouncing off nearby objects and prey.",
+    "source": "Encyclopædia Britannica — Echolocation",
+    "language": "en"
+  },
+  {
+    "id": "NAT046",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "medium",
+    "question": "What is the largest living reptile on Earth today?",
+    "options": [
+      "The saltwater crocodile",
+      "The leatherback sea turtle",
+      "The Komodo dragon",
+      "The green anaconda"
+    ],
+    "correctAnswer": 0,
+    "hint": "It inhabits estuaries and coasts of Southeast Asia and northern Australia.",
+    "explanation": "The saltwater crocodile (Crocodylus porosus) is Earth's largest living reptile, with large males exceeding 6 meters in length and 1,000 kg.",
+    "source": "National Geographic — Saltwater Crocodile",
+    "language": "en"
+  },
+  {
+    "id": "NAT047",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Which California tree species holds the record for the tallest trees on Earth (over 115 meters)?",
+    "options": [
+      "African baobab",
+      "Cork oak",
+      "Atlas cedar",
+      "Coast redwood (Sequoia sempervirens)"
+    ],
+    "correctAnswer": 3,
+    "hint": "The tallest known individual tree, named Hyperion, belongs to this species.",
+    "explanation": "Coast redwoods (Sequoia sempervirens) grow along the California coast and reach over 115 meters tall, led by Hyperion at 115.92 m.",
+    "source": "US National Park Service — Redwood",
+    "language": "en"
+  },
+  {
+    "id": "NAT048",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "What are 'stomata' on the surface of plant leaves?",
+    "options": [
+      "Dead bark cells",
+      "Wind-dispersed seeds",
+      "Yellow autumn pigments",
+      "Tiny pores that regulate gas exchange and water vapor loss"
+    ],
+    "correctAnswer": 3,
+    "hint": "Each pore is flanked by a pair of guard cells.",
+    "explanation": "Stomata are microscopic openings, mostly on leaf undersides, that open and close to allow CO2 uptake while controlling transpiration.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "NAT049",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Which iconic tree native to the semi-arid southwest of Morocco produces a world-renowned oil?",
+    "options": [
+      "The rubber tree",
+      "Silver birch",
+      "Teak",
+      "The argan tree"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its scientific name is Argania spinosa, and its woodland is a UNESCO Biosphere Reserve.",
+    "explanation": "The argan tree (Argania spinosa) is endemic to Morocco, plays a vital role against desertification, and yields kernels used for argan oil.",
+    "source": "UNESCO — Arganeraie Biosphere Reserve",
+    "language": "en"
+  },
+  {
+    "id": "NAT050",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "medium",
+    "question": "Why do carnivorous plants such as the Venus flytrap capture and digest insects?",
+    "options": [
+      "Because they cannot perform photosynthesis",
+      "To supplement scarce nitrogen and nutrients in poor soils",
+      "To produce pollen",
+      "To attract predatory birds"
+    ],
+    "correctAnswer": 1,
+    "hint": "They typically grow in acidic, nutrient-poor bogs.",
+    "explanation": "Carnivorous plants still obtain energy via photosynthesis, but digest insects to supply essential nitrogen and minerals lacking in bog soils.",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "en"
+  },
+  {
+    "id": "NAT051",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "What is the deepest ocean trench on Earth, reaching nearly 11,000 meters below sea level?",
+    "options": [
+      "The Tonga Trench",
+      "The Puerto Rico Trench",
+      "The Mariana Trench",
+      "The Java Trench"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is located in the western Pacific Ocean.",
+    "explanation": "The Mariana Trench in the western Pacific descends to about 10,984 meters at Challenger Deep, the deepest known point in Earth's seabed.",
+    "source": "NOAA Ocean Exploration",
+    "language": "en"
+  },
+  {
+    "id": "NAT052",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Which warm Atlantic Ocean current flows from the Gulf of Mexico and helps moderate the climate of Western Europe?",
+    "options": [
+      "The Labrador Current",
+      "The Humboldt Current",
+      "The Benguela Current",
+      "The Gulf Stream"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is part of the North Atlantic subtropical gyre.",
+    "explanation": "The Gulf Stream carries warm water northeastward across the Atlantic, playing a key role in keeping Western Europe's winters relatively mild.",
+    "source": "NOAA — Ocean Currents",
+    "language": "en"
+  },
+  {
+    "id": "NAT053",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "What is the world's largest coral reef system, located off the northeastern coast of Australia?",
+    "options": [
+      "Apo Reef",
+      "Aldabra Atoll",
+      "The Belize Barrier Reef",
+      "The Great Barrier Reef"
+    ],
+    "correctAnswer": 3,
+    "hint": "It stretches over 2,300 kilometers and is visible from space.",
+    "explanation": "A UNESCO World Heritage site, the Great Barrier Reef runs more than 2,300 km along Queensland's coast and comprises thousands of individual reefs.",
+    "source": "UNESCO World Heritage Centre",
+    "language": "en"
+  },
+  {
+    "id": "NAT054",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "medium",
+    "question": "Which microscopic photosynthetic organisms in the oceans produce a large share of Earth's oxygen?",
+    "options": [
+      "Phytoplankton",
+      "Crabs",
+      "Jellyfish",
+      "Starfish"
+    ],
+    "correctAnswer": 0,
+    "hint": "They form the base of the marine food web.",
+    "explanation": "Marine phytoplankton (microscopic algae and cyanobacteria) photosynthesize near the ocean surface, generating roughly half of Earth's oxygen supply.",
+    "source": "NOAA — Ocean Oxygen",
+    "language": "en"
+  },
+  {
+    "id": "NAT055",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Which cold, treeless biome of the high Arctic latitudes is underlain by permanently frozen ground called permafrost?",
+    "options": [
+      "The chaparral",
+      "The tundra",
+      "The pampas",
+      "The taiga"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its vegetation consists mainly of mosses, lichens, and low shrubs.",
+    "explanation": "Arctic tundra features harsh cold, a brief growing season, low-growing plants, and permafrost beneath the surface soil.",
+    "source": "National Geographic — Tundra",
+    "language": "en"
+  },
+  {
+    "id": "NAT056",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "Which tropical coastal ecosystem of salt-tolerant trees with stilt-like roots protects shorelines from erosion and storm surges?",
+    "options": [
+      "Mangrove forest",
+      "Steppe",
+      "Heathland",
+      "Alpine meadow"
+    ],
+    "correctAnswer": 0,
+    "hint": "It thrives in intertidal muddy zones along tropical coasts.",
+    "explanation": "Mangrove forests grow in saline coastal waters, trapping sediment with tangled roots, buffering storms, and sheltering juvenile marine life.",
+    "source": "UNESCO / UNEP — Mangroves",
+    "language": "en"
+  },
+  {
+    "id": "NAT057",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "What is a close ecological relationship in which both species benefit—such as the clownfish and sea anemone—called?",
+    "options": [
+      "Predation",
+      "Competition",
+      "Mutualism",
+      "Parasitism"
+    ],
+    "correctAnswer": 2,
+    "hint": "Both partners gain an advantage from living together.",
+    "explanation": "Mutualism is a symbiotic interaction where both organisms benefit: the anemone shields the clownfish while the clownfish cleans and defends the anemone.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "NAT058",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "medium",
+    "question": "What is the world's largest terrestrial forest biome, dominated by coniferous trees across northern North America and Eurasia?",
+    "options": [
+      "The cloud forest",
+      "The boreal forest (taiga)",
+      "The Mediterranean woodland",
+      "The tropical savanna"
+    ],
+    "correctAnswer": 1,
+    "hint": "It spans vast stretches of Canada, Scandinavia, and Russia.",
+    "explanation": "The boreal forest (taiga) is a huge northern belt of conifers such as spruce, pine, and fir, acting as a major global carbon reservoir.",
+    "source": "FAO / National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "NAT059",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Which 1987 international treaty successfully phased out ozone-depleting substances such as CFCs?",
+    "options": [
+      "The Treaty of Versailles",
+      "The Geneva Convention",
+      "The Cartagena Protocol",
+      "The Montreal Protocol"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after a major Canadian city.",
+    "explanation": "Adopted in 1987, the Montreal Protocol phased out chlorofluorocarbons (CFCs), allowing Earth's stratospheric ozone layer to begin recovering.",
+    "source": "UNEP Ozone Secretariat",
+    "language": "en"
+  },
+  {
+    "id": "NAT060",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "What environmental process occurs when excess nitrates and phosphates trigger algal blooms that deplete dissolved oxygen in water?",
+    "options": [
+      "Desertification",
+      "Eutrophication",
+      "Sublimation",
+      "Salinization"
+    ],
+    "correctAnswer": 1,
+    "hint": "It can create aquatic 'dead zones' in lakes and coastal waters.",
+    "explanation": "Eutrophication happens when nutrient runoff (often from fertilizers) fuels massive algae growth whose decomposition consumes oxygen needed by fish.",
+    "source": "NOAA — Eutrophication",
+    "language": "en"
+  },
+  {
+    "id": "NAT061",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "What is the process in which oceans absorb atmospheric CO2, lowering seawater pH, called?",
+    "options": [
+      "Marine glaciation",
+      "Desalination",
+      "Evapotranspiration",
+      "Ocean acidification"
+    ],
+    "correctAnswer": 3,
+    "hint": "It weakens the calcium carbonate shells and skeletons of corals and shellfish.",
+    "explanation": "Oceans absorb roughly a quarter of human-emitted CO2, which reacts with water to form carbonic acid and reduces ocean pH.",
+    "source": "NOAA Ocean Acidification Program",
+    "language": "en"
+  },
+  {
+    "id": "NAT062",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "medium",
+    "question": "Which 1971 international treaty specifically focuses on the conservation and sustainable use of wetlands?",
+    "options": [
+      "The Basel Convention",
+      "The Kyoto Protocol",
+      "The Ramsar Convention",
+      "The Paris Agreement"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is named after an Iranian city on the Caspian Sea.",
+    "explanation": "Signed in Ramsar, Iran, in 1971, the Ramsar Convention designates and protects Wetlands of International Importance worldwide.",
+    "source": "Ramsar Convention Secretariat",
+    "language": "en"
+  },
+  {
+    "id": "NAT063",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "What does the term 'endemic species' mean in ecology?",
+    "options": [
+      "A species naturally found only in one specific geographic region",
+      "A species living only in the deep sea",
+      "A species introduced by humans",
+      "A species that migrates across all continents"
+    ],
+    "correctAnswer": 0,
+    "hint": "New Zealand's kiwi and Morocco's argan tree are examples.",
+    "explanation": "An endemic species is native exclusively to a defined geographic area—such as an island or mountain range—and occurs nowhere else naturally.",
+    "source": "IUCN",
+    "language": "en"
+  },
+  {
+    "id": "NAT064",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "Which international organization publishes the authoritative 'Red List' assessing global species extinction risk?",
+    "options": [
+      "IUCN (International Union for Conservation of Nature)",
+      "WHO",
+      "UNESCO",
+      "WTO"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its headquarters are in Gland, Switzerland.",
+    "explanation": "The IUCN Red List evaluates the conservation status of species worldwide, from Least Concern to Critically Endangered and Extinct.",
+    "source": "IUCN Red List of Threatened Species",
+    "language": "en"
+  },
+  {
+    "id": "NAT065",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "What do ecologists call a non-native species introduced to a new region that spreads aggressively and harms local ecosystems?",
+    "options": [
+      "A relic species",
+      "An invasive alien species",
+      "An endemic species",
+      "A keystone species"
+    ],
+    "correctAnswer": 1,
+    "hint": "It outcompetes or preys on native wildlife.",
+    "explanation": "Invasive alien species are among the top drivers of global biodiversity loss, disrupting native food webs and habitats.",
+    "source": "IPBES / IUCN",
+    "language": "en"
+  },
+  {
+    "id": "NAT066",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "medium",
+    "question": "In which Pacific archipelago did Charles Darwin observe the famous finches and giant tortoises that informed his theory of evolution?",
+    "options": [
+      "The Galápagos Islands",
+      "The Maldives",
+      "The Canary Islands",
+      "The Azores"
+    ],
+    "correctAnswer": 0,
+    "hint": "This volcanic archipelago belongs to Ecuador.",
+    "explanation": "The Galápagos Islands host extraordinary endemic wildlife—including giant tortoises and Darwin's finches—and are a UNESCO World Heritage site.",
+    "source": "UNESCO World Heritage Centre",
+    "language": "en"
+  },
+  {
+    "id": "NAT067",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Which recurring climate phenomenon involves the periodic warming of surface waters in the central and eastern tropical Pacific?",
+    "options": [
+      "The polar vortex",
+      "Foehn wind",
+      "El Niño",
+      "The Gulf Stream"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its Spanish name refers to 'the Child' because it often peaks around December.",
+    "explanation": "El Niño (the warm phase of ENSO) alters global atmospheric circulation, triggering droughts in some regions and heavy rainfall in others.",
+    "source": "NOAA / WMO",
+    "language": "en"
+  },
+  {
+    "id": "NAT068",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Which global climate agreement, adopted at COP21 in 2015, aims to hold global warming well below 2 °C (and pursue 1.5 °C)?",
+    "options": [
+      "The Paris Agreement",
+      "The Montreal Protocol",
+      "The Stockholm Accord",
+      "The Rio Charter"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was adopted by nearly 200 parties in December 2015.",
+    "explanation": "The 2015 Paris Agreement commits nations to cut greenhouse gas emissions to keep global temperature rise well below 2 °C above pre-industrial levels.",
+    "source": "UNFCCC — Paris Agreement",
+    "language": "en"
+  },
+  {
+    "id": "NAT069",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "What does the albedo of a natural surface—such as fresh snow or dark ocean water—measure?",
+    "options": [
+      "Soil moisture content",
+      "The average wind speed",
+      "The fraction of incoming solar radiation reflected by that surface",
+      "The thickness of snowpack"
+    ],
+    "correctAnswer": 2,
+    "hint": "Fresh snow has a very high value (around 0.8–0.9), while dark ocean water has a low value.",
+    "explanation": "Albedo (from 0 to 1) measures surface reflectivity; melting ice lowers Earth's albedo, causing more solar heat to be absorbed.",
+    "source": "NASA Earth Observatory — Albedo",
+    "language": "en"
+  },
+  {
+    "id": "NAT070",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "medium",
+    "question": "Which climate type—found around the Mediterranean basin as well as in California and South Africa's Cape—features hot, dry summers and mild, wet winters?",
+    "options": [
+      "Equatorial climate",
+      "Subarctic continental climate",
+      "Polar climate",
+      "Mediterranean climate"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is named after the sea between Europe and North Africa.",
+    "explanation": "Under the Köppen classification (Csa/Csb), Mediterranean climates experience dry, sunny summers and mild winters when most rainfall occurs.",
+    "source": "Köppen Climate Classification",
+    "language": "en"
+  },
+  {
+    "id": "NAT071",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Which German scientist proposed the theory of continental drift in 1912, laying the groundwork for plate tectonics?",
+    "options": [
+      "Charles Lyell",
+      "James Hutton",
+      "Alfred Wegener",
+      "Alexander von Humboldt"
+    ],
+    "correctAnswer": 2,
+    "hint": "He noticed how the coastlines of Africa and South America fit together like puzzle pieces.",
+    "explanation": "In 1912, Alfred Wegener proposed continental drift and the former supercontinent Pangaea, later unified into modern plate tectonics.",
+    "source": "USGS — This Dynamic Earth",
+    "language": "en"
+  },
+  {
+    "id": "NAT072",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "What was the name of the single supercontinent that united nearly all of Earth's landmasses about 250 million years ago?",
+    "options": [
+      "Pangaea",
+      "Baltica",
+      "Siberia",
+      "Atlantis"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its Greek name means 'all Earth'.",
+    "explanation": "Pangaea assembled in the late Paleozoic and began breaking apart around 200 million years ago into Laurasia and Gondwana.",
+    "source": "USGS — Plate Tectonics",
+    "language": "en"
+  },
+  {
+    "id": "NAT073",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Which horseshoe-shaped zone encircling the Pacific Ocean accounts for about 75% of the world's active volcanoes and most major earthquakes?",
+    "options": [
+      "The Pacific Ring of Fire",
+      "The East African Rift",
+      "The Canadian Shield",
+      "The Mid-Atlantic Ridge"
+    ],
+    "correctAnswer": 0,
+    "hint": "It traces major tectonic subduction zones around the Pacific rim.",
+    "explanation": "Stretching roughly 40,000 km, the Ring of Fire marks intense tectonic plate boundaries and subduction zones bordering the Pacific Ocean.",
+    "source": "USGS / National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "NAT074",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "Which metamorphic rock prized in architecture and sculpture forms when limestone is recrystallized under heat and pressure?",
+    "options": [
+      "Pumice",
+      "Marble",
+      "Sandstone",
+      "Obsidian"
+    ],
+    "correctAnswer": 1,
+    "hint": "It was used to build the Taj Mahal and classical statues.",
+    "explanation": "Marble forms through the metamorphism of limestone or dolomite, producing an interlocking mosaic of calcite crystals.",
+    "source": "Encyclopædia Britannica — Marble",
+    "language": "en"
+  },
+  {
+    "id": "NAT075",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "medium",
+    "question": "What is the geological process in which a denser oceanic tectonic plate sinks beneath another plate into Earth's mantle?",
+    "options": [
+      "Sedimentation",
+      "Glaciation",
+      "Subduction",
+      "Fossilization"
+    ],
+    "correctAnswer": 2,
+    "hint": "This mechanism creates deep ocean trenches and volcanic arcs.",
+    "explanation": "During subduction, dense oceanic lithosphere descends beneath an overriding plate, driving deep trenches, powerful earthquakes, and volcanism.",
+    "source": "USGS — Plate Tectonics",
+    "language": "en"
+  },
+  {
+    "id": "NAT076",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Which microscopic eight-legged invertebrate, nicknamed the 'water bear', can survive extreme temperatures and even the vacuum of space through cryptobiosis?",
+    "options": [
+      "The paramecium",
+      "The tardigrade",
+      "The rotifer",
+      "The amoeba"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is typically less than one millimeter long.",
+    "explanation": "Tardigrades can enter a dormant state called cryptobiosis (anhydrobiosis), allowing them to survive extreme heat, freezing, radiation, and outer space.",
+    "source": "ESA / Smithsonian Magazine",
+    "language": "en"
+  },
+  {
+    "id": "NAT077",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Which lobe-finned fish, long believed extinct for 66 million years, was famously rediscovered alive off the coast of South Africa in 1938?",
+    "options": [
+      "The lamprey",
+      "The sturgeon",
+      "The lungfish",
+      "The coelacanth"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its fleshy, limb-like fins resemble those of early tetrapod ancestors.",
+    "explanation": "The 1938 discovery of a living coelacanth (Latimeria chalumnae) off South Africa became one of zoology's most famous 'Lazarus taxon' finds.",
+    "source": "Smithsonian Ocean / Natural History Museum",
+    "language": "en"
+  },
+  {
+    "id": "NAT078",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Which bird holds the overall speed record in the animal kingdom during its hunting dive (exceeding 300 km/h)?",
+    "options": [
+      "The hummingbird",
+      "The peregrine falcon",
+      "The golden eagle",
+      "The common swift"
+    ],
+    "correctAnswer": 1,
+    "hint": "During a steep stoop, it tucks its wings tightly against its body.",
+    "explanation": "The peregrine falcon (Falco peregrinus) reaches diving speeds exceeding 320 km/h, making it the fastest animal on Earth.",
+    "source": "National Geographic — Peregrine Falcon",
+    "language": "en"
+  },
+  {
+    "id": "NAT079",
+    "category": "nature",
+    "subcategory": "animals",
+    "difficulty": "hard",
+    "question": "Which tiny jellyfish (Turritopsis dohrnii) is famous for reversing its life cycle from adult medusa back to the juvenile polyp stage?",
+    "options": [
+      "The 'immortal' jellyfish",
+      "The Australian box jellyfish",
+      "The Portuguese man o' war",
+      "The moon jellyfish"
+    ],
+    "correctAnswer": 0,
+    "hint": "Under stress or injury, its cells undergo transdifferentiation.",
+    "explanation": "Turritopsis dohrnii can revert from a mature medusa back into a polyp colony via cellular transdifferentiation, resetting its biological life cycle.",
+    "source": "Natural History Museum, London",
+    "language": "en"
+  },
+  {
+    "id": "NAT080",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "What is the world's largest individual flower, a parasitic plant of Southeast Asia famous for smelling like rotting flesh?",
+    "options": [
+      "Giant sunflower",
+      "Sacred lotus",
+      "Vanilla orchid",
+      "Rafflesia arnoldii"
+    ],
+    "correctAnswer": 3,
+    "hint": "It can exceed one meter across and has no leaves, stems, or roots of its own.",
+    "explanation": "Native to Sumatra and Borneo, Rafflesia arnoldii produces a single bloom roughly 1 meter wide and up to 10 kg, attracting carrion flies for pollination.",
+    "source": "Royal Botanic Gardens, Kew",
+    "language": "en"
+  },
+  {
+    "id": "NAT081",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "What is the underground symbiotic association between the roots of most land plants and soil fungi called?",
+    "options": [
+      "Vernalization",
+      "Mycorrhiza",
+      "Epiphytism",
+      "Guttation"
+    ],
+    "correctAnswer": 1,
+    "hint": "The fungi supply water and phosphorus in exchange for plant-made sugars.",
+    "explanation": "Over 80% of land plants form mycorrhizal partnerships, in which fungal hyphae greatly expand the root system's ability to absorb water and minerals.",
+    "source": "Royal Botanic Gardens, Kew / Nature",
+    "language": "en"
+  },
+  {
+    "id": "NAT082",
+    "category": "nature",
+    "subcategory": "plants",
+    "difficulty": "hard",
+    "question": "Which vascular plant tissue primarily transports water and dissolved minerals upward from the roots to the leaves?",
+    "options": [
+      "Cork",
+      "Parenchyma",
+      "Xylem",
+      "Phloem"
+    ],
+    "correctAnswer": 2,
+    "hint": "In trees, this tissue makes up the wood.",
+    "explanation": "Xylem conducts water and dissolved minerals upward from roots to shoots, whereas phloem transports sugars produced by photosynthesis.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "NAT083",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Which biological process allows deep-sea hydrothermal vent ecosystems to thrive in complete darkness without sunlight?",
+    "options": [
+      "Bioluminescence",
+      "Chemosynthesis",
+      "Reverse osmosis",
+      "Infrared photosynthesis"
+    ],
+    "correctAnswer": 1,
+    "hint": "Specialized bacteria derive energy by oxidizing compounds such as hydrogen sulfide (H2S).",
+    "explanation": "Around deep-sea hydrothermal vents, chemosynthetic bacteria convert chemical energy from hydrogen sulfide or methane into organic food, supporting tube worms and crabs.",
+    "source": "NOAA Ocean Exploration",
+    "language": "en"
+  },
+  {
+    "id": "NAT084",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "What is the global deep-ocean circulation system driven by differences in seawater temperature and salinity called?",
+    "options": [
+      "Cyclonic swell",
+      "Thermohaline circulation",
+      "Marine Venturi effect",
+      "Longshore drift"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its name combines 'thermo' (heat) and 'haline' (salt).",
+    "explanation": "Thermohaline circulation—often called the global ocean conveyor belt—moves water masses worldwide due to density differences from temperature and salinity.",
+    "source": "NOAA — Thermohaline Circulation",
+    "language": "en"
+  },
+  {
+    "id": "NAT085",
+    "category": "nature",
+    "subcategory": "oceans",
+    "difficulty": "hard",
+    "question": "Which sea in the North Atlantic is the only sea on Earth with no land boundaries, defined entirely by ocean currents?",
+    "options": [
+      "The Bering Sea",
+      "The Sargasso Sea",
+      "The Andaman Sea",
+      "The Tasman Sea"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is named after the free-floating brown seaweed abundant in its waters.",
+    "explanation": "The Sargasso Sea is bounded on all sides by four currents of the North Atlantic Gyre (including the Gulf Stream) and is famed for its floating Sargassum seaweed.",
+    "source": "NOAA — Sargasso Sea",
+    "language": "en"
+  },
+  {
+    "id": "NAT086",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "In ecology, what is a species whose impact on its ecosystem is disproportionately large relative to its abundance—like sea otters in kelp forests—called?",
+    "options": [
+      "A pioneer species",
+      "A cosmopolitan species",
+      "A commensal species",
+      "A keystone species"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ecologist Robert Paine introduced the term in 1969.",
+    "explanation": "A keystone species holds an ecosystem's structure together; for example, sea otters keep sea urchin populations in check so giant kelp forests can thrive.",
+    "source": "Robert Paine (1969) / National Geographic",
+    "language": "en"
+  },
+  {
+    "id": "NAT087",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "What term describes the increasing concentration of a persistent toxin (such as mercury) at successively higher levels of a food chain?",
+    "options": [
+      "Biomineralization",
+      "Biodegradation",
+      "Biomagnification",
+      "Bioluminescence"
+    ],
+    "correctAnswer": 2,
+    "hint": "This explains why top marine predators accumulate far more mercury than plankton.",
+    "explanation": "Biomagnification occurs when persistent pollutants like methylmercury or DDT concentrate at higher levels in predators than in the prey they consume.",
+    "source": "USGS / UNEP",
+    "language": "en"
+  },
+  {
+    "id": "NAT088",
+    "category": "nature",
+    "subcategory": "ecosystems",
+    "difficulty": "hard",
+    "question": "What ecological process describes the gradual colonization of a completely barren landscape with no soil, such as newly cooled volcanic lava?",
+    "options": [
+      "Genetic drift",
+      "Allopatric speciation",
+      "Winter dormancy",
+      "Primary ecological succession"
+    ],
+    "correctAnswer": 3,
+    "hint": "Lichens and mosses typically act as the first pioneer species.",
+    "explanation": "Primary succession begins on lifeless mineral surfaces without soil, where hardy pioneers like lichens break down rock and initiate soil formation.",
+    "source": "Campbell Biology",
+    "language": "en"
+  },
+  {
+    "id": "NAT089",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "Which metric, popularized by the Global Footprint Network, measures the biologically productive land and sea area required to support a population's consumption and absorb its waste?",
+    "options": [
+      "UV index",
+      "Ecological footprint",
+      "Gini coefficient",
+      "Refractive index"
+    ],
+    "correctAnswer": 1,
+    "hint": "It is measured in global hectares (gha).",
+    "explanation": "The ecological footprint compares human demand on ecosystems with Earth's biocapacity to regenerate resources and absorb carbon emissions.",
+    "source": "Global Footprint Network / WWF",
+    "language": "en"
+  },
+  {
+    "id": "NAT090",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "In climate science, what term refers to carbon captured and stored by coastal and marine ecosystems such as mangroves, seagrasses, and salt marshes?",
+    "options": [
+      "Blue carbon",
+      "Fossil carbon",
+      "Gray carbon",
+      "Black carbon"
+    ],
+    "correctAnswer": 0,
+    "hint": "Its color name refers to the ocean and coastal habitats.",
+    "explanation": "Blue carbon ecosystems—mangroves, tidal marshes, and seagrass meadows—sequester carbon in their sediments at very high rates per unit area.",
+    "source": "UNESCO / IUCN — Blue Carbon Initiative",
+    "language": "en"
+  },
+  {
+    "id": "NAT091",
+    "category": "nature",
+    "subcategory": "environment",
+    "difficulty": "hard",
+    "question": "Which environmental cleanup technique uses living microorganisms or plants to break down or remove pollutants from contaminated soil or water?",
+    "options": [
+      "Bioluminescence",
+      "Bioremediation",
+      "Biometrics",
+      "Bioethics"
+    ],
+    "correctAnswer": 1,
+    "hint": "It literally means using biology to remedy environmental contamination.",
+    "explanation": "Bioremediation uses bacteria, fungi, or plants (phytoremediation) to degrade hydrocarbons, heavy metals, and other hazardous contaminants.",
+    "source": "US EPA — Bioremediation",
+    "language": "en"
+  },
+  {
+    "id": "NAT092",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Under Norman Myers and Conservation International's criteria, what two conditions define a 'biodiversity hotspot'?",
+    "options": [
+      "Complete absence of humans",
+      "High plant endemism and severe loss of original natural habitat",
+      "Elevation above 3,000 m and polar climate",
+      "Presence of large mammals only"
+    ],
+    "correctAnswer": 1,
+    "hint": "It requires at least 1,500 endemic vascular plants and at least 70% loss of original habitat.",
+    "explanation": "To qualify as a biodiversity hotspot, a region must have at least 1,500 endemic vascular plant species and have lost at least 70% of its primary native vegetation.",
+    "source": "Conservation International / Nature (2000)",
+    "language": "en"
+  },
+  {
+    "id": "NAT093",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Which 1973 international agreement regulates global trade in endangered wild animals and plants?",
+    "options": [
+      "The Warsaw Convention",
+      "CITES (Washington Convention)",
+      "The Antarctic Treaty",
+      "The Kyoto Protocol"
+    ],
+    "correctAnswer": 1,
+    "hint": "It lists protected species across three appendices (I, II, and III).",
+    "explanation": "CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora) ensures international wildlife trade does not threaten species survival.",
+    "source": "CITES Secretariat",
+    "language": "en"
+  },
+  {
+    "id": "NAT094",
+    "category": "nature",
+    "subcategory": "biodiversity",
+    "difficulty": "hard",
+    "question": "Which mass extinction event, occurring about 252 million years ago, was the most severe in Earth's history?",
+    "options": [
+      "The Cretaceous–Paleogene extinction",
+      "The Eocene extinction",
+      "The Pleistocene extinction",
+      "The Permian–Triassic extinction"
+    ],
+    "correctAnswer": 3,
+    "hint": "Nicknamed 'The Great Dying', it occurred long before the extinction of non-avian dinosaurs.",
+    "explanation": "The Permian–Triassic extinction (~252 million years ago) wiped out over 80% of marine species and most terrestrial vertebrates, linked to massive Siberian Traps volcanism.",
+    "source": "Natural History Museum / Smithsonian",
+    "language": "en"
+  },
+  {
+    "id": "NAT095",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "What are the slow, cyclical changes in Earth's orbit and axial tilt (eccentricity, obliquity, precession) that pace Earth's ice ages called?",
+    "options": [
+      "Wilson cycles",
+      "Carnot cycles",
+      "Krebs cycles",
+      "Milankovitch cycles"
+    ],
+    "correctAnswer": 3,
+    "hint": "They are named after a 20th-century Serbian geophysicist and astronomer.",
+    "explanation": "Milutin Milankovitch demonstrated how periodic shifts in Earth's orbital eccentricity, axial tilt, and precession alter incoming sunlight and drive glacial-interglacial cycles.",
+    "source": "NASA Climate — Milankovitch Cycles",
+    "language": "en"
+  },
+  {
+    "id": "NAT096",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "Which greenhouse gas (formula CH4) has a much stronger warming impact per ton than CO2 over 100 years despite a shorter atmospheric lifetime?",
+    "options": [
+      "Methane",
+      "Sulfur dioxide",
+      "Helium",
+      "Carbon monoxide"
+    ],
+    "correctAnswer": 0,
+    "hint": "Major sources include wetlands, livestock digestion, and natural gas leaks.",
+    "explanation": "Methane (CH4) stays in the atmosphere for about 12 years on average, yet has roughly 27–30 times the global warming potential of CO2 over a 100-year horizon.",
+    "source": "IPCC AR6",
+    "language": "en"
+  },
+  {
+    "id": "NAT097",
+    "category": "nature",
+    "subcategory": "climate",
+    "difficulty": "hard",
+    "question": "In which natural archive do paleoclimatologists directly sample trapped bubbles of ancient atmosphere dating back up to 800,000 years?",
+    "options": [
+      "Tropical tree rings",
+      "Polar ice cores (Antarctica and Greenland)",
+      "Sahara sand dunes",
+      "Modern rainwater"
+    ],
+    "correctAnswer": 1,
+    "hint": "The EPICA Dome C core in Antarctica is a landmark record.",
+    "explanation": "Deep Antarctic ice cores trap tiny bubbles of ancient air, giving scientists direct measurements of past CO2 and methane concentrations over 800,000 years.",
+    "source": "EPICA / NOAA Paleoclimatology",
+    "language": "en"
+  },
+  {
+    "id": "NAT098",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "Which modern scale, introduced in 1979 by Thomas Hanks and Hiroo Kanamori, do seismologists primarily use to measure the size of major earthquakes?",
+    "options": [
+      "The moment magnitude scale (Mw)",
+      "The Beaufort scale",
+      "The Fujita scale",
+      "The Mohs scale"
+    ],
+    "correctAnswer": 0,
+    "hint": "It replaced the original local Richter scale for large earthquakes.",
+    "explanation": "The moment magnitude scale (Mw) measures the total seismic energy released by fault rupture and does not saturate for the largest earthquakes.",
+    "source": "USGS Earthquake Hazards Program",
+    "language": "en"
+  },
+  {
+    "id": "NAT099",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "What approximate age do geologists assign to Earth based on radiometric dating of meteorites and the oldest terrestrial zircons?",
+    "options": [
+      "2.1 billion years",
+      "4.54 billion years",
+      "6.8 billion years",
+      "13.8 billion years"
+    ],
+    "correctAnswer": 1,
+    "hint": "13.8 billion years is the age of the Universe, not Earth.",
+    "explanation": "Radiometric dating (such as uranium–lead dating) of meteorites and ancient minerals places Earth's age at about 4.54 billion years (±1%).",
+    "source": "USGS — Age of the Earth",
+    "language": "en"
+  },
+  {
+    "id": "NAT100",
+    "category": "nature",
+    "subcategory": "geology",
+    "difficulty": "hard",
+    "question": "Which fastest type of seismic wave can travel through both solids and liquids, including Earth's liquid outer core?",
+    "options": [
+      "Rayleigh waves",
+      "Love waves",
+      "P-waves (primary compressional waves)",
+      "S-waves (shear waves)"
+    ],
+    "correctAnswer": 2,
+    "hint": "S-waves, by contrast, cannot travel through liquids.",
+    "explanation": "Primary (P) waves are compressional waves that arrive first at seismographs and pass through both solids and liquids, whereas S-waves are blocked by the liquid outer core.",
+    "source": "USGS — Seismic Waves",
+    "language": "en"
+  }
+]

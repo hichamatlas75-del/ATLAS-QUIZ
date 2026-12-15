@@ -1,0 +1,1901 @@
+[
+  {
+    "id": "CUL001",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Which French writer authored the famous 1862 novel 'Les Misérables'?",
+    "options": [
+      "Alexandre Dumas",
+      "Honoré de Balzac",
+      "Victor Hugo",
+      "Émile Zola"
+    ],
+    "correctAnswer": 2,
+    "hint": "He also wrote 'The Hunchback of Notre-Dame'.",
+    "explanation": "Published in 1862, 'Les Misérables' is Victor Hugo's masterpiece, following the redemption of Jean Valjean in 19th-century France.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL002",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Which English playwright wrote the tragedies 'Hamlet', 'Macbeth', and 'Romeo and Juliet'?",
+    "options": [
+      "William Shakespeare",
+      "Christopher Marlowe",
+      "Charles Dickens",
+      "Oscar Wilde"
+    ],
+    "correctAnswer": 0,
+    "hint": "He was born in Stratford-upon-Avon in 1564.",
+    "explanation": "William Shakespeare (1564–1616), known as the Bard of Avon, is widely regarded as one of the greatest dramatists in world literature.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL003",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Which Spanish novelist created the character Don Quixote of La Mancha?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Federico García Lorca",
+      "Calderón de la Barca"
+    ],
+    "correctAnswer": 1,
+    "hint": "His novel, published in 1605 and 1615, is often regarded as the first modern novel.",
+    "explanation": "Miguel de Cervantes published the two parts of 'Don Quixote' in 1605 and 1615, creating a foundational masterpiece of modern fiction.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL004",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Which French writer and aviator wrote and illustrated the novella 'The Little Prince' in 1943?",
+    "options": [
+      "Jules Verne",
+      "Albert Camus",
+      "Marcel Pagnol",
+      "Antoine de Saint-Exupéry"
+    ],
+    "correctAnswer": 3,
+    "hint": "He disappeared over the Mediterranean during a reconnaissance flight in July 1944.",
+    "explanation": "First published in New York in 1943, Antoine de Saint-Exupéry's 'The Little Prince' is among the most translated books in the world.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL005",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "Which Egyptian writer became the first Arabic-language author to win the Nobel Prize in Literature in 1988?",
+    "options": [
+      "Naguib Mahfouz",
+      "Taha Hussein",
+      "Tawfiq al-Hakim",
+      "Mahmoud Darwish"
+    ],
+    "correctAnswer": 0,
+    "hint": "He is best known for his 'Cairo Trilogy'.",
+    "explanation": "Naguib Mahfouz (1911–2006) won the 1988 Nobel Prize in Literature for his richly nuanced novels portraying modern Egyptian society.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL006",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "easy",
+    "question": "To which ancient Greek poet are the two great epics 'The Iliad' and 'The Odyssey' attributed?",
+    "options": [
+      "Hesiod",
+      "Sophocles",
+      "Homer",
+      "Euripides"
+    ],
+    "correctAnswer": 2,
+    "hint": "Tradition often depicts him as a blind bard.",
+    "explanation": "Composed around the 8th century BC, 'The Iliad' and 'The Odyssey' are attributed to Homer and stand at the foundation of ancient Greek literature.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "CUL007",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Which Italian Renaissance master painted the 'Mona Lisa', displayed at the Louvre Museum?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Sandro Botticelli"
+    ],
+    "correctAnswer": 1,
+    "hint": "He also painted 'The Last Supper' in Milan.",
+    "explanation": "Painted in the early 16th century by Leonardo da Vinci, the 'Mona Lisa' is renowned for her enigmatic smile and subtle sfumato shading.",
+    "source": "Louvre Museum",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL008",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Which Dutch painter created 'The Starry Night' in 1889 in Saint-Rémy-de-Provence?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Piet Mondrian",
+      "Vincent van Gogh"
+    ],
+    "correctAnswer": 3,
+    "hint": "He is also famous for his 'Sunflowers' series.",
+    "explanation": "Painted in June 1889 during his stay in Saint-Rémy-de-Provence, Vincent van Gogh's 'The Starry Night' is housed at MoMA in New York.",
+    "source": "MoMA",
+    "language": "en",
+    "countryTag": "NL"
+  },
+  {
+    "id": "CUL009",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Which Spanish artist painted the monumental canvas 'Guernica' in 1937 protesting the bombing of that Basque town?",
+    "options": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco Goya"
+    ],
+    "correctAnswer": 0,
+    "hint": "He co-founded the Cubist movement with Georges Braque.",
+    "explanation": "Created in stark monochrome for the 1937 Paris International Exposition, Pablo Picasso's 'Guernica' became a universal anti-war symbol.",
+    "source": "Museo Reina Sofía",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL010",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Which 1872 painting by Claude Monet gave the Impressionist movement its name?",
+    "options": [
+      "Water Lilies",
+      "Le Déjeuner sur l'herbe",
+      "Impression, Sunrise",
+      "Bal du moulin de la Galette"
+    ],
+    "correctAnswer": 2,
+    "hint": "It depicts the harbor of Le Havre in morning mist with an orange sun.",
+    "explanation": "Exhibited in 1874, Claude Monet's 'Impression, Sunrise' prompted critic Louis Leroy to coin the term 'Impressionism'.",
+    "source": "Musée Marmottan Monet",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL011",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "easy",
+    "question": "Which Norwegian Expressionist painter created the famous work 'The Scream' (1893)?",
+    "options": [
+      "Gustav Klimt",
+      "Edvard Munch",
+      "Egon Schiele",
+      "Wassily Kandinsky"
+    ],
+    "correctAnswer": 1,
+    "hint": "It shows an agonized figure on a bridge beneath a swirling orange-red sky.",
+    "explanation": "Edvard Munch created several versions of 'The Scream' beginning in 1893, making it one of modern art's most recognizable icons.",
+    "source": "National Museum of Norway",
+    "language": "en",
+    "countryTag": "NO"
+  },
+  {
+    "id": "CUL012",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Which German composer wrote Symphony No. 9, featuring 'Ode to Joy', while profoundly deaf?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms",
+      "Ludwig van Beethoven"
+    ],
+    "correctAnswer": 3,
+    "hint": "The symphony premiered in Vienna in 1824.",
+    "explanation": "Profoundly deaf by its May 1824 premiere, Ludwig van Beethoven transformed the symphony by incorporating vocal soloists and a chorus in his Ninth.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL013",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Which child prodigy born in Salzburg in 1756 composed 'The Magic Flute' and 'The Marriage of Figaro'?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Joseph Haydn",
+      "Antonio Vivaldi"
+    ],
+    "correctAnswer": 0,
+    "hint": "He composed over 600 works before dying at just 35 years old.",
+    "explanation": "Wolfgang Amadeus Mozart (1756–1791) was a towering figure of the Classical era, excelling in opera, symphonies, and concertos.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "AT"
+  },
+  {
+    "id": "CUL014",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Which Venetian Baroque composer wrote the four famous violin concertos known as 'The Four Seasons'?",
+    "options": [
+      "Claudio Monteverdi",
+      "Gioachino Rossini",
+      "Antonio Vivaldi",
+      "Giuseppe Verdi"
+    ],
+    "correctAnswer": 2,
+    "hint": "He was nicknamed 'The Red Priest'.",
+    "explanation": "Published in 1725, Antonio Vivaldi's 'The Four Seasons' are among the most recognizable and beloved works of Baroque music.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL015",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Which legendary Egyptian singer, nicknamed 'Star of the East' (Kawkab al-Sharq), is famous for 'Inta Omri' and 'Al-Atlal'?",
+    "options": [
+      "Fairuz",
+      "Umm Kulthum",
+      "Asmahan",
+      "Warda Al-Jazairia"
+    ],
+    "correctAnswer": 1,
+    "hint": "Her live radio concerts on the first Thursday of each month captivated the Arab world.",
+    "explanation": "Umm Kulthum (d. 1975) is celebrated as one of the greatest vocalists in 20th-century Arabic music.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL016",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "easy",
+    "question": "Which English city is the hometown of the iconic rock band The Beatles?",
+    "options": [
+      "Manchester",
+      "London",
+      "Birmingham",
+      "Liverpool"
+    ],
+    "correctAnswer": 3,
+    "hint": "They gained early fame playing at the Cavern Club in the early 1960s.",
+    "explanation": "Formed in Liverpool in 1960 with John Lennon, Paul McCartney, George Harrison, and Ringo Starr, The Beatles became the most influential band in rock history.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL017",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Which two French brothers held the first public paid screening of the Cinématographe in Paris in December 1895?",
+    "options": [
+      "Auguste and Louis Lumière",
+      "Émile and Charles Pathé",
+      "Georges and Gaston Méliès",
+      "Jean-Pierre and Luc Dardenne"
+    ],
+    "correctAnswer": 0,
+    "hint": "One of their first short films showed workers leaving their factory in Lyon.",
+    "explanation": "On December 28, 1895, at the Grand Café in Paris, Auguste and Louis Lumière launched cinema as a commercial public medium.",
+    "source": "Institut Lumière",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL018",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "What is the highest prize awarded annually at the Cannes Film Festival since 1955?",
+    "options": [
+      "The Golden Lion",
+      "The Golden Bear",
+      "The Palme d'Or",
+      "The Golden Leopard"
+    ],
+    "correctAnswer": 2,
+    "hint": "It takes its name from the palm branch on the coat of arms of the city of Cannes.",
+    "explanation": "Introduced in 1955 to replace the Grand Prix, the Palme d'Or is one of the most prestigious honors in world cinema.",
+    "source": "Festival de Cannes",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL019",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Which British silent-film actor and director created the iconic character known as the Tramp?",
+    "options": [
+      "Buster Keaton",
+      "Charlie Chaplin",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
+    "correctAnswer": 1,
+    "hint": "His character wore a bowler hat, a toothbrush mustache, and carried a bamboo cane.",
+    "explanation": "Charlie Chaplin (1889–1977) left an indelible mark on cinema with classics such as 'The Kid', 'Modern Times', and 'The Great Dictator'.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL020",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "Which Japanese animation studio co-founded by Hayao Miyazaki produced 'Spirited Away' and 'My Neighbor Totoro'?",
+    "options": [
+      "Toei Animation",
+      "Madhouse",
+      "Kyoto Animation",
+      "Studio Ghibli"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name comes from a hot desert wind of the Sahara.",
+    "explanation": "Founded in Tokyo in 1985 by Hayao Miyazaki, Isao Takahata, and Toshio Suzuki, Studio Ghibli won the 2003 Academy Award for Best Animated Feature for 'Spirited Away'.",
+    "source": "Academy Awards",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL021",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "easy",
+    "question": "In which California city is the annual Academy Awards (Oscars) ceremony held?",
+    "options": [
+      "Los Angeles",
+      "San Francisco",
+      "San Diego",
+      "Sacramento"
+    ],
+    "correctAnswer": 0,
+    "hint": "It takes place at the Dolby Theatre in Hollywood.",
+    "explanation": "Presented by the Academy of Motion Picture Arts and Sciences since 1929, the Oscars ceremony takes place in Los Angeles.",
+    "source": "Academy Awards",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL022",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "For what occasion was the Eiffel Tower built in Paris and inaugurated in 1889?",
+    "options": [
+      "The Paris Olympic Games",
+      "The bicentennial of Versailles",
+      "The 1889 World's Fair",
+      "The opening of the Paris Metro"
+    ],
+    "correctAnswer": 2,
+    "hint": "The event commemorated the centennial of the French Revolution.",
+    "explanation": "Designed by Gustave Eiffel's engineering firm, the tower served as the monumental entrance arch to the 1889 Paris Exposition Universelle.",
+    "source": "Société d'Exploitation de la Tour Eiffel",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL023",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Which Catalan architect designed the Basilica of the Sagrada Família in Barcelona?",
+    "options": [
+      "Santiago Calatrava",
+      "Antoni Gaudí",
+      "Ricardo Bofill",
+      "Rafael Moneo"
+    ],
+    "correctAnswer": 1,
+    "hint": "He was the foremost figure of Catalan Modernism and also designed Park Güell.",
+    "explanation": "Antoni Gaudí (1852–1926) devoted his final decades to the Sagrada Família, whose construction began in 1882 and continues to this day.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL024",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "In which Australian city does the famous sail-roofed Opera House, opened in 1973, stand?",
+    "options": [
+      "Melbourne",
+      "Canberra",
+      "Brisbane",
+      "Sydney"
+    ],
+    "correctAnswer": 3,
+    "hint": "It overlooks the city's harbor near the Harbour Bridge.",
+    "explanation": "Designed by Danish architect Jørn Utzon and opened in 1973, the Sydney Opera House is a landmark of 20th-century architecture.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "AU"
+  },
+  {
+    "id": "CUL025",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "In which Moroccan city is the Hassan II Mosque, featuring one of the tallest minarets in the world, located?",
+    "options": [
+      "Casablanca",
+      "Rabat",
+      "Tangier",
+      "Agadir"
+    ],
+    "correctAnswer": 0,
+    "hint": "Built partly over the Atlantic Ocean, it was inaugurated in 1993.",
+    "explanation": "Inaugurated in 1993 along Casablanca's Atlantic shoreline, the Hassan II Mosque features a minaret rising 210 meters high.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL026",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "easy",
+    "question": "Which famous 1st-century Roman amphitheater in the heart of Rome could hold roughly 50,000 spectators?",
+    "options": [
+      "The Pantheon",
+      "The Circus Maximus",
+      "The Colosseum",
+      "The Baths of Caracalla"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its official ancient name was the Flavian Amphitheatre.",
+    "explanation": "Inaugurated in 80 AD under Emperor Titus, the Colosseum is the largest amphitheater ever built in the Roman Empire.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL027",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Which French inventor captured the oldest surviving permanent photograph ('View from the Window at Le Gras') around 1826–1827?",
+    "options": [
+      "Nadar",
+      "Nicéphore Niépce",
+      "Henri Cartier-Bresson",
+      "Robert Doisneau"
+    ],
+    "correctAnswer": 1,
+    "hint": "He later partnered with Louis Daguerre.",
+    "explanation": "Joseph Nicéphore Niépce created the earliest surviving permanent photograph around 1826–1827 using a bitumen-coated pewter plate.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL028",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Which photographic process on a silver-plated copper sheet was introduced to the public in 1839 by Louis Daguerre?",
+    "options": [
+      "Calotype",
+      "Polaroid",
+      "Cyanotype",
+      "Daguerreotype"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name comes directly from its inventor's surname.",
+    "explanation": "Publicly announced in Paris in 1839, the daguerreotype was the first widely adopted photographic process in the world.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL029",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "Which company founded by George Eastman in 1888 popularized consumer photography with the slogan 'You press the button, we do the rest'?",
+    "options": [
+      "Kodak",
+      "Leica",
+      "Nikon",
+      "Canon"
+    ],
+    "correctAnswer": 0,
+    "hint": "It introduced the iconic roll-film camera.",
+    "explanation": "In 1888, George Eastman introduced the Kodak camera preloaded with roll film, making photography accessible to everyday consumers.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL030",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "easy",
+    "question": "In photography, what mechanism controls the amount of light entering through a lens by adjusting overlapping blades?",
+    "options": [
+      "Viewfinder",
+      "Tripod",
+      "Aperture diaphragm",
+      "Flash"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its setting is expressed in f-stops such as f/2.8 or f/16.",
+    "explanation": "The aperture diaphragm regulates the size of the lens opening, controlling both light exposure and depth of field.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en"
+  },
+  {
+    "id": "CUL031",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Which Renaissance sculptor and painter carved the monumental marble statue of 'David' in Florence between 1501 and 1504?",
+    "options": [
+      "Donatello",
+      "Michelangelo",
+      "Gian Lorenzo Bernini",
+      "Benvenuto Cellini"
+    ],
+    "correctAnswer": 1,
+    "hint": "He also painted the ceiling of the Sistine Chapel in Vatican City.",
+    "explanation": "Standing over 5 meters tall, Michelangelo's 'David' was carved from a single block of Carrara marble and is housed at the Galleria dell'Accademia in Florence.",
+    "source": "Galleria dell'Accademia",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL032",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "What is the traditional Japanese art of paper folding called?",
+    "options": [
+      "Ikebana",
+      "Kintsugi",
+      "Kabuki",
+      "Origami"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name comes from the Japanese words 'ori' (folding) and 'kami' (paper).",
+    "explanation": "Origami transforms a flat sheet of paper into sculptures such as the iconic paper crane solely through folding.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL033",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Which French sculptor created the famous bronze statue 'The Thinker'?",
+    "options": [
+      "Auguste Rodin",
+      "Camille Claudel",
+      "Constantin Brâncuși",
+      "Alberto Giacometti"
+    ],
+    "correctAnswer": 0,
+    "hint": "The figure was originally designed to crown 'The Gates of Hell'.",
+    "explanation": "Conceived by Auguste Rodin in 1880 for 'The Gates of Hell', 'The Thinker' became one of the most iconic sculptures in the world.",
+    "source": "Musée Rodin",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL034",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "What is the traditional Moroccan mosaic tilework made of hand-chiseled glazed terracotta pieces called?",
+    "options": [
+      "Tadelakt",
+      "Azulejo",
+      "Zellige",
+      "Fresco"
+    ],
+    "correctAnswer": 2,
+    "hint": "It adorns fountains, courtyards, and mosques throughout Fez and Marrakesh.",
+    "explanation": "Zellige is an iconic Moroccan and Maghrebi geometric mosaic craft assembled from hand-cut glazed terracotta tiles.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL035",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "easy",
+    "question": "Which famous ballet composed by Pyotr Ilyich Tchaikovsky tells the story of Princess Odette transformed into a white bird?",
+    "options": [
+      "The Nutcracker",
+      "Swan Lake",
+      "The Sleeping Beauty",
+      "Giselle"
+    ],
+    "correctAnswer": 1,
+    "hint": "It premiered at Moscow's Bolshoi Theatre in 1877.",
+    "explanation": "Composed by Tchaikovsky in 1875–1876, 'Swan Lake' is one of the most frequently performed works in classical ballet.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL036",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which 20th-century Mexican painter is renowned for her intense self-portraits and her Blue House ('La Casa Azul') in Mexico City?",
+    "options": [
+      "Remedios Varo",
+      "Tamara de Lempicka",
+      "Georgia O'Keeffe",
+      "Frida Kahlo"
+    ],
+    "correctAnswer": 3,
+    "hint": "She was married to Mexican muralist Diego Rivera.",
+    "explanation": "Frida Kahlo (1907–1954) blended Mexican folk culture and deeply personal symbolism into self-portraits admired around the world.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "MX"
+  },
+  {
+    "id": "CUL037",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which American pioneer founded the studio that released the first full-length cel-animated feature film, 'Snow White and the Seven Dwarfs' (1937)?",
+    "options": [
+      "Walt Disney",
+      "Chuck Jones",
+      "Tex Avery",
+      "Jim Henson"
+    ],
+    "correctAnswer": 0,
+    "hint": "He also co-created Mickey Mouse.",
+    "explanation": "Released in 1937, Walt Disney's 'Snow White and the Seven Dwarfs' transformed animation into a major feature-film medium.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL038",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which French fashion designer revolutionized 20th-century fashion with the 'little black dress' and Chanel No. 5 perfume?",
+    "options": [
+      "Elsa Schiaparelli",
+      "Jeanne Lanvin",
+      "Coco Chanel",
+      "Madeleine Vionnet"
+    ],
+    "correctAnswer": 2,
+    "hint": "Her birth first name was Gabrielle.",
+    "explanation": "Gabrielle 'Coco' Chanel (1883–1971) freed women's fashion from rigid corsets and pioneered timeless, minimalist elegance.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL039",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which French singer nicknamed 'La Môme' immortalized 'La Vie en rose' and 'Non, je ne regrette rien'?",
+    "options": [
+      "Dalida",
+      "Édith Piaf",
+      "Barbara",
+      "Juliette Gréco"
+    ],
+    "correctAnswer": 1,
+    "hint": "Her stage surname means 'sparrow' in Parisian slang.",
+    "explanation": "Édith Piaf (1915–1963) remains one of the most iconic voices in the history of French chanson worldwide.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL040",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "easy",
+    "question": "Which Jamaican musician brought reggae music to a global audience with songs like 'No Woman, No Cry' and 'One Love'?",
+    "options": [
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Bunny Wailer",
+      "Bob Marley"
+    ],
+    "correctAnswer": 3,
+    "hint": "He fronted the band The Wailers.",
+    "explanation": "Bob Marley (1945–1981) elevated Jamaican reggae into a worldwide musical and cultural movement.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JM"
+  },
+  {
+    "id": "CUL041",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which Colombian Nobel laureate wrote 'One Hundred Years of Solitude', set in the fictional town of Macondo?",
+    "options": [
+      "Gabriel García Márquez",
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Julio Cortázar"
+    ],
+    "correctAnswer": 0,
+    "hint": "He is a leading figure of Latin American magical realism.",
+    "explanation": "Published in 1967, Gabriel García Márquez's 'One Hundred Years of Solitude' chronicles seven generations of the Buendía family.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "CO"
+  },
+  {
+    "id": "CUL042",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which Russian author wrote the 1866 novel 'Crime and Punishment', centering on the moral torment of Raskolnikov?",
+    "options": [
+      "Leo Tolstoy",
+      "Anton Chekhov",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev"
+    ],
+    "correctAnswer": 2,
+    "hint": "He also wrote 'The Brothers Karamazov'.",
+    "explanation": "Published in 1866, Fyodor Dostoevsky's 'Crime and Punishment' is a landmark of psychological and philosophical fiction.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL043",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which British author published the 1949 dystopian novel 'Nineteen Eighty-Four', introducing the concept of 'Big Brother'?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H. G. Wells"
+    ],
+    "correctAnswer": 1,
+    "hint": "He also wrote 'Animal Farm'.",
+    "explanation": "Published in June 1949, George Orwell's 'Nineteen Eighty-Four' examines mass surveillance, propaganda, and totalitarian control.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL044",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which 14th-century Florentine poet wrote 'The Divine Comedy', an allegorical journey through Hell, Purgatory, and Paradise?",
+    "options": [
+      "Petrarch",
+      "Giovanni Boccaccio",
+      "Torquato Tasso",
+      "Dante Alighieri"
+    ],
+    "correctAnswer": 3,
+    "hint": "In the poem, the Roman poet Virgil guides him through Hell and Purgatory.",
+    "explanation": "Completed around 1320 in Tuscan vernacular, Dante Alighieri's 'The Divine Comedy' helped shape the modern Italian language.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL045",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which Moroccan writer won the 1987 Prix Goncourt for his novel 'The Sacred Night' ('La Nuit sacrée')?",
+    "options": [
+      "Tahar Ben Jelloun",
+      "Driss Chraïbi",
+      "Abdellatif Laâbi",
+      "Mohamed Choukri"
+    ],
+    "correctAnswer": 0,
+    "hint": "The novel continues the story begun in 'The Sand Child'.",
+    "explanation": "Born in Fez in 1944, Tahar Ben Jelloun became the first Maghrebi author to win the prestigious Prix Goncourt in 1987 for 'La Nuit sacrée'.",
+    "source": "Académie Goncourt",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL046",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "medium",
+    "question": "Which 11th-century Japanese noblewoman wrote 'The Tale of Genji', often regarded as one of the world's earliest novels?",
+    "options": [
+      "Sei Shōnagon",
+      "Ono no Komachi",
+      "Murasaki Shikibu",
+      "Izumi Shikibu"
+    ],
+    "correctAnswer": 2,
+    "hint": "The work portrays the refined imperial court life of the Heian period.",
+    "explanation": "Written in the early 11th century by Murasaki Shikibu, 'The Tale of Genji' is a foundational classic of Japanese literature.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL047",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Which 17th-century Dutch master painted 'Girl with a Pearl Earring', housed in the Mauritshuis in The Hague?",
+    "options": [
+      "Frans Hals",
+      "Johannes Vermeer",
+      "Jan Steen",
+      "Pieter Bruegel the Elder"
+    ],
+    "correctAnswer": 1,
+    "hint": "He hailed from Delft and was renowned for luminous domestic interior scenes.",
+    "explanation": "Painted around 1665 by Johannes Vermeer, this tronie is famous for its luminous brushwork and the subject's captivating gaze.",
+    "source": "Mauritshuis",
+    "language": "en",
+    "countryTag": "NL"
+  },
+  {
+    "id": "CUL048",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Which Japanese ukiyo-e printmaker created 'The Great Wave off Kanagawa' around 1831?",
+    "options": [
+      "Utagawa Hiroshige",
+      "Kitagawa Utamaro",
+      "Tōshūsai Sharaku",
+      "Katsushika Hokusai"
+    ],
+    "correctAnswer": 3,
+    "hint": "This woodblock print belongs to the series 'Thirty-Six Views of Mount Fuji'.",
+    "explanation": "Created around 1831 by Katsushika Hokusai, 'The Great Wave off Kanagawa' is the world's most famous Japanese woodblock print.",
+    "source": "Metropolitan Museum of Art",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL049",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Which Spanish Baroque painter created 'Las Meninas' in 1656, a masterpiece housed in Madrid's Prado Museum?",
+    "options": [
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo",
+      "Francisco de Zurbarán"
+    ],
+    "correctAnswer": 0,
+    "hint": "The artist included himself at his easel alongside Infanta Margaret Theresa.",
+    "explanation": "Painted in 1656 at the court of Philip IV, Diego Velázquez's 'Las Meninas' is renowned for its intricate use of perspective, gaze, and mirror reflection.",
+    "source": "Museo del Prado",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL050",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "medium",
+    "question": "Which Catalan Surrealist painter created 'The Persistence of Memory' (1931), famous for its melting clocks?",
+    "options": [
+      "René Magritte",
+      "Max Ernst",
+      "Salvador Dalí",
+      "Yves Tanguy"
+    ],
+    "correctAnswer": 2,
+    "hint": "He was also famous for his upturned waxed mustache.",
+    "explanation": "Painted in 1931, Salvador Dalí's 'The Persistence of Memory' explores the fluidity of time and dreams, a hallmark of Surrealism.",
+    "source": "MoMA",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL051",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Which French composer wrote the famous orchestral piece 'Boléro', which premiered at the Paris Opéra in 1928?",
+    "options": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Hector Berlioz",
+      "Camille Saint-Saëns"
+    ],
+    "correctAnswer": 1,
+    "hint": "The piece builds a single repeating melody into a long orchestral crescendo.",
+    "explanation": "Commissioned by dancer Ida Rubinstein and premiered in November 1928, 'Boléro' is Maurice Ravel's most famous composition.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL052",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Which American trumpeter recorded 'Kind of Blue' in 1959, widely considered the best-selling jazz album in history?",
+    "options": [
+      "Louis Armstrong",
+      "Dizzy Gillespie",
+      "Chet Baker",
+      "Miles Davis"
+    ],
+    "correctAnswer": 3,
+    "hint": "He was joined on the album by John Coltrane, Bill Evans, and Cannonball Adderley.",
+    "explanation": "Recorded in 1959, Miles Davis's 'Kind of Blue' is a landmark of modal jazz and one of the most influential recordings of the 20th century.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL053",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Which Italian composer wrote the opera 'Aida', which premiered in Cairo in 1871?",
+    "options": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Gaetano Donizetti",
+      "Vincenzo Bellini"
+    ],
+    "correctAnswer": 0,
+    "hint": "He also composed 'La Traviata' and 'Rigoletto'.",
+    "explanation": "Commissioned by Khedive Ismail Pasha of Egypt, Giuseppe Verdi's 'Aida' premiered at the Khedivial Opera House in Cairo on December 24, 1871.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL054",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "medium",
+    "question": "Which spiritual and folk Moroccan musical tradition, inscribed by UNESCO in 2019, features the guembri lute and metal qraqeb castanets?",
+    "options": [
+      "Malhun",
+      "Ahwach",
+      "Gnawa music",
+      "Aita"
+    ],
+    "correctAnswer": 2,
+    "hint": "A renowned annual international festival celebrates it in Essaouira.",
+    "explanation": "Rooted in sub-Saharan and Maghrebi cultural heritage, Gnawa music combines Sufi poetry, the three-stringed guembri, and rhythmic metal qraqeb.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "MA"
+  },
+  {
+    "id": "CUL055",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Which American filmmaker directed and starred in 'Citizen Kane' in 1941 at just 25 years old?",
+    "options": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "John Ford",
+      "Billy Wilder"
+    ],
+    "correctAnswer": 1,
+    "hint": "The film opens with the mysterious dying word 'Rosebud'.",
+    "explanation": "Released in 1941, Orson Welles's 'Citizen Kane' revolutionized filmmaking through deep-focus cinematography and nonlinear storytelling.",
+    "source": "American Film Institute",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL056",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Which South Korean film directed by Bong Joon-ho became the first non-English-language film to win the Academy Award for Best Picture in 2020?",
+    "options": [
+      "Oldboy",
+      "Memories of Murder",
+      "Minari",
+      "Parasite"
+    ],
+    "correctAnswer": 3,
+    "hint": "It had already won the Palme d'Or at Cannes in 2019.",
+    "explanation": "At the 92nd Academy Awards in February 2020, Bong Joon-ho's 'Parasite' won four Oscars, including Best Picture and Best Director.",
+    "source": "Academy Awards",
+    "language": "en",
+    "countryTag": "KR"
+  },
+  {
+    "id": "CUL057",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Which Japanese filmmaker directed the classics 'Seven Samurai' (1954) and 'Rashomon' (1950)?",
+    "options": [
+      "Akira Kurosawa",
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Takeshi Kitano"
+    ],
+    "correctAnswer": 0,
+    "hint": "'Seven Samurai' directly inspired the Western 'The Magnificent Seven'.",
+    "explanation": "Akira Kurosawa (1910–1998) is one of cinema's most influential directors, bringing Japanese film to international prominence with 'Rashomon'.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL058",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "medium",
+    "question": "Which famous film festival, founded in 1932, is the oldest film festival in the world?",
+    "options": [
+      "Cannes Film Festival",
+      "Berlin International Film Festival",
+      "Venice Film Festival",
+      "Locarno Film Festival"
+    ],
+    "correctAnswer": 2,
+    "hint": "Its top award is the Golden Lion.",
+    "explanation": "Established in 1932 as part of the Venice Biennale, the Venice Film Festival is the world's oldest international film festival.",
+    "source": "Venice Biennale",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL059",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Which Chinese-American architect designed the famous glass pyramid of the Louvre Museum, inaugurated in 1989?",
+    "options": [
+      "Norman Foster",
+      "I. M. Pei",
+      "Renzo Piano",
+      "Frank Gehry"
+    ],
+    "correctAnswer": 1,
+    "hint": "He won the Pritzker Architecture Prize in 1983.",
+    "explanation": "Commissioned under the Grand Louvre project, I. M. Pei's glass-and-steel pyramid has become a beloved Parisian landmark.",
+    "source": "Louvre Museum",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL060",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Which Canadian-American architect designed the Guggenheim Museum Bilbao, renowned for its sweeping titanium curves?",
+    "options": [
+      "Rem Koolhaas",
+      "Santiago Calatrava",
+      "Zaha Hadid",
+      "Frank Gehry"
+    ],
+    "correctAnswer": 3,
+    "hint": "He also designed the Walt Disney Concert Hall in Los Angeles.",
+    "explanation": "Opened in 1997, Frank Gehry's Guggenheim Museum Bilbao became a defining landmark of contemporary architecture.",
+    "source": "Guggenheim Museum Bilbao",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL061",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Which Iraqi-British architect became the first woman to win the Pritzker Architecture Prize in 2004?",
+    "options": [
+      "Zaha Hadid",
+      "Kazuyo Sejima",
+      "Lina Bo Bardi",
+      "Gae Aulenti"
+    ],
+    "correctAnswer": 0,
+    "hint": "Her works include the Heydar Aliyev Center in Baku and the Grand Theatre of Rabat.",
+    "explanation": "Known for her fluid, futuristic forms, Zaha Hadid (1950–2016) reshaped contemporary architecture worldwide.",
+    "source": "Pritzker Architecture Prize",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL062",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "medium",
+    "question": "Which Renaissance architect engineered the monumental octagonal dome of Florence Cathedral (Santa Maria del Fiore)?",
+    "options": [
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Filippo Brunelleschi",
+      "Andrea Palladio"
+    ],
+    "correctAnswer": 2,
+    "hint": "He is also credited with formulating the mathematical principles of linear perspective.",
+    "explanation": "Completed in 1436 without central wooden centering, Filippo Brunelleschi's dome remains the largest masonry dome ever built.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL063",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Which French photographer, co-founder of Magnum Photos in 1947, popularized the concept of 'the decisive moment'?",
+    "options": [
+      "Robert Capa",
+      "Henri Cartier-Bresson",
+      "Brassaï",
+      "Elliott Erwitt"
+    ],
+    "correctAnswer": 1,
+    "hint": "He worked almost exclusively with a 35mm Leica camera and a 50mm lens.",
+    "explanation": "Henri Cartier-Bresson (1908–2004) was a pioneer of modern photojournalism and candid street photography.",
+    "source": "Magnum Photos",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL064",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Which American photographer is famed for his black-and-white landscapes of Yosemite National Park and for co-developing the Zone System?",
+    "options": [
+      "Edward Weston",
+      "Walker Evans",
+      "Alfred Stieglitz",
+      "Ansel Adams"
+    ],
+    "correctAnswer": 3,
+    "hint": "He dedicated his career to photographing the American West and advocating conservation.",
+    "explanation": "Ansel Adams (1902–1984) co-developed the Zone System for precise exposure control and created iconic images of America's national parks.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL065",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Which American photojournalist captured the famous 1984 portrait 'Afghan Girl' (Sharbat Gula) for the cover of National Geographic?",
+    "options": [
+      "Steve McCurry",
+      "Sebastião Salgado",
+      "James Nachtwey",
+      "Martin Parr"
+    ],
+    "correctAnswer": 0,
+    "hint": "The photograph was taken in a refugee camp near Peshawar, Pakistan.",
+    "explanation": "Published on the June 1985 cover of National Geographic, Steve McCurry's portrait of Sharbat Gula became one of the 20th century's most recognizable photographs.",
+    "source": "National Geographic",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL066",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "medium",
+    "question": "Which American photographer documented the Great Depression in 1936 with her iconic photograph 'Migrant Mother'?",
+    "options": [
+      "Diane Arbus",
+      "Vivian Maier",
+      "Dorothea Lange",
+      "Annie Leibovitz"
+    ],
+    "correctAnswer": 2,
+    "hint": "She was working for the Farm Security Administration in California at the time.",
+    "explanation": "Taken in Nipomo, California, in March 1936, Dorothea Lange's 'Migrant Mother' (depicting Florence Owens Thompson) became the defining image of the Great Depression.",
+    "source": "Library of Congress",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL067",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Which German school of art, architecture, and design founded by Walter Gropius in Weimar in 1919 revolutionized modern design?",
+    "options": [
+      "De Stijl",
+      "Bauhaus",
+      "Vienna Secession",
+      "School of Paris"
+    ],
+    "correctAnswer": 1,
+    "hint": "It later moved to Dessau before being closed in 1933.",
+    "explanation": "Founded in 1919 by Walter Gropius, the Bauhaus united fine arts, crafts, and industrial design, profoundly shaping modern architecture and everyday objects.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL068",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "What is the Japanese art of repairing broken pottery with lacquer dusted with powdered gold called?",
+    "options": [
+      "Origami",
+      "Bonsai",
+      "Ukiyo-e",
+      "Kintsugi"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its name literally means 'golden joinery'.",
+    "explanation": "Kintsugi treats breakage and repair as part of an object's history, highlighting cracks with gold rather than hiding them.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "JP"
+  },
+  {
+    "id": "CUL069",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "In the traditional classification of the arts coined by Ricciotto Canudo in 1911, which art form is known as the 'seventh art'?",
+    "options": [
+      "Cinema",
+      "Photography",
+      "Comics",
+      "Music"
+    ],
+    "correctAnswer": 0,
+    "hint": "It joins the six classical arts: architecture, sculpture, painting, music, literature, and performing arts.",
+    "explanation": "In his 1911 manifesto, theorist Ricciotto Canudo famously termed cinema the 'seventh art', synthesizing spatial and temporal arts.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL070",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "medium",
+    "question": "Which traditional Andalusian art form combining song (cante), guitar (toque), and dance (baile) was inscribed by UNESCO in 2010?",
+    "options": [
+      "Fado",
+      "Tango",
+      "Flamenco",
+      "Sardana"
+    ],
+    "correctAnswer": 2,
+    "hint": "It is closely associated with Seville, Granada, and Jerez de la Frontera.",
+    "explanation": "Born in Andalusia from diverse cultural roots, flamenco was inscribed on UNESCO's Intangible Cultural Heritage list in 2010.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "ES"
+  },
+  {
+    "id": "CUL071",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which Lebanese-American writer and poet published the world-famous 1923 philosophical work 'The Prophet'?",
+    "options": [
+      "Amin Maalouf",
+      "Kahlil Gibran",
+      "Adonis",
+      "Mikhail Naimy"
+    ],
+    "correctAnswer": 1,
+    "hint": "Born in Bsharri, Lebanon, he wrote the book in English while living in New York.",
+    "explanation": "Published in 1923, Kahlil Gibran's 'The Prophet' contains 26 prose-poetry essays on love, work, and freedom, translated into over 100 languages.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "LB"
+  },
+  {
+    "id": "CUL072",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which American Pop Art icon is famous for his silkscreen prints of Campbell's Soup Cans and Marilyn Monroe?",
+    "options": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Jean-Michel Basquiat",
+      "Andy Warhol"
+    ],
+    "correctAnswer": 3,
+    "hint": "His New York studio was famously known as 'The Factory'.",
+    "explanation": "Andy Warhol (1928–1987) transformed images from consumer culture and celebrity media into defining icons of 20th-century art.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL073",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which 20th-century Greek-American soprano, nicknamed 'La Divina', is regarded as one of the greatest opera singers in history?",
+    "options": [
+      "Maria Callas",
+      "Joan Sutherland",
+      "Montserrat Caballé",
+      "Renata Tebaldi"
+    ],
+    "correctAnswer": 0,
+    "hint": "She triumphed at La Scala in Milan in operas by Bellini, Cherubini, and Verdi.",
+    "explanation": "Maria Callas (1923–1977) revolutionized opera through her dramatic stage presence and revival of bel canto repertoire.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GR"
+  },
+  {
+    "id": "CUL074",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which French fashion designer, deeply attached to Marrakesh, popularized the women's tuxedo suit ('Le Smoking') in 1966?",
+    "options": [
+      "Christian Dior",
+      "Hubert de Givenchy",
+      "Yves Saint Laurent",
+      "Pierre Cardin"
+    ],
+    "correctAnswer": 2,
+    "hint": "Together with Pierre Bergé, he saved and restored the famous Majorelle Garden in Marrakesh.",
+    "explanation": "Yves Saint Laurent (1936–2008) revolutionized women's fashion and drew lifelong creative inspiration from Morocco.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL075",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "medium",
+    "question": "Which Belgian cartoonist, born Georges Remi, created the famous comic strip series 'The Adventures of Tintin' in 1929?",
+    "options": [
+      "André Franquin",
+      "Hergé",
+      "Edgar P. Jacobs",
+      "Peyo"
+    ],
+    "correctAnswer": 1,
+    "hint": "His pen name comes from the French pronunciation of his reversed initials, R. G.",
+    "explanation": "Master of the 'ligne claire' style, Hergé (1907–1983) launched Tintin in 1929, creating one of the most popular comic series in the world.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "BE"
+  },
+  {
+    "id": "CUL076",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Which 1922 modernist novel by James Joyce follows a single day in the life of Leopold Bloom in Dublin (June 16, 1904)?",
+    "options": [
+      "Dubliners",
+      "Finnegans Wake",
+      "A Portrait of the Artist as a Young Man",
+      "Ulysses"
+    ],
+    "correctAnswer": 3,
+    "hint": "Its title parallels Homer's Odyssey, and June 16 is celebrated annually as 'Bloomsday'.",
+    "explanation": "Published in Paris in 1922 by Sylvia Beach, James Joyce's 'Ulysses' is a landmark of literary modernism and stream-of-consciousness writing.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IE"
+  },
+  {
+    "id": "CUL077",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "In Franz Kafka's 1915 novella 'The Metamorphosis', what is the name of the traveling salesman who wakes up transformed into a giant insect?",
+    "options": [
+      "Gregor Samsa",
+      "Josef K.",
+      "Karl Rossmann",
+      "Georg Bendemann"
+    ],
+    "correctAnswer": 0,
+    "hint": "He lives with his parents and his sister Grete.",
+    "explanation": "Published in 1915, Kafka's 'The Metamorphosis' follows Gregor Samsa's sudden transformation, becoming a defining allegory of modern alienation.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "CZ"
+  },
+  {
+    "id": "CUL078",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "What is the title of the first volume of Marcel Proust's 'In Search of Lost Time', published in 1913?",
+    "options": [
+      "Within a Budding Grove",
+      "The Guermantes Way",
+      "Swann's Way",
+      "Time Regained"
+    ],
+    "correctAnswer": 2,
+    "hint": "It contains the famous episode of the madeleine dipped in tea.",
+    "explanation": "Published in November 1913, 'Swann's Way' ('Du côté de chez Swann') opens Marcel Proust's monumental seven-volume masterpiece.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL079",
+    "category": "culture",
+    "subcategory": "literature",
+    "difficulty": "hard",
+    "question": "Which Nigerian playwright and poet became the first African writer to win the Nobel Prize in Literature in 1986?",
+    "options": [
+      "Chinua Achebe",
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o",
+      "Ben Okri"
+    ],
+    "correctAnswer": 1,
+    "hint": "His works include the play 'Death and the King's Horseman'.",
+    "explanation": "Born in 1934 in Abeokuta, Wole Soyinka won the 1986 Nobel Prize in Literature for his dramatic and poetic works rooted in Yoruba and universal themes.",
+    "source": "Nobel Prize",
+    "language": "en",
+    "countryTag": "NG"
+  },
+  {
+    "id": "CUL080",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Which Early Netherlandish master painted 'The Arnolfini Portrait' in 1434, famous for the convex mirror reflecting the painter in the background?",
+    "options": [
+      "Rogier van der Weyden",
+      "Hans Memling",
+      "Hieronymus Bosch",
+      "Jan van Eyck"
+    ],
+    "correctAnswer": 3,
+    "hint": "Above the mirror is the Latin inscription 'Johannes de Eyck fuit hic 1434'.",
+    "explanation": "Housed in London's National Gallery, Jan van Eyck's 1434 masterpiece exemplifies his pioneering mastery of oil paint and optical realism.",
+    "source": "National Gallery (London)",
+    "language": "en",
+    "countryTag": "BE"
+  },
+  {
+    "id": "CUL081",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Which 17th-century Italian Baroque painter is celebrated for dramatic Caravaggesque canvases such as 'Judith Slaying Holofernes'?",
+    "options": [
+      "Artemisia Gentileschi",
+      "Sofonisba Anguissola",
+      "Lavinia Fontana",
+      "Élisabeth Vigée Le Brun"
+    ],
+    "correctAnswer": 0,
+    "hint": "She was the first woman admitted to Florence's Accademia delle Arti del Disegno.",
+    "explanation": "Artemisia Gentileschi (1593–c. 1656) mastered Caravaggio's dramatic chiaroscuro and created powerful depictions of biblical and classical heroines.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IT"
+  },
+  {
+    "id": "CUL082",
+    "category": "culture",
+    "subcategory": "painting",
+    "difficulty": "hard",
+    "question": "Which French Romantic painter created 'The Raft of the Medusa' (1818–1819), inspired by a real shipwreck off Mauritania?",
+    "options": [
+      "Eugène Delacroix",
+      "Jacques-Louis David",
+      "Théodore Géricault",
+      "Jean-Auguste-Dominique Ingres"
+    ],
+    "correctAnswer": 2,
+    "hint": "He died young at age 32 in 1824.",
+    "explanation": "Exhibited at the Paris Salon of 1819, Théodore Géricault's 'The Raft of the Medusa' became a manifesto of French Romantic painting.",
+    "source": "Louvre Museum",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL083",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Which ballet by Igor Stravinsky, choreographed by Vaslav Nijinsky, provoked a famous uproar at its Paris premiere in May 1913?",
+    "options": [
+      "The Firebird",
+      "The Rite of Spring",
+      "Petrushka",
+      "Les Noces"
+    ],
+    "correctAnswer": 1,
+    "hint": "Its jagged rhythms and avant-garde choreography shocked the audience at the Théâtre des Champs-Élysées.",
+    "explanation": "Premiered on May 29, 1913, by the Ballets Russes, Stravinsky's 'The Rite of Spring' became a watershed moment in 20th-century modernist music.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "RU"
+  },
+  {
+    "id": "CUL084",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Which German Baroque composer wrote the 'Goldberg Variations' and 'The Well-Tempered Clavier'?",
+    "options": [
+      "George Frideric Handel",
+      "Georg Philipp Telemann",
+      "Dieterich Buxtehude",
+      "Johann Sebastian Bach"
+    ],
+    "correctAnswer": 3,
+    "hint": "He served as Thomaskantor in Leipzig for 27 years.",
+    "explanation": "Johann Sebastian Bach (1685–1750) brought Baroque counterpoint and fugue to unmatched heights across keyboard, orchestral, and sacred works.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "DE"
+  },
+  {
+    "id": "CUL085",
+    "category": "culture",
+    "subcategory": "music",
+    "difficulty": "hard",
+    "question": "Which 9th-century musician and polymath who moved from Baghdad to Córdoba is traditionally credited with adding a fifth string to the oud and shaping Andalusi music?",
+    "options": [
+      "Ziryab",
+      "Ishaq al-Mawsili",
+      "Al-Kindi",
+      "Al-Farabi"
+    ],
+    "correctAnswer": 0,
+    "hint": "His nickname means 'Blackbird', referring to his dark complexion and melodious voice.",
+    "explanation": "Abu al-Hasan Ali ibn Nafi, known as Ziryab (c. 789–857), established a music school in Córdoba and deeply influenced Andalusi music and court culture.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL086",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Which French pioneer of special effects directed the iconic 1902 science-fiction short film 'A Trip to the Moon' ('Le Voyage dans la Lune')?",
+    "options": [
+      "Ferdinand Zecca",
+      "Louis Feuillade",
+      "Georges Méliès",
+      "Abel Gance"
+    ],
+    "correctAnswer": 2,
+    "hint": "Trained as a stage magician, he directed the Théâtre Robert-Houdin in Paris.",
+    "explanation": "Released in 1902, Georges Méliès's 'A Trip to the Moon' pioneered narrative cinema and special effects, anchored by its iconic rocket-in-the-Moon's-eye shot.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL087",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Which Swedish director made 'The Seventh Seal' (1957), in which a medieval knight plays chess against Death?",
+    "options": [
+      "Victor Sjöström",
+      "Ingmar Bergman",
+      "Carl Theodor Dreyer",
+      "Roy Andersson"
+    ],
+    "correctAnswer": 1,
+    "hint": "He also directed 'Wild Strawberries' and 'Persona'.",
+    "explanation": "Released in 1957, Ingmar Bergman's 'The Seventh Seal' is a landmark of world cinema exploring faith, doubt, and mortality.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "SE"
+  },
+  {
+    "id": "CUL088",
+    "category": "culture",
+    "subcategory": "cinema",
+    "difficulty": "hard",
+    "question": "Which renowned Egyptian filmmaker received the 50th Anniversary Lifetime Achievement Award at Cannes in 1997 for works including 'Cairo Station' and 'Destiny'?",
+    "options": [
+      "Salah Abu Seif",
+      "Henry Barakat",
+      "Shadi Abdel Salam",
+      "Youssef Chahine"
+    ],
+    "correctAnswer": 3,
+    "hint": "Born in Alexandria in 1926, he also directed the autobiographical 'Alexandria... Why?'.",
+    "explanation": "A towering figure of Arab cinema, Youssef Chahine (1926–2008) directed over forty films blending social realism, history, and humanism.",
+    "source": "Festival de Cannes",
+    "language": "en",
+    "countryTag": "EG"
+  },
+  {
+    "id": "CUL089",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Which Brazilian architect designed the principal modernist civic buildings of Brasília, inaugurated in 1960?",
+    "options": [
+      "Oscar Niemeyer",
+      "Lúcio Costa",
+      "Paulo Mendes da Rocha",
+      "Roberto Burle Marx"
+    ],
+    "correctAnswer": 0,
+    "hint": "While Lúcio Costa designed the city's airplane-shaped urban plan, he designed the Cathedral and National Congress.",
+    "explanation": "Oscar Niemeyer (1907–2012), master of sculptural reinforced concrete, shaped Brasília's iconic skyline, listed by UNESCO in 1987.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "BR"
+  },
+  {
+    "id": "CUL090",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Which American architect, pioneer of 'organic architecture', designed the famous house 'Fallingwater' in Pennsylvania in 1935?",
+    "options": [
+      "Louis Sullivan",
+      "Ludwig Mies van der Rohe",
+      "Frank Lloyd Wright",
+      "Philip Johnson"
+    ],
+    "correctAnswer": 2,
+    "hint": "He also designed the spiral Guggenheim Museum in New York.",
+    "explanation": "Built directly over a waterfall for the Kaufmann family, Fallingwater (1935–1939) is Frank Lloyd Wright's celebrated masterpiece.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "US"
+  },
+  {
+    "id": "CUL091",
+    "category": "culture",
+    "subcategory": "architecture",
+    "difficulty": "hard",
+    "question": "Which 16th-century chief Ottoman imperial architect designed the Süleymaniye Mosque in Istanbul and the Selimiye Mosque in Edirne?",
+    "options": [
+      "Sedefkar Mehmed Agha",
+      "Mimar Sinan",
+      "Davud Agha",
+      "Mimar Kemaleddin"
+    ],
+    "correctAnswer": 1,
+    "hint": "He served under three Ottoman sultans, including Suleiman the Magnificent, for nearly fifty years.",
+    "explanation": "Mimar Sinan (c. 1489–1588) oversaw over 300 major structures and brought classical Ottoman architecture to its zenith.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "TR"
+  },
+  {
+    "id": "CUL092",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Which British polymath patented the calotype (negative-positive paper process) in 1841, laying the foundation for modern film photography?",
+    "options": [
+      "John Herschel",
+      "Eadweard Muybridge",
+      "Roger Fenton",
+      "William Henry Fox Talbot"
+    ],
+    "correctAnswer": 3,
+    "hint": "He published 'The Pencil of Nature', the first commercially published book illustrated with photographs.",
+    "explanation": "Unlike the one-of-a-kind daguerreotype, William Henry Fox Talbot's calotype enabled multiple positive prints from a single paper negative.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL093",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Which English-American photographer proved in 1878 via stop-motion photography that a galloping horse lifts all four hooves off the ground?",
+    "options": [
+      "Eadweard Muybridge",
+      "Étienne-Jules Marey",
+      "Man Ray",
+      "Mathew Brady"
+    ],
+    "correctAnswer": 0,
+    "hint": "His famous photographic sequence is known as 'The Horse in Motion'.",
+    "explanation": "Using a bank of trip-wire cameras in California, Eadweard Muybridge captured animal locomotion and paved the way for motion pictures.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL094",
+    "category": "culture",
+    "subcategory": "photography",
+    "difficulty": "hard",
+    "question": "Which famous Hungarian-born war photojournalist photographed the Allied landing on Omaha Beach on June 6, 1944?",
+    "options": [
+      "André Kertész",
+      "László Moholy-Nagy",
+      "Robert Capa",
+      "Martin Munkácsi"
+    ],
+    "correctAnswer": 2,
+    "hint": "Born Endre Friedmann, he also co-founded Magnum Photos.",
+    "explanation": "Robert Capa (1913–1954) covered five wars, capturing eleven iconic D-Day photographs on Omaha Beach known as the 'Magnificent Eleven'.",
+    "source": "Magnum Photos",
+    "language": "en",
+    "countryTag": "HU"
+  },
+  {
+    "id": "CUL095",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Which French-American artist introduced the concept of the 'readymade' by submitting a porcelain urinal signed 'R. Mutt' as 'Fountain' in 1917?",
+    "options": [
+      "Francis Picabia",
+      "Marcel Duchamp",
+      "Kurt Schwitters",
+      "Jean Arp"
+    ],
+    "correctAnswer": 1,
+    "hint": "He also painted 'Nude Descending a Staircase, No. 2' (1912).",
+    "explanation": "By presenting a mass-produced object as art, Marcel Duchamp challenged traditional aesthetics and laid the groundwork for conceptual art.",
+    "source": "Tate Modern",
+    "language": "en",
+    "countryTag": "FR"
+  },
+  {
+    "id": "CUL096",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Which nearly 70-meter-long medieval embroidered cloth preserved in Normandy depicts the 1066 Norman Conquest of England?",
+    "options": [
+      "The Lady and the Unicorn",
+      "The Apocalypse Tapestry",
+      "The Gobelins Tapestries",
+      "The Bayeux Tapestry"
+    ],
+    "correctAnswer": 3,
+    "hint": "It is inscribed on UNESCO's Memory of the World Register.",
+    "explanation": "Created in the 11th century with wool embroidery on linen, the Bayeux Tapestry is an extraordinary artistic and historical chronicle of 1066.",
+    "source": "UNESCO",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL097",
+    "category": "culture",
+    "subcategory": "arts",
+    "difficulty": "hard",
+    "question": "Which major style of Arabic calligraphy, emerging in the early centuries of Islam and marked by angular geometric forms, takes its name from an Iraqi city?",
+    "options": [
+      "Kufic",
+      "Naskh",
+      "Thuluth",
+      "Ruq'ah"
+    ],
+    "correctAnswer": 0,
+    "hint": "It was widely used in early Qur'an manuscripts and architectural inscriptions.",
+    "explanation": "Named after the Iraqi city of Kufa, Kufic script is the oldest monumental calligraphic form of the Arabic alphabet.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "CUL098",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Which English novelist published 'Frankenstein; or, The Modern Prometheus' in 1818 at age twenty?",
+    "options": [
+      "Jane Austen",
+      "Emily Brontë",
+      "Mary Shelley",
+      "George Eliot"
+    ],
+    "correctAnswer": 2,
+    "hint": "She conceived the story during a stormy summer near Lake Geneva in 1816.",
+    "explanation": "Published anonymously in 1818, Mary Shelley's 'Frankenstein' is widely hailed as a foundational work of modern science fiction.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "GB"
+  },
+  {
+    "id": "CUL099",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Which Argentine writer, who lost his sight later in life, is celebrated for the labyrinthine short-story collections 'Ficciones' and 'The Aleph'?",
+    "options": [
+      "Ernesto Sabato",
+      "Jorge Luis Borges",
+      "Adolfo Bioy Casares",
+      "Roberto Bolaño"
+    ],
+    "correctAnswer": 1,
+    "hint": "He served as director of the National Library of Argentina in Buenos Aires.",
+    "explanation": "Jorge Luis Borges (1899–1986) reshaped 20th-century literature with erudite stories exploring infinite libraries, mirrors, and labyrinths.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "AR"
+  },
+  {
+    "id": "CUL100",
+    "category": "culture",
+    "subcategory": "personalities",
+    "difficulty": "hard",
+    "question": "Which 20th-century American dancer and choreographer created a foundational modern dance technique built on 'contraction and release'?",
+    "options": [
+      "Isadora Duncan",
+      "Pina Bausch",
+      "Katherine Dunham",
+      "Martha Graham"
+    ],
+    "correctAnswer": 3,
+    "hint": "Her career as a dancer and choreographer spanned more than seventy years.",
+    "explanation": "Martha Graham (1894–1991) transformed 20th-century dance with an expressive movement language that influenced generations of choreographers.",
+    "source": "Encyclopaedia Britannica",
+    "language": "en",
+    "countryTag": "US"
+  }
+]

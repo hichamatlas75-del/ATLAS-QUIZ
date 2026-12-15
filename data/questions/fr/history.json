@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "HIS001",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Quel pharaon est célèbre pour son tombeau presque intact découvert en 1922 dans la Vallée des Rois ?",
+    "options": [
+      "Ramsès II",
+      "Toutânkhamon",
+      "Khéops",
+      "Akhenaton"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est monté sur le trône vers l'âge de neuf ans et son masque funéraire en or est mondialement connu.",
+    "explanation": "Découvert par Howard Carter en novembre 1922, le tombeau de Toutânkhamon (XVIIIe dynastie) contenait un trésor funéraire exceptionnellement préservé.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS002",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Quelle cité romaine a été ensevelie par l'éruption du Vésuve en 79 après J.-C. ?",
+    "options": [
+      "Pompéi",
+      "Ostie",
+      "Syracuse",
+      "Ravenne"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ses ruines figées sous les cendres se trouvent près de Naples.",
+    "explanation": "L'éruption catastrophique du Vésuve en 79 apr. J.-C. ensevelit Pompéi et Herculanum sous d'épaisses couches de cendres et de pierres ponces.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS003",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Dans quelle cité de la Grèce antique la démocratie est-elle née au Ve siècle av. J.-C. ?",
+    "options": [
+      "Sparte",
+      "Corinthe",
+      "Athènes",
+      "Thèbes"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son monument le plus célèbre est le Parthénon, sur l'Acropole.",
+    "explanation": "Initiée par les réformes de Clisthène vers 508 av. J.-C. et développée sous Périclès, la démocratie athénienne permettait aux citoyens de participer directement à l'Assemblée.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS004",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Quel monument chinois monumental a été édifié sur plusieurs dynasties pour protéger la frontière nord ?",
+    "options": [
+      "La Cité interdite",
+      "Le Palais d'Été",
+      "Le Temple du Ciel",
+      "La Grande Muraille"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle s'étend sur des milliers de kilomètres à travers le nord de la Chine.",
+    "explanation": "Commencée dès l'époque des Royaumes combattants et unifiée sous Qin Shi Huang (IIIe siècle av. J.-C.), la Grande Muraille a été largement reconstruite sous la dynastie Ming.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS005",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Quelle stèle découverte en 1799 a permis à Champollion de déchiffrer les hiéroglyphes égyptiens ?",
+    "options": [
+      "La pierre de Rosette",
+      "La stèle de Mésha",
+      "Le code d'Hammurabi",
+      "La palette de Narmer"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle porte un même décret gravé en trois écritures : hiéroglyphes, démotique et grec ancien.",
+    "explanation": "Découverte près de Rachid (Rosette) en Égypte en 1799, la pierre de Rosette a fourni à Jean-François Champollion la clé du déchiffrement des hiéroglyphes en 1822.",
+    "source": "British Museum",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS006",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "easy",
+    "question": "Quel général romain célèbre a été assassiné au Sénat aux ides de mars, en 44 av. J.-C. ?",
+    "options": [
+      "Marc Antoine",
+      "Auguste",
+      "Jules César",
+      "Scipion l'Africain"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a conquis la Gaule et franchi le Rubicon.",
+    "explanation": "Jules César a été assassiné le 15 mars 44 av. J.-C. par un groupe de sénateurs conduits notamment par Brutus et Cassius.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS007",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Quelle civilisation précolombienne a construit la cité de Machu Picchu dans les Andes ?",
+    "options": [
+      "Les Mayas",
+      "Les Incas",
+      "Les Aztèques",
+      "Les Olmèques"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son empire s'étendait le long de la cordillère des Andes avec Cuzco pour capitale.",
+    "explanation": "Machu Picchu a été édifiée au XVe siècle par l'Empire inca, sous le règne probable de l'empereur Pachacutec, dans les montagnes du Pérou actuel.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS008",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Entre quels deux fleuves la civilisation mésopotamienne s'est-elle développée ?",
+    "options": [
+      "Le Nil et le Jourdain",
+      "L'Indus et le Gange",
+      "Le Danube et le Rhin",
+      "Le Tigre et l'Euphrate"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le mot « Mésopotamie » signifie littéralement « entre les fleuves » en grec.",
+    "explanation": "La Mésopotamie correspond au bassin fertile situé entre le Tigre et l'Euphrate, dans l'Irak actuel, berceau de Sumer, d'Akkad et de Babylone.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS009",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Quelle était la capitale de l'Empire aztèque, fondée sur une île du lac Texcoco ?",
+    "options": [
+      "Tenochtitlan",
+      "Chichén Itzá",
+      "Tikal",
+      "Cuzco"
+    ],
+    "correctAnswer": 0,
+    "hint": "La ville actuelle de Mexico a été bâtie sur son emplacement.",
+    "explanation": "Fondée vers 1325, Tenochtitlan était l'une des plus grandes villes du monde au début du XVIe siècle avant sa conquête par Hernán Cortés en 1521.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MX"
+  },
+  {
+    "id": "HIS010",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "easy",
+    "question": "Quelle grande cité marchande phénicienne d'Afrique du Nord fut la rivale de Rome lors des guerres puniques ?",
+    "options": [
+      "Alexandrie",
+      "Cyrène",
+      "Carthage",
+      "Leptis Magna"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ses ruines se trouvent près de l'actuelle capitale tunisienne.",
+    "explanation": "Fondée par des colons phéniciens de Tyr au IXe siècle av. J.-C., Carthage domina la Méditerranée occidentale avant sa destruction par Rome en 146 av. J.-C.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS011",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Dans quelle ville marocaine Fatima al-Fihri a-t-elle fondé la mosquée-université Al Quaraouiyine en 859 ?",
+    "options": [
+      "Marrakech",
+      "Fès",
+      "Meknès",
+      "Rabat"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'est l'une des quatre villes impériales du Maroc, célèbre pour sa médina médiévale.",
+    "explanation": "Fondée en 859 à Fès par Fatima al-Fihri, Al Quaraouiyine est reconnue par l'UNESCO comme le plus ancien établissement d'enseignement supérieur en activité continue au monde.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS012",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Quel souverain franc a été couronné empereur d'Occident à Rome le jour de Noël 800 ?",
+    "options": [
+      "Clovis Ier",
+      "Charles Martel",
+      "Hugues Capet",
+      "Charlemagne"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom signifie littéralement « Charles le Grand ».",
+    "explanation": "Charlemagne, roi des Francs et des Lombards, fut couronné empereur par le pape Léon III le 25 décembre 800 à la basilique Saint-Pierre de Rome.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS013",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "En quelle année les Ottomans menés par Mehmed II ont-ils pris Constantinople ?",
+    "options": [
+      "1453",
+      "1389",
+      "1492",
+      "1517"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cette date marque traditionnellement la fin du Moyen Âge pour de nombreux historiens.",
+    "explanation": "Le 29 mai 1453, le sultan ottoman Mehmed II s'empara de Constantinople, mettant fin à l'Empire byzantin.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS014",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Quelle célèbre charte anglaise de 1215 a limité les pouvoirs du roi Jean sans Terre ?",
+    "options": [
+      "Le Bill of Rights",
+      "L'Édit de Nantes",
+      "La Magna Carta",
+      "Le Domesday Book"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son nom latin signifie « Grande Charte ».",
+    "explanation": "Scellée à Runnymede en juin 1215, la Magna Carta a posé un jalon fondamental en soumettant le monarque à la loi.",
+    "source": "British Library",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS015",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "easy",
+    "question": "Quelle jeune femme française a contribué à lever le siège d'Orléans en 1429 durant la guerre de Cent Ans ?",
+    "options": [
+      "Aliénor d'Aquitaine",
+      "Jeanne d'Arc",
+      "Blanche de Castille",
+      "Catherine de Médicis"
+    ],
+    "correctAnswer": 1,
+    "hint": "Elle est surnommée la « Pucelle d'Orléans ».",
+    "explanation": "Jeanne d'Arc galvanisa l'armée française pour libérer Orléans en mai 1429 et permit le sacre de Charles VII à Reims.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS016",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "En quelle année Christophe Colomb a-t-il atteint les Caraïbes lors de son premier voyage transatlantique ?",
+    "options": [
+      "1488",
+      "1498",
+      "1500",
+      "1492"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a navigué sous pavillon des Rois catholiques avec trois navires : la Niña, la Pinta et la Santa María.",
+    "explanation": "Le 12 octobre 1492, l'expédition de Christophe Colomb aborda une île des Bahamas, ouvrant l'ère des contacts durables entre l'Europe et les Amériques.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS017",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Quel navigateur portugais a atteint l'Inde par voie maritime en contournant l'Afrique en 1498 ?",
+    "options": [
+      "Vasco de Gama",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral",
+      "Amerigo Vespucci"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a débarqué près de Calicut (Kozhikode) sur la côte de Malabar.",
+    "explanation": "Vasco de Gama atteignit Calicut en mai 1498, ouvrant la première route maritime directe entre l'Europe et l'Inde via le cap de Bonne-Espérance.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS018",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Quel célèbre voyageur né à Tanger en 1304 a parcouru plus de 100 000 km à travers l'Afrique, l'Asie et l'Europe ?",
+    "options": [
+      "Al-Idrissi",
+      "Ibn Khaldoun",
+      "Ibn Battuta",
+      "Léon l'Africain"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son récit de voyage s'intitule la « Rihla ».",
+    "explanation": "Pendant près de trente ans (1325-1354), le juriste tangérois Ibn Battuta voyagea du Maroc jusqu'en Chine, en Inde et au Mali, dictant ensuite sa célèbre Rihla.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS019",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Quel marchand vénitien du XIIIe siècle a fait connaître l'Empire mongol et la Chine de Kubilai Khan à l'Europe ?",
+    "options": [
+      "Jean Cabot",
+      "Marco Polo",
+      "Giovanni da Verrazzano",
+      "Antonio Pigafetta"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son ouvrage est connu sous le nom de « Livre des merveilles ».",
+    "explanation": "Marco Polo séjourna en Asie de 1271 à 1295, notamment à la cour de Kubilai Khan, et dicta son récit qui inspira des générations d'explorateurs.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS020",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "easy",
+    "question": "Quel explorateur norvégien a mené la première expédition à atteindre le pôle Sud en décembre 1911 ?",
+    "options": [
+      "Robert Falcon Scott",
+      "Ernest Shackleton",
+      "Fridtjof Nansen",
+      "Roald Amundsen"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a devancé l'expédition britannique de Robert Scott de plus d'un mois.",
+    "explanation": "Roald Amundsen et son équipe atteignirent le pôle Sud géographique le 14 décembre 1911 grâce à une préparation minutieuse et à l'usage de chiens de traîneau.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "NO"
+  },
+  {
+    "id": "HIS021",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année la prise de la Bastille a-t-elle marqué le début de la Révolution française ?",
+    "options": [
+      "1789",
+      "1776",
+      "1799",
+      "1815"
+    ],
+    "correctAnswer": 0,
+    "hint": "Cet événement s'est déroulé le 14 juillet.",
+    "explanation": "Le 14 juillet 1789, la prise de la forteresse royale de la Bastille par les Parisiens est devenue le symbole de la Révolution française et de la fin de l'absolutisme.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS022",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année le mur de Berlin est-il tombé ?",
+    "options": [
+      "1985",
+      "1987",
+      "1989",
+      "1991"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cet événement historique a eu lieu dans la nuit du 9 novembre.",
+    "explanation": "Érigé en 1961 pour séparer Berlin-Est et Berlin-Ouest, le mur de Berlin est tombé le 9 novembre 1989, ouvrant la voie à la réunification allemande en 1990.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS023",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année l'astronaute Neil Armstrong a-t-il marché sur la Lune lors de la mission Apollo 11 ?",
+    "options": [
+      "1965",
+      "1969",
+      "1971",
+      "1973"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'était à la toute fin des années 1960, le 20 juillet.",
+    "explanation": "Le 20 juillet 1969 (21 juillet UTC), Neil Armstrong est devenu le premier être humain à poser le pied sur la Lune, suivi de Buzz Aldrin.",
+    "source": "NASA",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS024",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année la Déclaration d'indépendance des États-Unis a-t-elle été adoptée ?",
+    "options": [
+      "1765",
+      "1783",
+      "1787",
+      "1776"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cet événement est célébré chaque année le 4 juillet.",
+    "explanation": "Le 4 juillet 1776, le Second Congrès continental adopta à Philadelphie la Déclaration d'indépendance, rédigée principalement par Thomas Jefferson.",
+    "source": "National Archives (US)",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS025",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année le Maroc a-t-il officiellement retrouvé son indépendance vis-à-vis du protectorat français ?",
+    "options": [
+      "1956",
+      "1952",
+      "1960",
+      "1962"
+    ],
+    "correctAnswer": 0,
+    "hint": "La déclaration commune franco-marocaine a été signée le 2 mars.",
+    "explanation": "Le 2 mars 1956, la France reconnut officiellement l'indépendance du Maroc, suivie par l'Espagne le 7 avril 1956, sous le règne du sultan Mohammed V.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS026",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "easy",
+    "question": "En quelle année l'Organisation des Nations unies (ONU) a-t-elle été fondée ?",
+    "options": [
+      "1919",
+      "1939",
+      "1945",
+      "1950"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a vu le jour juste après la fin de la Seconde Guerre mondiale.",
+    "explanation": "La Charte des Nations unies a été signée à San Francisco en juin 1945 et est entrée en vigueur le 24 octobre 1945.",
+    "source": "United Nations",
+    "language": "fr"
+  },
+  {
+    "id": "HIS027",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Quel leader sud-africain emprisonné pendant 27 ans est devenu le premier président noir de son pays en 1994 ?",
+    "options": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Steve Biko",
+      "Thabo Mbeki"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a reçu le prix Nobel de la paix en 1993 aux côtés de Frederik de Klerk.",
+    "explanation": "Figure majeure de la lutte contre l'apartheid, Nelson Mandela a été libéré en 1990 et élu président de l'Afrique du Sud en 1994.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "ZA"
+  },
+  {
+    "id": "HIS028",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Quelle figure de l'indépendance indienne est célèbre pour sa doctrine de résistance non violente, la satyagraha ?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "B. R. Ambedkar",
+      "Mahatma Gandhi"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a mené la célèbre Marche du sel en 1930.",
+    "explanation": "Mohandas Karamchand Gandhi, surnommé Mahatma (« Grande Âme »), a dirigé le mouvement non violent qui mena l'Inde à l'indépendance en 1947.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS029",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Sur quelle île de l'Atlantique Sud Napoléon Bonaparte a-t-il passé ses dernières années d'exil jusqu'en 1821 ?",
+    "options": [
+      "Sainte-Hélène",
+      "Elbe",
+      "Corse",
+      "Madère"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il y a été envoyé par les Britanniques après sa défaite à Waterloo en 1815.",
+    "explanation": "Après Waterloo (juin 1815), Napoléon fut exilé sur l'île britannique isolée de Sainte-Hélène, où il mourut le 5 mai 1821.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS030",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Qui fut la dernière souveraine active du royaume lagide d'Égypte avant son annexion par Rome en 30 av. J.-C. ?",
+    "options": [
+      "Néfertiti",
+      "Hatchepsout",
+      "Cléopâtre VII",
+      "Bérénice II"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle s'est alliée successivement à Jules César puis à Marc Antoine.",
+    "explanation": "Cléopâtre VII Philopator, issue de la dynastie ptolémaïque, régna sur l'Égypte jusqu'à sa mort en 30 av. J.-C., date à laquelle l'Égypte devint province romaine.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS031",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "easy",
+    "question": "Quel pasteur américain a prononcé le célèbre discours « I Have a Dream » à Washington en août 1963 ?",
+    "options": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "Frederick Douglass",
+      "John Lewis"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a reçu le prix Nobel de la paix en 1964 pour son combat en faveur des droits civiques.",
+    "explanation": "Le 28 août 1963, devant le Lincoln Memorial, Martin Luther King Jr. prononça son discours historique lors de la Marche sur Washington pour l'emploi et la liberté.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS032",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Dans quel pays se trouve l'ancienne cité nabatéenne de Pétra, célèbre pour ses façades taillées dans la roche rose ?",
+    "options": [
+      "Syrie",
+      "Égypte",
+      "Oman",
+      "Jordanie"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son monument le plus photographié est Al-Khazneh (le Trésor).",
+    "explanation": "Capitale du royaume nabatéen dès l'Antiquité, Pétra est située dans le sud de la Jordanie et figure au patrimoine mondial de l'UNESCO depuis 1985.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "JO"
+  },
+  {
+    "id": "HIS033",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Dans quelle ville indienne l'empereur moghol Shah Jahan a-t-il fait construire le Taj Mahal ?",
+    "options": [
+      "Agra",
+      "Jaipur",
+      "New Delhi",
+      "Varanasi"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ce mausolée de marbre blanc borde la rivière Yamuna.",
+    "explanation": "Construit entre 1632 et 1653 à Agra en mémoire de l'impératrice Mumtaz Mahal, le Taj Mahal est un chef-d'œuvre de l'architecture moghole.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS034",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Quel vaste complexe de temples khmers du XIIe siècle figure sur le drapeau national du Cambodge ?",
+    "options": [
+      "Borobudur",
+      "Bagan",
+      "Angkor Vat",
+      "Prambanan"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a été édifié sous le règne du roi Suryavarman II.",
+    "explanation": "Construit au début du XIIe siècle comme temple hindou dédié à Vishnou puis devenu bouddhiste, Angkor Vat est le plus grand monument religieux du monde.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "KH"
+  },
+  {
+    "id": "HIS035",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "easy",
+    "question": "Dans quelle ville espagnole se dresse le célèbre palais nasride de l'Alhambra ?",
+    "options": [
+      "Séville",
+      "Grenade",
+      "Cordoue",
+      "Tolède"
+    ],
+    "correctAnswer": 1,
+    "hint": "Cette cité d'Andalousie fut le dernier bastion musulman de la péninsule Ibérique jusqu'en 1492.",
+    "explanation": "Édifiée principalement aux XIIIe et XIVe siècles par les émirs nasrides, l'Alhambra surplombe Grenade face aux sommets de la Sierra Nevada.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS036",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Quel artisan allemand a mis au point en Europe l'imprimerie à caractères mobiles métalliques vers 1450 ?",
+    "options": [
+      "Galilée",
+      "Léonard de Vinci",
+      "James Watt",
+      "Johannes Gutenberg"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il travaillait à Mayence et a imprimé une célèbre Bible de 42 lignes.",
+    "explanation": "Vers 1450 à Mayence, Johannes Gutenberg combina presse à vis, caractères mobiles en métal et encre grasse, révolutionnant la diffusion du savoir en Europe.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS037",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Quel bactériologiste écossais a découvert la pénicilline en 1928 ?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il a remarqué qu'une moisissure contaminait une boîte de Petri et détruisait les bactéries autour d'elle.",
+    "explanation": "En septembre 1928 à Londres, Alexander Fleming découvrit que la moisissure Penicillium notatum inhibait la croissance des staphylocoques, ouvrant l'ère des antibiotiques.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS038",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Quels deux frères américains ont réalisé le premier vol motorisé contrôlé d'un avion à Kitty Hawk en 1903 ?",
+    "options": [
+      "Les frères Lumière",
+      "Les frères Montgolfier",
+      "Les frères Wright",
+      "Les frères Warner"
+    ],
+    "correctAnswer": 2,
+    "hint": "Leurs prénoms étaient Orville et Wilbur.",
+    "explanation": "Le 17 décembre 1903, en Caroline du Nord, Orville et Wilbur Wright effectuèrent quatre vols motorisés et contrôlés à bord du Wright Flyer.",
+    "source": "Smithsonian National Air and Space Museum",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS039",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Dans quel pays l'invention du papier est-elle traditionnellement attribuée à Cai Lun en 105 apr. J.-C. ?",
+    "options": [
+      "Inde",
+      "Chine",
+      "Japon",
+      "Égypte"
+    ],
+    "correctAnswer": 1,
+    "hint": "C'était sous la dynastie Han orientale.",
+    "explanation": "Bien que des fragments plus anciens existent, le haut fonctionnaire chinois Cai Lun perfectionna et standardisa la fabrication du papier à partir de fibres végétales vers 105 apr. J.-C.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS040",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "easy",
+    "question": "Quel informaticien britannique a inventé le World Wide Web au CERN en 1989 ?",
+    "options": [
+      "Alan Turing",
+      "Vint Cerf",
+      "Linus Torvalds",
+      "Tim Berners-Lee"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a conçu les protocoles HTTP et HTML ainsi que le premier navigateur web.",
+    "explanation": "En mars 1989 au CERN à Genève, Tim Berners-Lee proposa un système hypertexte mondial qui devint le World Wide Web, mis dans le domaine public en 1993.",
+    "source": "CERN",
+    "language": "fr",
+    "countryTag": "CH"
+  },
+  {
+    "id": "HIS041",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Quel roi de Babylone du XVIIIe siècle av. J.-C. est célèbre pour son recueil de lois gravé sur une stèle de basalte ?",
+    "options": [
+      "Hammurabi",
+      "Nabuchodonosor II",
+      "Sargon d'Akkad",
+      "Assurbanipal"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son code est souvent associé à la loi du talion (« œil pour œil, dent pour dent »).",
+    "explanation": "Roi de Babylone (v. 1792–1750 av. J.-C.), Hammurabi fit graver près de 282 articles juridiques sur une stèle de diorite aujourd'hui conservée au Louvre.",
+    "source": "Louvre Museum",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS042",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "En 490 av. J.-C., lors de quelle bataille les Athéniens ont-ils repoussé l'invasion perse de Darius Ier ?",
+    "options": [
+      "Salamine",
+      "Les Thermopyles",
+      "Marathon",
+      "Platées"
+    ],
+    "correctAnswer": 2,
+    "hint": "Cette victoire a inspiré le nom d'une célèbre course à pied olympique.",
+    "explanation": "En 490 av. J.-C., l'infanterie athénienne commandée par Miltiade battit l'armée perse sur la plaine de Marathon, à environ 40 km d'Athènes.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS043",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Quel général carthaginois a franchi les Alpes avec des éléphants en 218 av. J.-C. pour attaquer Rome ?",
+    "options": [
+      "Hamilcar Barca",
+      "Hannibal Barca",
+      "Hasdrubal",
+      "Magon"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a infligé à Rome la cuisante défaite de Cannes en 216 av. J.-C.",
+    "explanation": "Durant la deuxième guerre punique, Hannibal Barca conduisit son armée d'Hispanie jusqu'en Italie à travers les Alpes, remportant notamment la bataille de Cannes.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS044",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Quelle grande bibliothèque de l'Antiquité, fondée sous les Ptolémées, fut le plus célèbre centre intellectuel du monde hellénistique ?",
+    "options": [
+      "La bibliothèque de Pergame",
+      "La bibliothèque de Ninive",
+      "La bibliothèque d'Éphèse",
+      "La bibliothèque d'Alexandrie"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle se trouvait dans la ville fondée par Alexandre le Grand en Égypte.",
+    "explanation": "Créée au IIIe siècle av. J.-C. sous Ptolémée Ier et Ptolémée II, la bibliothèque d'Alexandrie rassemblait des centaines de milliers de rouleaux de papyrus.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS045",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "medium",
+    "question": "Quel souverain a fondé l'Empire perse achéménide au VIe siècle av. J.-C. et pris Babylone en 539 av. J.-C. ?",
+    "options": [
+      "Cyrus le Grand",
+      "Xerxès Ier",
+      "Darius III",
+      "Cambyse II"
+    ],
+    "correctAnswer": 0,
+    "hint": "Un célèbre cylindre d'argile portant son nom est conservé au British Museum.",
+    "explanation": "Cyrus II, dit Cyrus le Grand, unifia les Mèdes et les Perses, conquit la Lydie puis Babylone en 539 av. J.-C., fondant le vaste Empire achéménide.",
+    "source": "British Museum",
+    "language": "fr",
+    "countryTag": "IR"
+  },
+  {
+    "id": "HIS046",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Quel empereur du Mali du XIVe siècle est resté célèbre pour son fastueux pèlerinage à La Mecque en 1324 ?",
+    "options": [
+      "Soundiata Keïta",
+      "Askia Mohammed",
+      "Mansa Moussa",
+      "Sonni Ali Ber"
+    ],
+    "correctAnswer": 2,
+    "hint": "Sa générosité en or au Caire aurait fait chuter le cours du métal précieux pendant des années.",
+    "explanation": "Mansa Moussa (Kankou Moussa) dirigea l'Empire du Mali à son apogée et fit de Tombouctou un grand foyer intellectuel et architectural.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ML"
+  },
+  {
+    "id": "HIS047",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Quelle grande cité archéologique de la vallée de l'Indus est célèbre pour son urbanisme quadrillé et son Grand Bain ?",
+    "options": [
+      "Taxila",
+      "Mohenjo-daro",
+      "Persépolis",
+      "Ur"
+    ],
+    "correctAnswer": 1,
+    "hint": "Son nom signifie « colline des morts » en sindhi.",
+    "explanation": "Située dans l'actuel Pakistan, Mohenjo-daro (v. 2500–1900 av. J.-C.) illustre l'urbanisme avancé de la civilisation harappéenne, dotée d'un réseau d'égouts sophistiqué.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "PK"
+  },
+  {
+    "id": "HIS048",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Quelle institution scientifique et de traduction a fleuri à Bagdad sous le califat abbasside, notamment sous Al-Ma'mun ?",
+    "options": [
+      "La Nizamiyya",
+      "Al-Azhar",
+      "La Madrasa de Cordoue",
+      "La Maison de la Sagesse"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom arabe est « Bayt al-Hikma ».",
+    "explanation": "La Maison de la Sagesse (Bayt al-Hikma) de Bagdad, développée au IXe siècle sous Al-Ma'mun, a joué un rôle décisif dans la traduction et l'essor des mathématiques, de l'astronomie et de la médecine.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IQ"
+  },
+  {
+    "id": "HIS049",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "medium",
+    "question": "Quel empereur byzantin du VIe siècle a fait codifier le droit romain et reconstruire la basilique Sainte-Sophie ?",
+    "options": [
+      "Justinien Ier",
+      "Constantin Ier",
+      "Héraclius",
+      "Basile II"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son épouse était l'influente impératrice Théodora.",
+    "explanation": "Justinien Ier (527–565) fit compiler le Corpus juris civilis et ordonna la construction de l'actuelle Sainte-Sophie à Constantinople, achevée en 537.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS050",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Quelle bataille de 1066 a permis à Guillaume le Conquérant de devenir roi d'Angleterre ?",
+    "options": [
+      "Azincourt",
+      "Crécy",
+      "Hastings",
+      "Bannockburn"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est représentée en détail sur la célèbre tapisserie de Bayeux.",
+    "explanation": "Le 14 octobre 1066, Guillaume, duc de Normandie, vainquit le roi anglo-saxon Harold Godwinson à Hastings, inaugurant la dynastie normande en Angleterre.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS051",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Quel sultan ayyoubide a repris Jérusalem aux Croisés en 1187 après la bataille de Hattin ?",
+    "options": [
+      "Baybars",
+      "Saladin",
+      "Nur ad-Din",
+      "Qalawun"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il était le fondateur de la dynastie ayyoubide et l'adversaire de Richard Cœur de Lion.",
+    "explanation": "Salah ad-Din al-Ayyubi (Saladin) remporta la bataille décisive de Hattin en juillet 1187 et entra dans Jérusalem en octobre de la même année.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS052",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Sous quel nom de naissance était connu Gengis Khan, fondateur de l'Empire mongol au XIIIe siècle ?",
+    "options": [
+      "Ögedei",
+      "Kubilai",
+      "Batu",
+      "Témüjin"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il reçut le titre de « Gengis Khan » (« souverain universel ») lors d'un qurultai en 1206.",
+    "explanation": "Né vers 1162 sous le nom de Témüjin, il unifia les tribus nomades des steppes mongoles avant d'être proclamé Gengis Khan en 1206.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MN"
+  },
+  {
+    "id": "HIS053",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Quelle dynastie berbère fondée au XIe siècle a bâti Marrakech et unifié le Maghreb occidental et al-Andalus ?",
+    "options": [
+      "Les Almoravides",
+      "Les Saadiens",
+      "Les Mérinides",
+      "Les Wattassides"
+    ],
+    "correctAnswer": 0,
+    "hint": "Youssef ben Tachfine en fut le plus célèbre souverain.",
+    "explanation": "Issus du Sahara occidental, les Almoravides fondèrent Marrakech vers 1070 et bâtirent un vaste empire s'étendant du Sénégal à l'Espagne musulmane.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS054",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "medium",
+    "question": "Quelle pandémie dévastatrice, appelée la « Peste noire », a décimé une grande partie de l'Europe entre 1347 et 1352 ?",
+    "options": [
+      "Le choléra",
+      "La variole",
+      "La peste bubonique",
+      "Le typhus"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle est causée par la bactérie Yersinia pestis, transmise par les puces des rongeurs.",
+    "explanation": "La Peste noire, due à Yersinia pestis, tua entre un tiers et la moitié de la population européenne au milieu du XIVe siècle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr"
+  },
+  {
+    "id": "HIS055",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Quel navigateur basque a achevé en 1522 la première circumnavigation du globe à bord de la Victoria, après la mort de Magellan ?",
+    "options": [
+      "Francis Drake",
+      "Juan Sebastián Elcano",
+      "Alonso de Ojeda",
+      "Hernando de Soto"
+    ],
+    "correctAnswer": 1,
+    "hint": "Seul un des cinq navires partis de Séville en 1519 revint en Espagne.",
+    "explanation": "Après la mort de Fernand de Magellan aux Philippines en 1521, Juan Sebastián Elcano prit le commandement de la Victoria et rentra en Espagne en septembre 1522.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS056",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Quel amiral chinois de la dynastie Ming a dirigé sept grandes expéditions maritimes dans l'océan Indien entre 1405 et 1433 ?",
+    "options": [
+      "Sun Tzu",
+      "Ban Chao",
+      "Zhang Qian",
+      "Zheng He"
+    ],
+    "correctAnswer": 3,
+    "hint": "Ses « navires au trésor » ont atteint l'Inde, le golfe Persique et la côte est-africaine.",
+    "explanation": "Mandaté par l'empereur Yongle, l'amiral Zheng He mena sept expéditions diplomatiques et commerciales monumentales jusqu'en Afrique orientale.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS057",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Quel navigateur britannique a cartographié la Nouvelle-Zélande et la côte orientale de l'Australie lors de son voyage de 1768–1771 ?",
+    "options": [
+      "James Cook",
+      "William Bligh",
+      "Henry Hudson",
+      "George Vancouver"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son navire lors de cette première expédition dans le Pacifique s'appelait le HMS Endeavour.",
+    "explanation": "À bord de l'Endeavour, le capitaine James Cook effectua le premier relevé européen complet de la Nouvelle-Zélande et atteignit Botany Bay en Australie en 1770.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS058",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "medium",
+    "question": "Quel traité signé en 1494 a partagé les terres nouvellement découvertes hors d'Europe entre l'Espagne et le Portugal ?",
+    "options": [
+      "Le traité d'Utrecht",
+      "Le traité de Westphalie",
+      "Le traité de Tordesillas",
+      "Le traité de Saragosse"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il traçait un méridien dans l'Atlantique à l'ouest des îles du Cap-Vert.",
+    "explanation": "Signé le 7 juin 1494, le traité de Tordesillas attribua au Portugal les terres à l'est du méridien (dont le Brésil) et à l'Espagne celles à l'ouest.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS059",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Quel cosmonaute soviétique est devenu le premier être humain à voyager dans l'espace le 12 avril 1961 ?",
+    "options": [
+      "Alexeï Leonov",
+      "Youri Gagarine",
+      "Guerman Titov",
+      "Sergueï Korolev"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a effectué une orbite complète autour de la Terre à bord de Vostok 1.",
+    "explanation": "Le 12 avril 1961, Youri Gagarine accomplit un vol orbital de 108 minutes à bord du vaisseau Vostok 1, marquant une étape majeure de la conquête spatiale.",
+    "source": "NASA",
+    "language": "fr",
+    "countryTag": "RU"
+  },
+  {
+    "id": "HIS060",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Quelle période de modernisation rapide du Japon a débuté en 1868 avec la fin du shogunat Tokugawa ?",
+    "options": [
+      "L'ère Edo",
+      "L'ère Heian",
+      "L'ère Shōwa",
+      "La restauration de Meiji"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son nom signifie « gouvernement éclairé ».",
+    "explanation": "La restauration de Meiji (1868–1912) transforma le Japon féodal en un État industriel et constitutionnel moderne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "JP"
+  },
+  {
+    "id": "HIS061",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Quel plan d'aide économique américain lancé en 1948 a contribué à la reconstruction de l'Europe occidentale après 1945 ?",
+    "options": [
+      "Le plan Marshall",
+      "Le plan Dawes",
+      "Le New Deal",
+      "Les accords de Bretton Woods"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il porte le nom du secrétaire d'État américain qui l'a proposé à Harvard en 1947.",
+    "explanation": "Officiellement appelé Programme de rétablissement européen, le plan Marshall (1948–1951) injecta environ 13 milliards de dollars dans l'économie ouest-européenne.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS062",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "En quelle année le canal de Suez, reliant la mer Méditerranée à la mer Rouge, a-t-il été inauguré ?",
+    "options": [
+      "1848",
+      "1859",
+      "1869",
+      "1882"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a été ouvert sous le règne du khédive Ismaïl Pacha après dix ans de travaux.",
+    "explanation": "Inauguré le 17 novembre 1869 sous l'impulsion de Ferdinand de Lesseps, le canal de Suez a radicalement raccourci la route maritime entre l'Europe et l'Asie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS063",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "Quel traité signé le 28 juin 1919 a officiellement mis fin à l'état de guerre entre l'Allemagne et les puissances alliées après la Première Guerre mondiale ?",
+    "options": [
+      "Le traité de Vienne",
+      "Le traité de Versailles",
+      "Le traité de Francfort",
+      "Le traité de Brest-Litovsk"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a été signé dans la galerie des Glaces d'un célèbre château près de Paris.",
+    "explanation": "Signé dans la galerie des Glaces du château de Versailles le 28 juin 1919, le traité de Versailles redessina les frontières européennes et créa la Société des Nations.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS064",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "medium",
+    "question": "En quelle année la crise des missiles de Cuba a-t-elle porté la guerre froide au bord d'un conflit nucléaire ?",
+    "options": [
+      "1956",
+      "1959",
+      "1968",
+      "1962"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle s'est déroulée pendant treize jours en octobre entre John F. Kennedy et Nikita Khrouchtchev.",
+    "explanation": "En octobre 1962, la découverte de rampes de missiles nucléaires soviétiques à Cuba provoqua une confrontation de treize jours résolue par la diplomatie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "CU"
+  },
+  {
+    "id": "HIS065",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Quel historien et penseur maghrébin du XIVe siècle est l'auteur de la « Muqaddima », ouvrage pionnier de la sociologie et de l'historiographie ?",
+    "options": [
+      "Ibn Khaldoun",
+      "Averroès",
+      "Al-Farabi",
+      "Avicenne"
+    ],
+    "correctAnswer": 0,
+    "hint": "Né à Tunis en 1332, il a théorisé le concept d'« asabiyya » (cohésion sociale).",
+    "explanation": "Ibn Khaldoun (1332–1406) rédigea en 1377 la Muqaddima (Prolégomènes), considérée comme l'un des textes fondateurs de la sociologie, de l'économie et de la philosophie de l'histoire.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "TN"
+  },
+  {
+    "id": "HIS066",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Quelle scientifique d'origine polonaise a été la première personne à recevoir deux prix Nobel dans deux disciplines scientifiques différentes ?",
+    "options": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Marie Curie",
+      "Dorothy Hodgkin"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle a découvert le polonium et le radium aux côtés de son mari Pierre.",
+    "explanation": "Marie Skłodowska-Curie reçut le prix Nobel de physique en 1903 (avec Pierre Curie et Henri Becquerel) puis le prix Nobel de chimie en 1911.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS067",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Quel chef militaire surnommé « El Libertador » a conduit plusieurs pays d'Amérique du Sud à l'indépendance au début du XIXe siècle ?",
+    "options": [
+      "José de San Martín",
+      "Simón Bolívar",
+      "Bernardo O'Higgins",
+      "Miguel Hidalgo"
+    ],
+    "correctAnswer": 1,
+    "hint": "Un pays d'Amérique du Sud porte son nom.",
+    "explanation": "Simón Bolívar (1783–1830) joua un rôle décisif dans l'indépendance du Venezuela, de la Colombie, de l'Équateur, du Pérou et de la Bolivie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "VE"
+  },
+  {
+    "id": "HIS068",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "medium",
+    "question": "Qui a fondé la République de Turquie en 1923 et en est devenu le premier président ?",
+    "options": [
+      "İsmet İnönü",
+      "Enver Pacha",
+      "Soliman le Magnifique",
+      "Mustafa Kemal Atatürk"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son surnom signifie « Père des Turcs ».",
+    "explanation": "Mustafa Kemal Atatürk proclama la République de Turquie le 29 octobre 1923 et mena de profondes réformes politiques, juridiques et éducatives.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS069",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Quel site archéologique romain majeur du Maroc, inscrit au patrimoine mondial de l'UNESCO, se situe près de Meknès ?",
+    "options": [
+      "Volubilis",
+      "Lixus",
+      "Chellah",
+      "Banasa"
+    ],
+    "correctAnswer": 0,
+    "hint": "Il est célèbre pour ses mosaïques bien conservées et son arc de triomphe de Caracalla.",
+    "explanation": "Capitale de la Maurétanie tingitane, Volubilis conserve d'exceptionnels vestiges romains et mosaïques inscrits par l'UNESCO en 1997.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "MA"
+  },
+  {
+    "id": "HIS070",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Quelle ville d'Éthiopie est célèbre pour ses onze églises médiévales monolithiques creusées directement dans la roche volcanique ?",
+    "options": [
+      "Axoum",
+      "Gondar",
+      "Lalibela",
+      "Harar"
+    ],
+    "correctAnswer": 2,
+    "hint": "L'église Saint-Georges (Bete Giyorgis) y présente un plan en croix taillé dans le tuf.",
+    "explanation": "Creusées aux XIIe et XIIIe siècles sous le roi Gebre Mesqel Lalibela, les églises rupestres de Lalibela comptent parmi les premiers sites inscrits par l'UNESCO en 1978.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ET"
+  },
+  {
+    "id": "HIS071",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Sur quelle île indonésienne se trouve Borobudur, le plus grand monument bouddhiste du monde ?",
+    "options": [
+      "Bali",
+      "Java",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il est situé près de la ville de Yogyakarta.",
+    "explanation": "Construit aux VIIIe et IXe siècles sous la dynastie Sailendra, Borobudur se dresse au centre de l'île de Java et comprend neuf plateformes superposées.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ID"
+  },
+  {
+    "id": "HIS072",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "medium",
+    "question": "Près de quelle ville chinoise l'Armée de terre cuite de l'empereur Qin Shi Huang a-t-elle été découverte en 1974 ?",
+    "options": [
+      "Pékin",
+      "Nankin",
+      "Chengdu",
+      "Xi'an"
+    ],
+    "correctAnswer": 3,
+    "hint": "Cette cité fut le point de départ oriental de la Route de la soie.",
+    "explanation": "Découverte par des agriculteurs en 1974 près de Xi'an (province du Shaanxi), l'Armée de terre cuite compte des milliers de soldats grandeur nature gardant le mausolée de Qin Shi Huang.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "CN"
+  },
+  {
+    "id": "HIS073",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Quel ingénieur écossais a décisivement perfectionné la machine à vapeur avec un condenseur séparé en 1769 ?",
+    "options": [
+      "James Watt",
+      "George Stephenson",
+      "Richard Arkwright",
+      "Michael Faraday"
+    ],
+    "correctAnswer": 0,
+    "hint": "L'unité de mesure de la puissance dans le Système international porte son nom.",
+    "explanation": "En brevetant le condenseur séparé en 1769, James Watt réduisit considérablement la consommation de charbon et accéléra la révolution industrielle.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS074",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Contre quelle maladie mortelle Louis Pasteur a-t-il administré avec succès son premier vaccin humain en juillet 1885 ?",
+    "options": [
+      "La tuberculose",
+      "La variole",
+      "La rage",
+      "La diphtérie"
+    ],
+    "correctAnswer": 2,
+    "hint": "Le jeune patient, Joseph Meister, avait été mordu par un chien infecté.",
+    "explanation": "En juillet 1885, Louis Pasteur administra son vaccin antirabique atténué au jeune Joseph Meister, démontrant l'efficacité de la vaccination contre la rage.",
+    "source": "Institut Pasteur",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS075",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "medium",
+    "question": "Quel physicien italien a inventé la première pile électrique en 1800 ?",
+    "options": [
+      "Luigi Galvani",
+      "Alessandro Volta",
+      "Guglielmo Marconi",
+      "Evangelista Torricelli"
+    ],
+    "correctAnswer": 1,
+    "hint": "L'unité de tension électrique, le volt, lui rend hommage.",
+    "explanation": "En 1800, Alessandro Volta construisit la pile voltaïque en empilant des disques de zinc et de cuivre séparés par du carton imbibé de saumure, produisant le premier courant électrique continu.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS076",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Quel traité signé vers 1259 av. J.-C. entre Ramsès II et le roi hittite Hattusili III est considéré comme le plus ancien traité de paix conservé ?",
+    "options": [
+      "Le traité de Callias",
+      "La paix de Nicias",
+      "Le traité de Dardanos",
+      "Le traité de Qadesh"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il a mis fin à des décennies de rivalité après une célèbre bataille en Syrie actuelle.",
+    "explanation": "Conclu vers 1259 av. J.-C., le traité égypto-hittite (souvent appelé traité de Qadesh) fut gravé en hiéroglyphes à Karnak et en cunéiforme akkadien à Hattusa.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "EG"
+  },
+  {
+    "id": "HIS077",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "En 331 av. J.-C., lors de quelle bataille décisive Alexandre le Grand a-t-il définitivement vaincu Darius III de Perse ?",
+    "options": [
+      "Gaugamèles",
+      "Le Granique",
+      "Issos",
+      "L'Hydaspe"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle s'est déroulée près d'Arbèles (Erbil), dans le nord de l'Irak actuel.",
+    "explanation": "La victoire d'Alexandre le Grand à Gaugamèles le 1er octobre 331 av. J.-C. scella l'effondrement de l'Empire perse achéménide.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS078",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Quel empereur de la dynastie Maurya, au IIIe siècle av. J.-C., s'est converti au bouddhisme après la sanglante guerre du Kalinga ?",
+    "options": [
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Ashoka",
+      "Kanishka"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il a fait graver des édits de tolérance sur des piliers et des rochers à travers l'Inde.",
+    "explanation": "Ébranlé par les pertes de la guerre du Kalinga (v. 261 av. J.-C.), Ashoka promut la non-violence (ahimsa) et la diffusion du bouddhisme en Asie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IN"
+  },
+  {
+    "id": "HIS079",
+    "category": "history",
+    "subcategory": "antiquity",
+    "difficulty": "hard",
+    "question": "Quel mécanisme antique en bronze du IIe siècle av. J.-C., repêché près d'une île grecque en 1901, servait à calculer les positions astronomiques ?",
+    "options": [
+      "L'astrolabe d'Hipparque",
+      "La machine d'Anticythère",
+      "Le disque de Phaistos",
+      "Le disque de Nebra"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il comporte plus de trente roues dentées et est souvent qualifié de premier calculateur analogique.",
+    "explanation": "Découverte dans une épave romaine près de l'île d'Anticythère en 1901, cette horloge astronomique à engrenages prédisait les éclipses et le calendrier des Jeux olympiques.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GR"
+  },
+  {
+    "id": "HIS080",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "Quelle cité médiévale de pierre sèche en Afrique australe, bâtie entre les XIe et XVe siècles, a donné son nom à un État moderne ?",
+    "options": [
+      "Kilwa Kisiwani",
+      "Mapungubwe",
+      "Khami",
+      "Grand Zimbabwe"
+    ],
+    "correctAnswer": 3,
+    "hint": "Son enceinte conique et ses murs de granit ont été montés sans mortier.",
+    "explanation": "Capitale d'un puissant royaume shona commerçant l'or avec la côte swahilie, le Grand Zimbabwe a inspiré le nom et l'emblème national du Zimbabwe.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ZW"
+  },
+  {
+    "id": "HIS081",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "Quel système de nœuds sur cordelettes servait aux Incas à enregistrer des comptes et des données administratives ?",
+    "options": [
+      "Le quipu",
+      "L'abaque",
+      "Le codex",
+      "La stèle"
+    ],
+    "correctAnswer": 0,
+    "hint": "Son nom vient du quechua et signifie littéralement « nœud ».",
+    "explanation": "En l'absence d'écriture alphabétique, l'administration inca utilisait le quipu — des cordes colorées et nouées — pour tenir les recensements, tributs et stocks.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS082",
+    "category": "history",
+    "subcategory": "civilizations",
+    "difficulty": "hard",
+    "question": "Quel site néolithique du sud-est de la Turquie, daté du Xe millénaire av. J.-C., abrite les plus anciens mégalithes monumentaux connus ?",
+    "options": [
+      "Çatalhöyük",
+      "Troie",
+      "Göbekli Tepe",
+      "Hattusa"
+    ],
+    "correctAnswer": 2,
+    "hint": "Ses enceintes circulaires sont ornées de piliers en T sculptés d'animaux.",
+    "explanation": "Daté d'environ 9600–8200 av. J.-C., Göbekli Tepe précède Stonehenge de plus de six millénaires et a profondément renouvelé notre vision du Néolithique.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "TR"
+  },
+  {
+    "id": "HIS083",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Quel traité de 843 a partagé l'Empire carolingien entre les trois petits-fils de Charlemagne ?",
+    "options": [
+      "Le traité de Meerssen",
+      "Le traité de Verdun",
+      "Le concordat de Worms",
+      "La Bulle d'or"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il a divisé l'empire entre Lothaire Ier, Louis le Germanique et Charles le Chauve.",
+    "explanation": "Signé en août 843, le traité de Verdun donna naissance à la Francie occidentale, à la Francie médiane et à la Francie orientale, esquissant la carte de l'Europe occidentale.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS084",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Quelle bataille décisive de 1212 a brisé l'hégémonie almohade dans la péninsule Ibérique ?",
+    "options": [
+      "Zallaqa",
+      "Alarcos",
+      "Guadalete",
+      "Las Navas de Tolosa"
+    ],
+    "correctAnswer": 3,
+    "hint": "Elle opposa une coalition de rois chrétiens ibériques au calife Muhammad an-Nasir.",
+    "explanation": "Le 16 juillet 1212, la victoire de la coalition chrétienne à Las Navas de Tolosa ouvrit la voie à l'avancée rapide de la Reconquista en Andalousie.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ES"
+  },
+  {
+    "id": "HIS085",
+    "category": "history",
+    "subcategory": "middle_ages",
+    "difficulty": "hard",
+    "question": "Quelle ligue commerciale médiévale de villes marchandes d'Europe du Nord a dominé le commerce en mer Baltique et en mer du Nord ?",
+    "options": [
+      "La Ligue hanséatique",
+      "La Ligue lombarde",
+      "La Ligue de Souabe",
+      "La Ligue de Délos"
+    ],
+    "correctAnswer": 0,
+    "hint": "Lübeck en fut la principale cité directrice.",
+    "explanation": "Apparue au XIIIe siècle autour de Lübeck et Hambourg, la Ligue hanséatique regroupa des dizaines de villes marchandes dotées de comptoirs de Londres à Novgorod.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "IT"
+  },
+  {
+    "id": "HIS086",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Quel navigateur portugais a doublé pour la première fois la pointe sud de l'Afrique (le cap de Bonne-Espérance) en 1488 ?",
+    "options": [
+      "Diogo Cão",
+      "Gil Eanes",
+      "Bartolomeu Dias",
+      "Afonso de Albuquerque"
+    ],
+    "correctAnswer": 2,
+    "hint": "Il l'avait d'abord baptisé « cap des Tempêtes ».",
+    "explanation": "En 1488, Bartolomeu Dias contourna l'extrémité méridionale de l'Afrique, prouvant que l'océan Atlantique communiquait avec l'océan Indien.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "PT"
+  },
+  {
+    "id": "HIS087",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Quel cartographe allemand a utilisé pour la première fois le nom « America » sur sa célèbre planisphère de 1507 ?",
+    "options": [
+      "Gerardus Mercator",
+      "Martin Waldseemüller",
+      "Abraham Ortelius",
+      "Piri Reis"
+    ],
+    "correctAnswer": 1,
+    "hint": "Il choisit ce nom en hommage au navigateur florentin Amerigo Vespucci.",
+    "explanation": "En 1507, Martin Waldseemüller publia à Saint-Dié-des-Vosges la carte Universalis Cosmographia, nommant le nouveau continent « America » d'après Amerigo Vespucci.",
+    "source": "Library of Congress",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS088",
+    "category": "history",
+    "subcategory": "discoveries",
+    "difficulty": "hard",
+    "question": "Quel explorateur écossais du XIXe siècle a cartographié une grande partie de l'Afrique australe et donné son nom européen aux chutes Victoria en 1855 ?",
+    "options": [
+      "Richard Francis Burton",
+      "John Hanning Speke",
+      "Mungo Park",
+      "David Livingstone"
+    ],
+    "correctAnswer": 3,
+    "hint": "En 1871, le journaliste Henry Morton Stanley le retrouva à Ujiji, sur le lac Tanganyika.",
+    "explanation": "Médecin et missionnaire écossais, David Livingstone explora le bassin du Zambèze et découvrit pour les Européens les chutes Mosi-oa-Tunya (chutes Victoria) en 1855.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS089",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Quelle conférence internationale tenue en 1884–1885 a fixé les règles européennes du partage colonial de l'Afrique ?",
+    "options": [
+      "La conférence de Berlin",
+      "Le congrès de Vienne",
+      "La conférence d'Algésiras",
+      "La conférence de Bandung"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle fut convoquée par le chancelier allemand Otto von Bismarck.",
+    "explanation": "Réunie de novembre 1884 à février 1885 sans aucun représentant africain, la conférence de Berlin encadra l'occupation coloniale européenne du continent africain.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "DE"
+  },
+  {
+    "id": "HIS090",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Quelle conférence afro-asiatique de 1955 a posé les bases du mouvement des non-alignés ?",
+    "options": [
+      "La conférence de Yalta",
+      "La conférence de Potsdam",
+      "La conférence de Bandung",
+      "La conférence de San Francisco"
+    ],
+    "correctAnswer": 2,
+    "hint": "Elle s'est tenue en Indonésie et a réuni 29 pays d'Asie et d'Afrique.",
+    "explanation": "Réunie en avril 1955 à Bandung (Indonésie) avec notamment Nehru, Nasser, Zhou Enlai et Soekarno, elle promut la décolonisation et la coexistence pacifique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "ID"
+  },
+  {
+    "id": "HIS091",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "Quel ensemble de traités signés en 1648 a mis fin à la guerre de Trente Ans et consacré le principe de souveraineté étatique ?",
+    "options": [
+      "La paix d'Augsbourg",
+      "La paix de Westphalie",
+      "Le traité des Pyrénées",
+      "La paix de Nimègue"
+    ],
+    "correctAnswer": 1,
+    "hint": "Les traités ont été signés dans les villes allemandes de Münster et d'Osnabrück.",
+    "explanation": "La paix de Westphalie (octobre 1648) mit fin à la guerre de Trente Ans et à la guerre de Quatre-Vingts Ans, posant les bases du système moderne d'États souverains.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "NL"
+  },
+  {
+    "id": "HIS092",
+    "category": "history",
+    "subcategory": "modern_history",
+    "difficulty": "hard",
+    "question": "En quelle année la France a-t-elle définitivement aboli l'esclavage dans ses colonies sous l'impulsion de Victor Schœlcher ?",
+    "options": [
+      "1794",
+      "1815",
+      "1833",
+      "1848"
+    ],
+    "correctAnswer": 3,
+    "hint": "Le décret a été signé le 27 avril par le gouvernement provisoire de la Deuxième République.",
+    "explanation": "Après une première abolition en 1794 rétablie en 1802 par Napoléon, le décret du 27 avril 1848 aboli définitivement l'esclavage dans les colonies françaises.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "FR"
+  },
+  {
+    "id": "HIS093",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Quelle mathématicienne britannique du XIXe siècle a rédigé le premier algorithme publié destiné à la machine analytique de Charles Babbage ?",
+    "options": [
+      "Ada Lovelace",
+      "Sophie Germain",
+      "Emmy Noether",
+      "Mary Somerville"
+    ],
+    "correctAnswer": 0,
+    "hint": "Elle était la fille du poète britannique Lord Byron.",
+    "explanation": "Dans ses notes de 1843 sur la machine analytique de Babbage, Ada Lovelace décrivit un algorithme de calcul des nombres de Bernoulli et entrevit le potentiel généraliste de l'informatique.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS094",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Quel mathématicien persan du IXe siècle, actif à Bagdad, est à l'origine du mot « algèbre » et du terme « algorithme » ?",
+    "options": [
+      "Omar Khayyam",
+      "Al-Biruni",
+      "Al-Khwarizmi",
+      "Ibn al-Haytham"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son traité fondateur s'intitule « Kitab al-Jabr wal-Muqabala ».",
+    "explanation": "Muhammad ibn Musa al-Khwarizmi (v. 780–850) a systématisé la résolution des équations dans son traité d'algèbre et popularisé le système décimal indo-arabe.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "UZ"
+  },
+  {
+    "id": "HIS095",
+    "category": "history",
+    "subcategory": "figures",
+    "difficulty": "hard",
+    "question": "Quel chef révolutionnaire a conduit la révolte des esclaves de Saint-Domingue qui mena à l'indépendance d'Haïti en 1804 ?",
+    "options": [
+      "Henri Christophe",
+      "Toussaint Louverture",
+      "Alexandre Pétion",
+      "Vicente Guerrero"
+    ],
+    "correctAnswer": 1,
+    "hint": "Capturé par les troupes de Napoléon en 1802, il mourut en détention au fort de Joux en France.",
+    "explanation": "Toussaint Louverture transforma l'insurrection de 1791 en une armée disciplinée, ouvrant la voie à la naissance d'Haïti, première république noire indépendante.",
+    "source": "Encyclopaedia Britannica",
+    "language": "fr",
+    "countryTag": "HT"
+  },
+  {
+    "id": "HIS096",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "Quel édifice emblématique du Mali est le plus grand bâtiment en terre crue (banco) du monde ?",
+    "options": [
+      "La mosquée de Sankoré",
+      "La mosquée de Larabanga",
+      "Le palais de Sikasso",
+      "La Grande Mosquée de Djenné"
+    ],
+    "correctAnswer": 3,
+    "hint": "Chaque année, les habitants se rassemblent lors de la fête du crépissage pour renouveler son enduit d'argile.",
+    "explanation": "Reconstruite en 1907 dans le style soudano-sahélien sur le site d'une mosquée du XIIIe siècle, la Grande Mosquée de Djenné est classée au patrimoine mondial de l'UNESCO.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "ML"
+  },
+  {
+    "id": "HIS097",
+    "category": "history",
+    "subcategory": "heritage",
+    "difficulty": "hard",
+    "question": "Quelle civilisation andine pré-inca a tracé d'immenses géoglyphes animaliers et géométriques dans le désert du sud du Pérou ?",
+    "options": [
+      "Les Nazcas",
+      "Les Moches",
+      "Les Chimús",
+      "Les Chavíns"
+    ],
+    "correctAnswer": 0,
+    "hint": "Ces lignes gigantesques, comme le colibri ou l'araignée, sont visibles du ciel.",
+    "explanation": "Entre 500 av. J.-C. et 500 apr. J.-C., la culture Nazca a dégagé les galets sombres du désert pour révéler le sol clair et former des centaines de géoglyphes.",
+    "source": "UNESCO",
+    "language": "fr",
+    "countryTag": "PE"
+  },
+  {
+    "id": "HIS098",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Quel horloger anglais du XVIIIe siècle a résolu le problème du calcul de la longitude en mer grâce au chronomètre de marine ?",
+    "options": [
+      "Christiaan Huygens",
+      "Robert Hooke",
+      "John Harrison",
+      "Edmond Halley"
+    ],
+    "correctAnswer": 2,
+    "hint": "Son célèbre modèle H4, achevé en 1759, ressemblait à une grosse montre de poche.",
+    "explanation": "Après des décennies d'efforts, l'autodidacte John Harrison mit au point le chronomètre H4, permettant aux marins de déterminer avec précision leur longitude en haute mer.",
+    "source": "Royal Museums Greenwich",
+    "language": "fr",
+    "countryTag": "GB"
+  },
+  {
+    "id": "HIS099",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Dans quel laboratoire américain le premier transistor a-t-il été inventé en décembre 1947 par Bardeen, Brattain et Shockley ?",
+    "options": [
+      "Le MIT Radiation Laboratory",
+      "Les laboratoires Bell",
+      "Le Xerox PARC",
+      "Le laboratoire de Los Alamos"
+    ],
+    "correctAnswer": 1,
+    "hint": "Ce centre de recherche appartenait au géant des télécommunications AT&T, dans le New Jersey.",
+    "explanation": "Inventé en décembre 1947 aux laboratoires Bell à Murray Hill, le transistor a révolutionné l'électronique moderne et valu à ses inventeurs le prix Nobel de physique en 1956.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "US"
+  },
+  {
+    "id": "HIS100",
+    "category": "history",
+    "subcategory": "inventions",
+    "difficulty": "hard",
+    "question": "Quel physicien allemand a découvert les rayons X en novembre 1895 et reçu le tout premier prix Nobel de physique en 1901 ?",
+    "options": [
+      "Max Planck",
+      "Heinrich Hertz",
+      "Otto Hahn",
+      "Wilhelm Röntgen"
+    ],
+    "correctAnswer": 3,
+    "hint": "Il réalisa la célèbre première radiographie de la main de son épouse Bertha.",
+    "explanation": "En novembre 1895 à Wurtzbourg, Wilhelm Conrad Röntgen observa un rayonnement inconnu capable de traverser les tissus mous, ouvrant l'ère de l'imagerie médicale.",
+    "source": "Nobel Prize",
+    "language": "fr",
+    "countryTag": "DE"
+  }
+]
