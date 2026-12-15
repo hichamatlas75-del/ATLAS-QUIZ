@@ -33,7 +33,7 @@ jobs:
       - name: Generate and validate weekly trilingual question pack
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: |
           COUNT="${{ github.event.inputs.count || '10' }}"
           CATEGORY="${{ github.event.inputs.category || 'mixed' }}"

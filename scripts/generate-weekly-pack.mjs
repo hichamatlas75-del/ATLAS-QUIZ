@@ -24,7 +24,7 @@ const PACKS_DIR = path.join(ROOT, 'data', 'questions', 'packs');
 const MANIFEST_PATH = path.join(PACKS_DIR, 'manifest.json');
 
 function parseArgs(argv) {
-  const args = { count: 10, category: 'mixed', model: process.env.GEMINI_MODEL || 'gemini-2.5-flash' };
+  const args = { count: 10, category: 'mixed', model: process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite' };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--count' && argv[i + 1]) args.count = Math.max(1, Math.min(30, Number(argv[++i]) || 10));
     else if (argv[i] === '--category' && argv[i + 1]) args.category = String(argv[++i]);
