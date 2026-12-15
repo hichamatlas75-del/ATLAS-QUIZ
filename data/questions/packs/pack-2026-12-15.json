@@ -1,0 +1,551 @@
+{
+  "fr": [
+    {
+      "id": "PK20261215_01",
+      "category": "morocco",
+      "subcategory": "dynasties",
+      "difficulty": "medium",
+      "question": "Quelle dynastie berbère originaire de l'Anti-Atlas a fondé Marrakech en 1062 et a ensuite conquis Al-Andalus ?",
+      "options": [
+        "Les Almohades",
+        "Les Almoravides",
+        "Les Mérinides",
+        "Les Saadiens"
+      ],
+      "correctAnswer": 1,
+      "hint": "Ils tirent leur nom d'un terme signifiant « ceux du ribat ».",
+      "explanation": "Fondée par Abu Bakr ibn Umar, la dynastie des Almoravides (Al-Murabitun) a unifié le Maroc et une grande partie de la péninsule Ibérique depuis leur capitale, Marrakech.",
+      "source": "Histoire générale du Maroc",
+      "language": "fr",
+      "countryTag": "MA"
+    },
+    {
+      "id": "PK20261215_02",
+      "category": "science",
+      "subcategory": "astronomy",
+      "difficulty": "easy",
+      "question": "Quelle est la planète la plus proche du Soleil dans notre système solaire ?",
+      "options": [
+        "Vénus",
+        "Mars",
+        "Mercure",
+        "La Terre"
+      ],
+      "correctAnswer": 2,
+      "hint": "C'est la plus petite planète tellurique, nommée d'après le messager des dieux aux pieds ailés.",
+      "explanation": "Mercure est la première planète du système solaire en partant du Soleil, orbitant à une distance moyenne d'environ 58 millions de kilomètres.",
+      "source": "Union Astronomique Internationale",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_03",
+      "category": "geography",
+      "subcategory": "rivers",
+      "difficulty": "hard",
+      "question": "Quel fleuve africain, le plus long du continent, traverse onze pays avant de se jeter dans la mer Méditerranée ?",
+      "options": [
+        "Le Congo",
+        "Le Nil",
+        "Le Niger",
+        "Le Zambèze"
+      ],
+      "correctAnswer": 1,
+      "hint": "Il a été le berceau de l'une des plus grandes civilisations de l'Antiquité.",
+      "explanation": "Le Nil mesure environ 6 650 kilomètres et s'écoule vers le nord à travers l'Afrique de l'Est et du Nord, traversant notamment l'Égypte et le Soudan.",
+      "source": "Encyclopædia Britannica",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_04",
+      "category": "history",
+      "subcategory": "inventions",
+      "difficulty": "medium",
+      "question": "À qui attribue-t-on généralement l'invention de la presse à imprimer à caractères mobiles en Europe vers 1440 ?",
+      "options": [
+        "Johannes Gutenberg",
+        "William Caxton",
+        "Nicolas Jenson",
+        "Alde Manuce"
+      ],
+      "correctAnswer": 0,
+      "hint": "Il était originaire de Mayence, en Allemagne.",
+      "explanation": "Johannes Gutenberg a révolutionné la communication en Europe en combinant l'utilisation d'un alliage de plomb, d'étain et d'antimoine avec une presse à bras adaptée.",
+      "source": "Histoire de l'imprimerie",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_05",
+      "category": "sports",
+      "subcategory": "olympics",
+      "difficulty": "easy",
+      "question": "Combien d'anneaux entrecroisés composent le drapeau olympique officiel ?",
+      "options": [
+        "Quatre",
+        "Cinq",
+        "Six",
+        "Sept"
+      ],
+      "correctAnswer": 1,
+      "hint": "Chacun représente l'un des cinq continents habités.",
+      "explanation": "Créé par Pierre de Coubertin en 1913, le drapeau comporte cinq anneaux (bleu, jaune, noir, vert, rouge) sur fond blanc.",
+      "source": "Comité International Olympique",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_06",
+      "category": "nature",
+      "subcategory": "animals",
+      "difficulty": "medium",
+      "question": "Quel animal terrestre détient le record de la course de vitesse, pouvant atteindre 100 à 120 km/h sur de courtes distances ?",
+      "options": [
+        "Le lion",
+        "Le guépard",
+        "L'antilope cervicapre",
+        "Le zèbre"
+      ],
+      "correctAnswer": 1,
+      "hint": "Il est reconnaissable à ses taches noires distinctives et ses « larmes » faciales.",
+      "explanation": "Le guépard (Acinonyx jubatus) est taillé pour la vitesse grâce à sa colonne vertébrale très flexible et ses griffes semi-rétractiles.",
+      "source": "National Geographic",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_07",
+      "category": "culture",
+      "subcategory": "literature",
+      "difficulty": "hard",
+      "question": "Quel auteur français du XIXe siècle a écrit le roman fleuve « À la recherche du temps perdu » ?",
+      "options": [
+        "Victor Hugo",
+        "Émile Zola",
+        "Marcel Proust",
+        "Gustave Flaubert"
+      ],
+      "correctAnswer": 2,
+      "hint": "L'épisode de la petite madeleine trempée dans le thé y joue un rôle central.",
+      "explanation": "Publié en sept volumes entre 1913 et 1927, ce monument de la littérature explore les thèmes de la mémoire involontaire et du temps.",
+      "source": "Histoire de la littérature française",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_08",
+      "category": "technology",
+      "subcategory": "computing",
+      "difficulty": "easy",
+      "question": "Quel composant informatique est souvent qualifié de « cerveau » de l'ordinateur ?",
+      "options": [
+        "Le disque dur (SSD)",
+        "La mémoire vive (RAM)",
+        "Le processeur (CPU)",
+        "La carte mère"
+      ],
+      "correctAnswer": 2,
+      "hint": "Son sigle en anglais signifie Central Processing Unit.",
+      "explanation": "Le processeur exécute les instructions des programmes informatiques et effectue les calculs nécessaires au fonctionnement du système.",
+      "source": "Architecture des ordinateurs",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_09",
+      "category": "logic",
+      "subcategory": "reasoning",
+      "difficulty": "medium",
+      "question": "Si un train électrique roule vers le nord à 100 km/h et que le vent souffle fort d'est en ouest, dans quelle direction va la fumée ?",
+      "options": [
+        "Vers l'ouest",
+        "Vers le nord",
+        "Vers le sud",
+        "Il n'y a pas de fumée"
+      ],
+      "correctAnswer": 3,
+      "hint": "Lisez attentivement l'énoncé du problème.",
+      "explanation": "Un train électrique ne produit pas de fumée, car il fonctionne à l'électricité et non par combustion de charbon ou de diesel.",
+      "source": "Énigmes logiques classiques",
+      "language": "fr"
+    },
+    {
+      "id": "PK20261215_10",
+      "category": "gastronomy",
+      "subcategory": "world_cuisine",
+      "difficulty": "hard",
+      "question": "Quel pays est le berceau historique de la fermentation du saké, boisson traditionnelle à base de riz ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "La Corée du Sud",
+        "Le Viêt Nam"
+      ],
+      "correctAnswer": 1,
+      "hint": "Bien que l'origine du riz vienne du continent, cette boisson nationale y a été perfectionnée depuis plus de mille ans.",
+      "explanation": "Le saké (nihonshu) est brassé au Japon selon un procédé complexe impliquant l'action conjuguée d'un champignon (le koji) et de levures.",
+      "source": "Encyclopédie de la gastronomie japonaise",
+      "language": "fr"
+    }
+  ],
+  "en": [
+    {
+      "id": "PK20261215_01",
+      "category": "morocco",
+      "subcategory": "dynasties",
+      "difficulty": "medium",
+      "question": "Which Berber dynasty originating from the Anti-Atlas founded Marrakesh in 1062 and later conquered Al-Andalus?",
+      "options": [
+        "The Almohads",
+        "The Almoravids",
+        "The Marinids",
+        "The Saadians"
+      ],
+      "correctAnswer": 1,
+      "hint": "They derive their name from a term meaning 'men of the ribat'.",
+      "explanation": "Founded by Abu Bakr ibn Umar, the Almoravid dynasty (Al-Murabitun) unified Morocco and large parts of the Iberian Peninsula from their capital, Marrakesh.",
+      "source": "General History of Morocco",
+      "language": "en",
+      "countryTag": "MA"
+    },
+    {
+      "id": "PK20261215_02",
+      "category": "science",
+      "subcategory": "astronomy",
+      "difficulty": "easy",
+      "question": "Which planet is closest to the Sun in our solar system?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Earth"
+      ],
+      "correctAnswer": 2,
+      "hint": "It is the smallest terrestrial planet, named after the winged messenger of the gods.",
+      "explanation": "Mercury is the first planet from the Sun, orbiting at an average distance of about 58 million kilometers.",
+      "source": "International Astronomical Union",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_03",
+      "category": "geography",
+      "subcategory": "rivers",
+      "difficulty": "hard",
+      "question": "Which African river, the longest on the continent, flows through eleven countries before emptying into the Mediterranean Sea?",
+      "options": [
+        "The Congo River",
+        "The Nile River",
+        "The Niger River",
+        "The Zambezi River"
+      ],
+      "correctAnswer": 1,
+      "hint": "It served as the cradle for one of antiquity's greatest civilizations.",
+      "explanation": "The Nile is approximately 6,650 kilometers long, flowing northward through East and North Africa, notably passing through Egypt and Sudan.",
+      "source": "Encyclopædia Britannica",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_04",
+      "category": "history",
+      "subcategory": "inventions",
+      "difficulty": "medium",
+      "question": "Who is generally credited with inventing the movable-type printing press in Europe around 1440?",
+      "options": [
+        "Johannes Gutenberg",
+        "William Caxton",
+        "Nicolas Jenson",
+        "Aldus Manutius"
+      ],
+      "correctAnswer": 0,
+      "hint": "He was originally from Mainz, Germany.",
+      "explanation": "Johannes Gutenberg revolutionized communication in Europe by combining a lead-tin-antimony alloy with an adapted hand press.",
+      "source": "History of Printing",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_05",
+      "category": "sports",
+      "subcategory": "olympics",
+      "difficulty": "easy",
+      "question": "How many interlocking rings make up the official Olympic flag?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswer": 1,
+      "hint": "Each ring represents one of the five inhabited continents.",
+      "explanation": "Created by Pierre de Coubertin in 1913, the flag features five rings (blue, yellow, black, green, red) against a white background.",
+      "source": "International Olympic Committee",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_06",
+      "category": "nature",
+      "subcategory": "animals",
+      "difficulty": "medium",
+      "question": "Which land animal holds the speed record, reaching 100 to 120 km/h over short distances?",
+      "options": [
+        "Lion",
+        "Cheetah",
+        "Blackbuck",
+        "Zebra"
+      ],
+      "correctAnswer": 1,
+      "hint": "It is easily recognized by distinctive black spots and facial tear stripes.",
+      "explanation": "The cheetah (Acinonyx jubatus) is built for speed thanks to a highly flexible spine and semi-retractable claws.",
+      "source": "National Geographic",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_07",
+      "category": "culture",
+      "subcategory": "literature",
+      "difficulty": "hard",
+      "question": "Which 20th-century French author wrote the multi-volume novel 'In Search of Lost Time'?",
+      "options": [
+        "Victor Hugo",
+        "Émile Zola",
+        "Marcel Proust",
+        "Gustave Flaubert"
+      ],
+      "correctAnswer": 2,
+      "hint": "The episode of a madeleine cookie dipped in tea plays a pivotal role in it.",
+      "explanation": "Published in seven volumes between 1913 and 1927, this masterpiece explores themes of involuntary memory and time.",
+      "source": "History of French Literature",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_08",
+      "category": "technology",
+      "subcategory": "computing",
+      "difficulty": "easy",
+      "question": "Which computer component is often referred to as the 'brain' of the computer?",
+      "options": [
+        "Solid State Drive (SSD)",
+        "Random Access Memory (RAM)",
+        "Central Processing Unit (CPU)",
+        "Motherboard"
+      ],
+      "correctAnswer": 2,
+      "hint": "Its acronym stands for Central Processing Unit.",
+      "explanation": "The processor executes instructions from computer programs and performs the calculations needed for system operation.",
+      "source": "Computer Architecture",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_09",
+      "category": "logic",
+      "subcategory": "reasoning",
+      "difficulty": "medium",
+      "question": "If an electric train is traveling north at 100 km/h and the wind is blowing strongly from east to west, in which direction does the smoke go?",
+      "options": [
+        "West",
+        "North",
+        "South",
+        "There is no smoke"
+      ],
+      "correctAnswer": 3,
+      "hint": "Read the phrasing of the riddle carefully.",
+      "explanation": "An electric train does not produce smoke, because it runs on electricity rather than burning coal or diesel.",
+      "source": "Classic Logic Riddles",
+      "language": "en"
+    },
+    {
+      "id": "PK20261215_10",
+      "category": "gastronomy",
+      "subcategory": "world_cuisine",
+      "difficulty": "hard",
+      "question": "Which country is the historical cradle of sake brewing, a traditional rice-based alcoholic beverage?",
+      "options": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Vietnam"
+      ],
+      "correctAnswer": 1,
+      "hint": "Although rice cultivation came from the mainland, this national drink was perfected here over a thousand years.",
+      "explanation": "Sake (nihonshu) is brewed in Japan using a complex process involving the combined action of a mold (koji) and yeasts.",
+      "source": "Encyclopedia of Japanese Gastronomy",
+      "language": "en"
+    }
+  ],
+  "ar": [
+    {
+      "id": "PK20261215_01",
+      "category": "morocco",
+      "subcategory": "dynasties",
+      "difficulty": "medium",
+      "question": "ما هي السلالة الأمازيغية المنحدرة من الأطلس الصغير التي أسست مدينة مراكش عام 1062 وفاتحت الأندلس لاحقاً؟",
+      "options": [
+        "الموحدون",
+        "المرابطون",
+        "المَرينيون",
+        "السعديون"
+      ],
+      "correctAnswer": 1,
+      "hint": "يستمدون اسمهم من مصطلح يعني أهل الرباط.",
+      "explanation": "تأسست دولة المرابطين على يد أبو بكر بن عمر، فوحدت المغرب وأجزاء واسعة من شبه الجزيرة الإيبيرية من عاصمتهم مراكش.",
+      "source": "تاريخ المغرب العام",
+      "language": "ar",
+      "countryTag": "MA"
+    },
+    {
+      "id": "PK20261215_02",
+      "category": "science",
+      "subcategory": "astronomy",
+      "difficulty": "easy",
+      "question": "ما هو الكوكب الأقرب إلى الشمس في نظامنا الشمسي؟",
+      "options": [
+        "الزهرة",
+        "المريخ",
+        "عطارد",
+        "الأرض"
+      ],
+      "correctAnswer": 2,
+      "hint": "هو أصغر الكواكب الصخرية، وسمي نسبة إلى رسول الآلهة ذي الجناحين.",
+      "explanation": "عطارد هو الكوكب الأول من الشمس، ويحلق في مدار يبعد عنها مسافة متوسطة تبلغ حوالي 58 مليون كيلومتر.",
+      "source": "الاتحاد الفلكي الدولي",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_03",
+      "category": "geography",
+      "subcategory": "rivers",
+      "difficulty": "hard",
+      "question": "أي نهر أفريقي، وهو الأطول في القارة، يعبر أحد عشر بلداً قبل أن يصب في البحر الأبيض المتوسط؟",
+      "options": [
+        "نهر الكونغو",
+        "نهر النيل",
+        "نهر النيجر",
+        "نهر الزمبيزي"
+      ],
+      "correctAnswer": 1,
+      "hint": "شكل مهداً بواحدة من أعظم حضارات العالم القديم.",
+      "explanation": "يبلغ طول نهر النيل حوالي 6,650 كيلومتراً، ويتدفق شمالاً عبر شرق وشمال أفريقيا، ماراً بمصر والسودان بشكل رئيسي.",
+      "source": "موسوعة بريتانيكا",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_04",
+      "category": "history",
+      "subcategory": "inventions",
+      "difficulty": "medium",
+      "question": "من يُنسب إليه عموماً اختراع مطبعة الحروف المتحركة في أوروبا حوالي عام 1440؟",
+      "options": [
+        "يوهانس غوتنبرغ",
+        "ويليام كاكستون",
+        "نيكولا جنسون",
+        "ألدوس مانوتيوس"
+      ],
+      "correctAnswer": 0,
+      "hint": "كان ينحدر من مدينة ماينتس الألمانية.",
+      "explanation": "أحدث يوهانس غوتنبرغ ثورة في التواصل بأوروبا عبر الجمع بين سبيكة الرصاص والقصدير والأنتيمون مع مطبعة يدوية معدلة.",
+      "source": "تاريخ الطباعة",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_05",
+      "category": "sports",
+      "subcategory": "olympics",
+      "difficulty": "easy",
+      "question": "كم عدد الحلقات المتشابكة التي تتألف منها الراية الأولمبية الرسمية؟",
+      "options": [
+        "أربع حلقات",
+        "خمس حلقات",
+        "ست حلقات",
+        "سبع حلقات"
+      ],
+      "correctAnswer": 1,
+      "hint": "تمثل كل حلقة قارة من القارات الخمس المأهولة.",
+      "explanation": "صممها بيير دي كوبرتان عام 1913، وتضم الراية خمس حلقات (زرقاء، صفراء، سوداء، خضراء، حمراء) على خلفية بيضاء.",
+      "source": "اللجنة الأولمبية الدولية",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_06",
+      "category": "nature",
+      "subcategory": "animals",
+      "difficulty": "medium",
+      "question": "أي حيوان بري يحمل الرقم القياسي في السرعة، حيث يبلغ من 100 إلى 120 كم/ساعة لمسافات قصيرة؟",
+      "options": [
+        "الأسد",
+        "الفهد الأسيوى/الصياد",
+        "الظبي الهندي",
+        "الحمار الوحشي"
+      ],
+      "correctAnswer": 1,
+      "hint": "يتميز ببقع سوداء واضحة وخطوط تشبه الدموع على وجهه.",
+      "explanation": "الفهد الصياد (Acinonyx jubatus) مصمم للسرعة بفضل عمود فقري مرن للغاية ومخالب شبه قابلة للسحب.",
+      "source": "ناشونال جيوغرافيك",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_07",
+      "category": "culture",
+      "subcategory": "literature",
+      "difficulty": "hard",
+      "question": "أي كاتب فرنسي من القرن التاسع عشر كتب السلسلة الروائية الشهيرة «بحثاً عن الزمن المفقود»؟",
+      "options": [
+        "فيكتور هوغو",
+        "إميل زولا",
+        "مارسيل بروست",
+        "غوستاف فلوبير"
+      ],
+      "correctAnswer": 2,
+      "hint": "يلعب مشهد قطعة المادلين الصغيرة المغطسة في الشاي دوراً محورياً فيها.",
+      "explanation": "نُشرت في سبعة مجلدات بين عامي 1913 و1927، وتستكشف هذه التحفة الأدبية موضوعات الذاكرة اللاإرادية والزمن.",
+      "source": "تاريخ الأدب الفرنسي",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_08",
+      "category": "technology",
+      "subcategory": "computing",
+      "difficulty": "easy",
+      "question": "أي مكون حاسوبي يُشار إليه غالباً بـ«دماغ» الكمبيوتر؟",
+      "options": [
+        "قرص التخزين الصلب (SSD)",
+        "ذاكرة الوصول العشوائي (RAM)",
+        "وحدة المعالجة المركزية (CPU)",
+        "لوحة الأم (Motherboard)"
+      ],
+      "correctAnswer": 2,
+      "hint": "يرمز اختصاره بالإنجليزية إلى Central Processing Unit.",
+      "explanation": "تقوم وحدة المعالجة المركزية بتنفيذ التعليمات الواردة من برامج الكمبيوتر وإجراء العمليات الحسابية اللازمة لعمل النظام.",
+      "source": "هندسة الحاسوب",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_09",
+      "category": "logic",
+      "subcategory": "reasoning",
+      "difficulty": "medium",
+      "question": "إذا كان قطار كهربائي يسير شمالاً بسرعة 100 كم/ساعة وكانت الرياح تهب بقوة من الشرق إلى الغرب، ففي أي اتجاه يتجه الدخان؟",
+      "options": [
+        "إلى الغرب",
+        "إلى الشمال",
+        "إلى الجنوب",
+        "لا يوجد دخان أصلاً"
+      ],
+      "correctAnswer": 3,
+      "hint": "اقرأ نص اللغز بعناية فائقة.",
+      "explanation": "القطار الكهربائي لا ينتج أي دخان لأنه يعمل بالطاقة الكهربائية وليس عن طريق احتراق الفحم أو الديزل.",
+      "source": "ألغاز منطقية كلاسيكية",
+      "language": "ar"
+    },
+    {
+      "id": "PK20261215_10",
+      "category": "gastronomy",
+      "subcategory": "world_cuisine",
+      "difficulty": "hard",
+      "question": "أي بلد يعتبر المهد التاريخي لتخمير الساكي، وهو مشروب كحولي تقليدي مصنوع من الأرز؟",
+      "options": [
+        "الصين",
+        "اليابان",
+        "كوريا الجنوبية",
+        "فيتنام"
+      ],
+      "correctAnswer": 1,
+      "hint": "على الرغم من أن زراعة الأرز جاءت من البر الرئيسي، فقد تم إتقان هذا المشروب القومي هنا لأكثر من ألف عام.",
+      "explanation": "يُخمّر الساكي (نيهونشو) في اليابان وفق عملية معقدة تتضمن العمل المشترك لفطريات (الكوجي) والخمائر.",
+      "source": "موسوعة فن الطهي الياباني",
+      "language": "ar"
+    }
+  ]
+}

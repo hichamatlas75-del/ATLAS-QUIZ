@@ -1,5 +1,13 @@
 {
   "version": 1,
   "updatedAt": "2026-12-15",
-  "packs": []
+  "packs": [
+    {
+      "id": "pack-2026-12-15",
+      "file": "pack-2026-12-15.json",
+      "createdAt": "2026-12-15",
+      "count": 10,
+      "category": "mixed"
+    }
+  ]
 }
